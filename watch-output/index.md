@@ -21,7 +21,7 @@
 | 2026-10-11 | X | AYi - Scale 創始人，現在在 Meta 帶超級智慧實驗室的 Alexandr Wang，說了句很顛覆的話，他說現在是人類歷史上建十億美元公司... | 02:40 (160.2s) | captions (en, manual, unknown) | [開啟](./AI/AYi---Scale-創始人-現在在-Meta-帶超級智慧實驗室的-Alexa_2026-10-11_X__2109141804620619953/) |
 | 2026-10-11 | Facebook | AI逐字稿怎麼驗收不偷工_2小時免費體驗課 | 01:26 (86.4s) | whisper (groq) | [開啟](./AI/AI逐字稿怎麼驗收不偷工_2小時免費體驗課_2026-10-11_Facebook__1Er8dLDmTU/) |
 
-## AI／claude-code（11）
+## AI／claude-code（12）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
@@ -34,6 +34,7 @@
 | 2026-11-09 | Instagram | CodeGraph 讓 Claude Code 查程式碼地圖 | 00:53 (53.5s) | whisper (groq) | [開啟](./AI/claude-code/CodeGraph-讓-Claude-Code-查程式碼地圖_2026-11-09_Instagram__DfUMThQE3fc/) |
 | 2026-10-21 | Instagram | M3E Canvas：拖拉畫 App 畫面、一鍵轉成 prompt | 01:02 (62.1s) | whisper (groq) | [開啟](./AI/claude-code/M3E-Canvas-拖拉畫-App-畫面-一鍵轉成-prompt_2026-10-21_Instagram__DddPhkuxDUo/) |
 | 2026-10-21 | Instagram | GitHub 爆紅 4 個 AI Agent 工具 | 00:47 (47.4s) | whisper (groq) | [開啟](./AI/claude-code/GitHub-爆紅-4-個-AI-Agent-工具_2026-10-21_Instagram__DehA7RfTkaN/) |
+| 2026-10-21 | Instagram | Claude Code 雲端 session：筆電蓋上也能繼續跑 | 00:47 (47.1s) | whisper (groq) | [開啟](./AI/claude-code/2026-10-21_Instagram_Claude-Code-雲端-session-筆電蓋上也能繼續跑__DeontLSj5Uj/) |
 | 2026-10-11 | X | Ryan Carter：Claude Code 的 token 與提示快取省錢術 | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter-Claude-Code-的-token-與提示快取省錢術_2026-10-11_X__2109089199014220129/) |
 | 2026-10-11 | Instagram | Claude 額度省用法：CLAUDE.md 模型分工 | 00:42 (42.1s) | whisper (groq) | [開啟](./AI/claude-code/Claude-額度省用法-CLAUDE-md-模型分工_2026-10-11_Instagram__DeUPXT1s44U/) |
 
