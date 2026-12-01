@@ -18,8 +18,6 @@ import sys
 from pathlib import Path
 from urllib.parse import quote
 
-REVIEW_FILES = ("summary.md", "transcript.zh.md", "supplement.md", "sop.md", "mindmap.md", "mindmap.png", "knowledge.md", "links.md")
-
 # 固定的輸出順序與標籤（2026-12-01）：報告永遠第一個。以前用檔名排序，檔名改成「標題_日期_平台__ID_report.md」後，
 # 報告在清單中的位置隨標題首字而變（數字／英文／中文排序不同），回覆時被 sed／head 截掉就沒了報告連結。
 FIXED_ORDER = (
@@ -63,7 +61,8 @@ def build_links(slug: str, branch: str, folder: str, files) -> list:
     for f in files:
         label, name = f if isinstance(f, tuple) else (f, f)
         out.append((label, f"{base}/blob/{b}/{quote(folder + '/' + name)}"))
-    out.append(("與 main 的差異（開 PR 前看這個）", f"{base}/compare/main...{b}"))
+    if branch != "main":  # 指向 main（合併後）時沒有差異可看
+        out.append(("與 main 的差異（開 PR 前看這個）", f"{base}/compare/main...{b}"))
     return out
 
 
@@ -138,10 +137,12 @@ def main():
     ref = ""
     if "--ref" in argv:
         i = argv.index("--ref")
-        ref = argv[i + 1] if i + 1 < len(argv) else sys.exit("--ref 後面要接分支名")
+        ref = argv[i + 1] if i + 1 < len(argv) else ""
+        if not ref or ref.startswith("--"):
+            sys.exit("--ref 後面要接分支名（例如 --ref main）")
         del argv[i:i + 2]
     args = [a for a in argv if not a.startswith("--")]
-    skip = "--skip-second-pass" in sys.argv
+    skip = "--skip-second-pass" in argv
     if len(args) != 1:
         sys.exit(__doc__)
     folder = Path(args[0])
@@ -161,7 +162,7 @@ def main():
     links = build_links(repo_slug(run("git", "remote", "get-url", "origin")), branch, rel, files)
     extra = wait_confirm_lines(folder)
     cands = candidate_lines(folder)
-    if "--reply" in sys.argv:
+    if "--reply" in argv:
         print(reply_block(links, extra, cands, branch))
         return
     for label, url in links:

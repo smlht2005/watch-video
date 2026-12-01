@@ -71,8 +71,6 @@ class FixedOrder(unittest.TestCase):
         self.assertEqual(links[1][0], "報告（report.md）")
         self.assertTrue(links[1][1].endswith("/dir/x_report.md"))
 
-if __name__ == "__main__":
-    unittest.main()
 
 class ReplyBlock(unittest.TestCase):
     def test_fixed_sections_in_fixed_order_and_report_first(self):
@@ -87,3 +85,13 @@ class ReplyBlock(unittest.TestCase):
     def test_no_candidates_says_so(self):
         self.assertIn("（無候選", rl.reply_block([("資料夾", "u")], [], [], "br"))
 
+class RefAndCompare(unittest.TestCase):
+    def test_no_compare_link_when_pointing_at_main(self):
+        self.assertFalse(any("compare" in url for _, url in rl.build_links("o/r", "main", "dir", [])))
+
+    def test_compare_link_kept_for_a_feature_branch(self):
+        self.assertTrue(any(url.endswith("compare/main...br") for _, url in rl.build_links("o/r", "br", "dir", [])))
+
+
+if __name__ == "__main__":
+    unittest.main()
