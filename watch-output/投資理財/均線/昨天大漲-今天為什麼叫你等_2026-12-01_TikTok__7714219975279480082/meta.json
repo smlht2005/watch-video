@@ -1,0 +1,185 @@
+{
+  "url": "https://vm.tiktok.com/ZSsHpwcSN/",
+  "platform": "TikTok",
+  "video_id": "7714219975279480082",
+  "title": "昨天大漲，今天為什麼叫你等？",
+  "title_raw": "昨天大漲，今天為什麼叫你等？#張震 #股市小白 #台股 #投資新手 #台股分析",
+  "title_override": "",
+  "category": "投資理財/均線",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "張震",
+    "股市小白",
+    "台股",
+    "投資新手",
+    "台股分析"
+  ],
+  "uploader": "laurenkuang21",
+  "duration": "02:59 (179.3s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "known_asr_errors": [
+    {
+      "time": "01:22",
+      "heard": "格蘭幣移動平均八大法則／霸道法則",
+      "expected": "葛蘭幣移動平均八大法則",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:25「這是葛蘭幣移動平均八大法則」；字幕寫「葛蘭幣」，一般譯作葛蘭碧（Granville）"
+    },
+    {
+      "time": "00:22",
+      "heard": "378 37",
+      "expected": "37837",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:55「37837」"
+    },
+    {
+      "time": "01:22",
+      "heard": "一條際線",
+      "expected": "一條季線",
+      "status": "confirmed",
+      "note": "語意；畫面字幕「怎麼樣都要回季線」"
+    },
+    {
+      "time": "01:52",
+      "heard": "剪翼板拉直",
+      "expected": "剪一板拉直",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:52「剪一板拉直」；字幕用字，本意不明，保留字幕寫法"
+    },
+    {
+      "time": "02:17",
+      "heard": "狼情",
+      "expected": "行情",
+      "status": "confirmed",
+      "note": "語意；畫面字幕也寫成「狼情」（字幕筆誤）"
+    },
+    {
+      "time": "02:21",
+      "heard": "怎麼震怎麼震",
+      "expected": "怎麼震",
+      "status": "confirmed",
+      "note": "口吃重複"
+    },
+    {
+      "time": "01:22",
+      "heard": "看拉直的葛蘭幣",
+      "expected": "（保留原樣）",
+      "status": "suspected",
+      "note": "字幕 01:25 同寫「我把我教你們的通通看」與「拉直的葛蘭幣移動平均八大法則」；「拉直的」疑指季線拉直，語意未確定，未改"
+    }
+  ],
+  "keywords": [
+    "台股",
+    "葛蘭幣移動平均八大法則",
+    "季線",
+    "底部量",
+    "高點量",
+    "壓力區",
+    "支撐",
+    "37837",
+    "不要被外在因素影響",
+    "張震",
+    "股市MBA"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "大漲時別被外在因素影響心態",
+      "note": "講者（畫面標示「股市 MBA」、標籤 #張震）說今天大漲，這一波行情他只提醒：不要因為選舉、黃仁勳這些外在因素去影響心態與情緒（講者主張，未查證）。",
+      "keywords": [
+        "心態",
+        "外在因素"
+      ]
+    },
+    {
+      "start": "00:19",
+      "frame": "slide_02.jpg",
+      "title": "沒出現的情況就不會出現最差的狀況；以 37837 低點畫線",
+      "note": "講者說「什麼情況沒有出現，就不會出現最差的狀況」，回顧他畫的線：只要 37837 這個低點（大量）延伸回去、跌破兩天就站回去，就當作軌道來看，37837 沒有跌破就沒事（講者主張，未查證）。",
+      "keywords": [
+        "37837",
+        "低點",
+        "軌道"
+      ]
+    },
+    {
+      "start": "00:50",
+      "frame": "slide_03.jpg",
+      "title": "底部量與高點量：未來的大壓力區",
+      "note": "講者說這個低點沒有跌破，這一根量就當作底部量；高點的那一根量，所在位置就是未來的大壓力區（講者主張，未查證）。",
+      "keywords": [
+        "底部量",
+        "高點量",
+        "壓力區"
+      ]
+    },
+    {
+      "start": "01:12",
+      "frame": "slide_04.jpg",
+      "title": "用這個邏輯操作，先不要想過五萬六萬",
+      "note": "講者說用這樣的邏輯去操作股票，先不要去想會不會過五萬、六萬，那都是明年的事（講者主張，未查證，點位為口述）。",
+      "keywords": [
+        "操作邏輯"
+      ]
+    },
+    {
+      "start": "01:22",
+      "frame": "slide_05.jpg",
+      "title": "葛蘭幣移動平均八大法則：跌破季線會站回，賣點不在這邊",
+      "note": "講者問「我有沒有教你們」葛蘭幣移動平均八大法則，說一條季線如果跌破它一定會站回去；八大法則裡所有的賣點沒有人賣在這邊，賣都賣在那邊；季線拉直、怎麼樣都要回季線，要賣沒有人管你，但賣在這個位置就會變成「阿呆股」（講者主張，未查證）。",
+      "keywords": [
+        "葛蘭幣八大法則",
+        "季線",
+        "賣點"
+      ]
+    },
+    {
+      "start": "02:03",
+      "frame": "slide_06.jpg",
+      "title": "讓你靜下來的模型：抓底部量與頭部量",
+      "note": "講者說最基本、讓你靜下來的模型：把底部量抓出來、把頭部量（高檔量）抓出來，就知道這一波行情往哪邊走；中間怎麼震都不要理，有跌下來就找地方，只要不跌破 37837，最後一定會往那個位置走（講者主張，未查證，不構成投資建議）。",
+      "keywords": [
+        "底部量",
+        "頭部量",
+        "不跌破"
+      ]
+    },
+    {
+      "start": "02:36",
+      "frame": "slide_07.jpg",
+      "title": "不怕外面的利空；抓住這兩個",
+      "note": "講者說了解這個之後一點都不會怕，怕的是外面（美國）告訴你什麼利空；要把底部量與頭部量這兩個抓住，並提到上個禮拜說過政府的…（影片在此被截斷，內容未收錄）。",
+      "keywords": [
+        "利空",
+        "影片截斷"
+      ]
+    }
+  ],
+  "video_type": "short-talk",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-01",
+    "fixes": 7,
+    "note": "畫面字幕核對；2 項 suspected"
+  }
+}
