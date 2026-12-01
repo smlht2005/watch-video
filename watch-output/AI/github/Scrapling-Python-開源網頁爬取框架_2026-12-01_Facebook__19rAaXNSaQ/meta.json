@@ -1,0 +1,256 @@
+{
+  "url": "https://www.facebook.com/share/r/19rAaXNSaQ/",
+  "platform": "Facebook",
+  "video_id": "19rAaXNSaQ",
+  "title": "Scrapling：Python 開源網頁爬取框架",
+  "title_raw": "35K views · 254 reactions | 這個開源專案，能幫你把網頁資料爬下來，從抓一頁到整站爬取都能做。 它叫 Scrapling，GitHub 上有九萬七千多顆星。它是 Python 的網頁爬取框架，把快速請求、隱形瀏覽器和解析功能整合在同一個函式庫裡：能抓需要 JavaScript 渲染的網頁，Cloudflare 驗證頁面也能自動處理，網站改版時還能用相似度演算法找回元素。 想爬整站，就寫一個類似 Scrapy 的爬蟲類別，支援自動節流、暫停續爬、代理輪替，結果可輸出成 JSON、CSV；一行程式能把網頁轉成 Markdown 餵給 AI，也有 MCP 伺服器讓 Claude、Cursor 這類 AI 代理直接使用。授權是 BSD 三條款，程式碼全部公開。 先說前提：抓資料之前要先看該網站的使用條款，別抓個資，也別一次灌爆別人的伺服器。 想要這個工具嗎？留言「爬蟲」，我私訊傳給你 👇 #網頁爬蟲 #GitHub #開源 #AI新聞 #Python | 小礦工挖挖礦",
+  "title_override": "Scrapling：Python 開源網頁爬取框架",
+  "category": "AI/github",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "網頁爬蟲",
+    "GitHub",
+    "開源",
+    "AI新聞",
+    "Python"
+  ],
+  "uploader": "小礦工挖挖礦",
+  "duration": "01:27 (86.8s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "known_asr_errors": [
+    {
+      "time": "00:24",
+      "heard": "XHKey",
+      "expected": "XPath",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「XPath」與貼文說明"
+    },
+    {
+      "time": "00:34",
+      "heard": "Scrappy",
+      "expected": "Scrapy",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「用法像 Scrapy」"
+    },
+    {
+      "time": "00:53",
+      "heard": "MarkGum",
+      "expected": "Markdown",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「網頁變 Markdown」"
+    },
+    {
+      "time": "01:00",
+      "heard": "Croad Cursor",
+      "expected": "Claude Cursor",
+      "status": "confirmed",
+      "note": "來源：畫面字幕「讓 Claude」與貼文說明"
+    },
+    {
+      "time": "01:08",
+      "heard": "NEBL裡的測試",
+      "expected": "README裡的測試",
+      "status": "confirmed",
+      "note": "來源：畫面標示「README 效能測試」"
+    },
+    {
+      "time": "01:09",
+      "heard": "BeautifulSoup DaleksML",
+      "expected": "BeautifulSoup搭lxml",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「對比 BeautifulSoup + lxml」與字幕「搭 lxml」"
+    },
+    {
+      "time": "00:28",
+      "heard": "演演算法",
+      "expected": "演算法",
+      "status": "confirmed",
+      "note": "OpenCC 轉換重複字"
+    }
+  ],
+  "keywords": [
+    "Scrapling",
+    "網頁爬取",
+    "Python",
+    "隱形瀏覽器",
+    "Cloudflare",
+    "CSS選擇器",
+    "XPath",
+    "Scrapy",
+    "robots.txt",
+    "代理輪替",
+    "Markdown",
+    "MCP",
+    "BSD三條款",
+    "GitHub"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開源專案 Scrapling：從抓一頁到整站爬取",
+      "note": "作者（頻道「小礦工挖挖礦」，Facebook Reel）介紹一個開源的網頁爬取專案 Scrapling，GitHub 上有 9.7 萬多顆星（貼文說明同為九萬七千多顆；星數為作者說法，未查證）。",
+      "keywords": [
+        "Scrapling",
+        "GitHub星數"
+      ]
+    },
+    {
+      "start": "00:07",
+      "frame": "slide_02.jpg",
+      "title": "它是什麼：Python 的爬取框架",
+      "note": "Scrapling 是 Python 的網頁爬取框架，把快速請求、隱形瀏覽器和解析功能整合在同一個函式庫裡（作者說法）。",
+      "keywords": [
+        "Python",
+        "爬取框架"
+      ]
+    },
+    {
+      "start": "00:13",
+      "frame": "slide_03.jpg",
+      "title": "網頁怎麼抓：靜態、JS 渲染，內建隱形瀏覽器",
+      "note": "靜態網頁和需要 JavaScript 渲染的網頁都能抓，還能和網站互動；內建隱形瀏覽器，Cloudflare 驗證頁面也能自動處理（作者說法，未查證）。",
+      "keywords": [
+        "隱形瀏覽器",
+        "Cloudflare"
+      ]
+    },
+    {
+      "start": "00:21",
+      "frame": "slide_04.jpg",
+      "title": "取出資料：CSS 選擇器、XPath 或文字搜尋",
+      "note": "抓到頁面後可以用 CSS 選擇器、XPath 或文字搜尋取出需要的資料。",
+      "keywords": [
+        "CSS選擇器",
+        "XPath"
+      ]
+    },
+    {
+      "start": "00:27",
+      "frame": "slide_05.jpg",
+      "title": "網站改版也不怕：相似度演算法找回元素",
+      "note": "網站改版時，靠相似度演算法比對元素特徵，重新找回要的那個元素（作者說法，未查證）。",
+      "keywords": [
+        "改版",
+        "相似度演算法"
+      ]
+    },
+    {
+      "start": "00:31",
+      "frame": "slide_06.jpg",
+      "title": "整站爬取：寫一個爬蟲類別，用法像 Scrapy",
+      "note": "想爬整個網站就寫一個爬蟲類別，用法與 Scrapy 很像，可同時爬很多頁、同時請求數可設定。",
+      "keywords": [
+        "整站爬取",
+        "爬蟲類別"
+      ]
+    },
+    {
+      "start": "00:38",
+      "frame": "slide_07.jpg",
+      "title": "自動節流：回應變慢或被擋就放慢，可遵守 robots.txt",
+      "note": "網站回應變慢或開始擋你時會自動放慢速度，並可選擇遵守 robots.txt。",
+      "keywords": [
+        "自動節流",
+        "robots.txt"
+      ]
+    },
+    {
+      "start": "00:43",
+      "frame": "slide_08.jpg",
+      "title": "暫停與續爬、輸出 JSON／CSV",
+      "note": "爬到一半可以暫停，下次從原本的進度接著爬；結果可輸出成 JSON、CSV 等格式。",
+      "keywords": [
+        "暫停續爬",
+        "JSON",
+        "CSV"
+      ]
+    },
+    {
+      "start": "00:48",
+      "frame": "slide_09.jpg",
+      "title": "代理輪替與重試，一行程式把網頁轉成 Markdown",
+      "note": "內建代理輪替，請求被擋時會自動偵測並重試；一行程式（page.markdown()）可把網頁轉成乾淨的 Markdown，直接餵給大型語言模型。",
+      "keywords": [
+        "代理輪替",
+        "Markdown"
+      ]
+    },
+    {
+      "start": "00:58",
+      "frame": "slide_10.jpg",
+      "title": "AI 代理也能用：MCP 伺服器與技能",
+      "note": "提供 MCP 伺服器和技能，讓 Claude、Cursor 這類 AI 代理直接用它去抓資料，不寫程式也行。",
+      "keywords": [
+        "MCP",
+        "AI代理"
+      ]
+    },
+    {
+      "start": "01:04",
+      "frame": "slide_11.jpg",
+      "title": "終端機一行指令把網頁存成文字、Markdown 或 HTML",
+      "note": "在終端機下一行指令，就能把網頁存成文字、Markdown 或 HTML 檔。",
+      "keywords": [
+        "命令列"
+      ]
+    },
+    {
+      "start": "01:08",
+      "frame": "slide_12.jpg",
+      "title": "速度：文字擷取比 BeautifulSoup＋lxml 快約 785 倍",
+      "note": "作者說 README 裡的測試顯示，文字擷取速度比 BeautifulSoup 搭 lxml 快約 785 倍；畫面表格為 5000 個巢狀元素的文字擷取測試（數字為專案自家測試，未查證，細節見補充資料）。",
+      "keywords": [
+        "效能",
+        "785倍"
+      ]
+    },
+    {
+      "start": "01:14",
+      "frame": "slide_13.jpg",
+      "title": "完整開源：BSD 三條款，程式碼公開在 GitHub",
+      "note": "整個專案開源，授權是 BSD 三條款，程式碼公開在 GitHub。",
+      "keywords": [
+        "BSD三條款",
+        "開源"
+      ]
+    },
+    {
+      "start": "01:18",
+      "frame": "slide_14.jpg",
+      "title": "使用前提與領取方式",
+      "note": "作者提醒抓資料前要先看網站的使用條款、別抓個資、也別一次灌爆別人的伺服器；結尾是導流：留言「爬蟲」就私訊傳工具連結（與內容無關的導流）。",
+      "keywords": [
+        "使用條款",
+        "導流"
+      ]
+    }
+  ],
+  "video_type": "short-talk",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "投影片",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-01",
+    "fixes": 8,
+    "note": "畫面卡片與貼文說明核對"
+  }
+}
