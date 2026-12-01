@@ -7,7 +7,7 @@ video_id: "1b7HrnuEWC"
 uploader: "小礦工挖挖礦"
 category: "AI/Agent"
 date: "2026-12-01"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/Agent/Paperclip-把-AI-代理當公司管的開源工具_2026-12-01_Facebook__1b7HrnuEWC"
 generated_by: watch-archive
 aliases:
@@ -29,6 +29,14 @@ tags:
   - "OpenClaw"
   - "npx"
   - "MIT授權"
+related:
+  - "[[Agent_把一隊 AI 代理當成公司來管]]"
+  - "[[Agent_代理有職稱和匯報線，用任務單交辦、留言回報]]"
+  - "[[Agent_代理被「心跳」喚醒，有任務或排程才做事]]"
+  - "[[Agent_預算上限：快到警示、到頂自動暫停]]"
+  - "[[Agent_不挑代理：Claude Code、Codex、Cursor、Gemini CLI、OpenClaw 都能接]]"
+  - "[[Agent_審核關卡：新代理要你點頭才能上線]]"
+  - "[[Agent_技能全隊共用、可還原；一個部署開多間公司]]"
 ---
 
 # Paperclip：把 AI 代理當公司管的開源工具
@@ -162,6 +170,16 @@ tags:
 
 官方也寫明，聊天和郵件聯結器還是實驗功能，匿名使用統計預設，開著設定一個環境變數就能關，如果你手上有一整隊AI代理，你會先派他們做哪一件事。
 
+
+## 知識點
+
+- [[Agent_把一隊 AI 代理當成公司來管]]
+- [[Agent_代理有職稱和匯報線，用任務單交辦、留言回報]]
+- [[Agent_代理被「心跳」喚醒，有任務或排程才做事]]
+- [[Agent_預算上限：快到警示、到頂自動暫停]]
+- [[Agent_不挑代理：Claude Code、Codex、Cursor、Gemini CLI、OpenClaw 都能接]]
+- [[Agent_審核關卡：新代理要你點頭才能上線]]
+- [[Agent_技能全隊共用、可還原；一個部署開多間公司]]
 
 ## 補充資料
 

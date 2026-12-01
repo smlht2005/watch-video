@@ -80,7 +80,14 @@
   "身心生活/斷捨離2.0：重新定義什麼叫必要.md"
  ],
  "1b7HrnuEWC": [
-  "AI/Agent/Paperclip：把 AI 代理當公司管的開源工具.md"
+  "AI/Agent/Paperclip：把 AI 代理當公司管的開源工具.md",
+  "知識點/Agent_不挑代理：Claude Code、Codex、Cursor、Gemini CLI、OpenClaw 都能接.md",
+  "知識點/Agent_代理有職稱和匯報線，用任務單交辦、留言回報.md",
+  "知識點/Agent_代理被「心跳」喚醒，有任務或排程才做事.md",
+  "知識點/Agent_審核關卡：新代理要你點頭才能上線.md",
+  "知識點/Agent_技能全隊共用、可還原；一個部署開多間公司.md",
+  "知識點/Agent_把一隊 AI 代理當成公司來管.md",
+  "知識點/Agent_預算上限：快到警示、到頂自動暫停.md"
  ],
  "2108904705854411211": [
   "AI/DeepLearning.AI × Neo4j：Agentic Knowledge Graph Construction（知識圖譜與 Google ADK 多代理）.md"
