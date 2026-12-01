@@ -1115,5 +1115,17 @@ class FolderNameOrder(unittest.TestCase):
         self.assertTrue(new.endswith("_2026-11-24_TikTok__77"))
         self.assertEqual(br.make_folder_name("2026-11-24", "X", "t", "i"), "t_2026-11-24_X__i")
 
+
+class MeaningfulChange(unittest.TestCase):
+    """transcript.raw.md 只在轉換改了標點以外的字時才產生（2026-12-02）。"""
+
+    def test_punctuation_only_is_not_meaningful(self):
+        self.assertFalse(wa.meaningful_change("[00:00] 你好,世界 啊!", "[00:00] 你好，世界 啊！"))
+
+    def test_traditional_glossary_and_filler_changes_are_meaningful(self):
+        self.assertTrue(wa.meaningful_change("[00:00] 汉字", "[00:00] 漢字"))
+        self.assertTrue(wa.meaningful_change("[00:00] 十字軍線", "[00:00] 十日均線"))
+        self.assertTrue(wa.meaningful_change("[00:00] 這個呢，很好啊", "[00:00] 這個很好"))
+
 if __name__ == "__main__":
     unittest.main()

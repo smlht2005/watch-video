@@ -60,11 +60,11 @@ class FixedOrder(unittest.TestCase):
     def test_fixed_labels_and_order(self):
         names = self.OTHERS + ["中文標題_2026-11-26_TikTok__1_report.md", "中文標題_2026-11-26_TikTok__1_report.docx", "transcript.zh.md", "supplement.md"]
         self.assertEqual(self.labels(names), [
-            "報告（report.md）", "報告（report.docx）", "摘要（summary.md）", "中譯（transcript.zh.md）", "補充資料（supplement.md）",
+            "報告（report.md）", "報告（report.docx）", "摘要（summary.md）", "校正記錄（meta.json 的 known_asr_errors）", "中譯（transcript.zh.md）", "補充資料（supplement.md）",
             "思維導圖（mindmap.md）", "思維導圖（mindmap.png）", "知識點候選（knowledge.md）"])
 
     def test_unrelated_files_are_dropped(self):
-        self.assertEqual(self.labels(["meta.json", "transcript.md", "frames.json"]), [])
+        self.assertEqual(self.labels(["transcript.md", "transcript.raw.md", "frames.json"]), [])
 
     def test_build_links_accepts_label_pairs(self):
         links = rl.build_links("o/r", "br", "dir", [("報告（report.md）", "x_report.md")])
@@ -77,7 +77,7 @@ class ReplyBlock(unittest.TestCase):
         links = rl.build_links("o/r", "br", "dir", [("報告（report.md）", "x_report.md"), ("摘要（summary.md）", "summary.md")])
         out = rl.reply_block(links, [], ["知識點候選（請用編號回覆）：", "  1. A"], "br")
         heads = [l for l in out.splitlines() if l.startswith("## ")]
-        self.assertEqual(heads, ["## 這次做了什麼", "## 連結", "## 知識點候選", "## 需要你確認的判斷", "## 目前狀態"])
+        self.assertEqual(heads, ["## 這次做了什麼", "## 連結", "## 知識點候選", "## 存疑校正（known_asr_errors；連結見上方「校正記錄」）", "## 需要你確認的判斷", "## 目前狀態"])
         self.assertLess(out.index("[報告（report.md）]"), out.index("[摘要（summary.md）]"))
         self.assertIn("  1. A", out)
         self.assertIn("不開 PR、不 merge", out)
@@ -91,6 +91,25 @@ class RefAndCompare(unittest.TestCase):
 
     def test_compare_link_kept_for_a_feature_branch(self):
         self.assertTrue(any(url.endswith("compare/main...br") for _, url in rl.build_links("o/r", "br", "dir", [])))
+
+
+class SuspectedLines(unittest.TestCase):
+    def test_lists_only_suspected(self):
+        import json, tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            Path(tmp, "meta.json").write_text(json.dumps({"known_asr_errors": [
+                {"time": "00:05", "heard": "甲", "expected": "乙", "status": "confirmed", "note": "x"},
+                {"time": "01:16", "heard": "丙", "expected": "丁", "status": "suspected", "note": "字幕未核對"}]}), encoding="utf-8")
+            self.assertEqual(rl.suspected_lines(Path(tmp)), ["  - 01:16｜丙 → 丁｜字幕未核對"])
+
+    def test_missing_or_bad_meta_is_empty(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(rl.suspected_lines(Path(tmp)), [])
+
+    def test_reply_block_shows_suspected_or_none(self):
+        self.assertIn("（無存疑項目）", rl.reply_block([("資料夾", "u")], [], [], "br"))
+        self.assertIn("  - 01:16｜丙 → 丁", rl.reply_block([("資料夾", "u")], [], [], "br", ["  - 01:16｜丙 → 丁｜x"]))
 
 
 if __name__ == "__main__":
