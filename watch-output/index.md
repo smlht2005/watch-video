@@ -67,6 +67,12 @@
 |---|---|---|---|---|---|
 | 2026-11-22 | Facebook | AI 外掛：Claude Connector 與 ChatGPT App 怎麼用 | 01:46 (105.5s) | whisper (groq) | [開啟](./AI/外掛/AI-外掛-Claude-Connector-與-ChatGPT-App-怎麼用_2026-11-22_Facebook__1E68sTQniE/) |
 
+## AI／github（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-01 | Facebook | Scrapling：Python 開源網頁爬取框架 | 01:27 (86.8s) | whisper (groq) | [開啟](./AI/github/Scrapling-Python-開源網頁爬取框架_2026-12-01_Facebook__19rAaXNSaQ/) |
+
 ## 佛學（8）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
