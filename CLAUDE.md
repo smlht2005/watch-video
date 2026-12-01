@@ -67,6 +67,10 @@ single-context：根目錄 `GLOSSARY.md` + `docs/adr/`（需要時才建立）�
 ## Git
 
 - 在指定的 `claude/...` 分支開發，完成後 commit 並 push；不主動開 PR，合併後的分支不重用。
+- **GitHub 操作一律用 `gh api` REST**（2026-12 起 GitHub MCP 已退役、GraphQL 被拒，`gh pr`／`gh issue` 等 porcelain 會失敗）：建 PR `gh api repos/<owner>/<repo>/pulls -f title=… -f head=<分支> -f base=main -F body=@<檔案> --jq '.number,.html_url'`；合併 `gh api -X PUT repos/<owner>/<repo>/pulls/<n>/merge -f merge_method=merge`。`gh` 找不到（`command not found`）就是 session 沒有 GitHub API，告訴使用者，不要另找路徑。建 PR 逾時時先查有沒有建成（`gh api repos/<owner>/<repo>/pulls -f head=<owner>:<分支> -f state=open`）再重試，避免重複。
+- **合併方式預設一般 merge commit**（`merge_method=merge`），不 squash、不 rebase；使用者另有指示才改。使用者只說「確認」時只確認知識點並匯出、push，**不**開 PR；說「merge」（或「PR & merge」）才開 PR 並合併，PR 本文照 `.github` 範本（沒有就用「變更／備註」兩段）。
+- **合併後的分支**：環境指定的分支名（如 `ccr-…`）可在合併後從最新 main 重開同名分支：`git fetch origin main && git checkout -B <分支> origin/main`，再正常 `git push -u origin <分支>`（遠端舊分支是新分支的祖先，可直接推；**不要 force push**，會被權限規則擋下）。
+- **TikTok 連結 yt-dlp 回 `status code 10231`**（影片被刪、私人或地區限制）時不繞過、不重試超過一次；請使用者上傳 mp4，直接 `python3 scripts/watch_archive.py "<mp4 路徑>" --category …`，歸檔後把 `meta.json` 的 `url`／`platform`／`video_id` 改回原連結與原影片 ID（資料夾同步改名，見 `build_report.make_folder_name`），並註明來源是使用者上傳檔。
 - 同一個 repo 可能有多個 session 同時切分支：commit、合併、切分支前先 `git branch --show-current`；Word 開著產生的 `~$*.docx` 鎖檔不要 commit。
 - 長時間背景工作（轉錄、OCR、下載）每約 10 分鐘主動回報一次進度。
 - Commit 訊息結尾加 Co-Authored-By 與 Claude-Session 兩行。
