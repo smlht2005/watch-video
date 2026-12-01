@@ -1,0 +1,191 @@
+{
+  "url": "https://vm.tiktok.com/ZSs98J4R6/",
+  "platform": "TikTok",
+  "video_id": "7687175280905047316",
+  "title": "一套笨戰法，三步吃波段",
+  "title_raw": "一套笨战法，三步吃波段#股票 #认知 #商业思维",
+  "title_override": "",
+  "category": "投資理財/選股",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "股票",
+    "认知",
+    "商业思维"
+  ],
+  "uploader": "cynthiaao44",
+  "duration": "01:48 (108.3s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "known_asr_errors": [
+    {
+      "time": "00:04",
+      "heard": "彬哥",
+      "expected": "斌哥",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:23「今天這套方法斌哥只分享」"
+    },
+    {
+      "time": "00:39",
+      "heard": "三連班",
+      "expected": "三連板",
+      "status": "confirmed",
+      "note": "A 股「連板」用語；語意"
+    },
+    {
+      "time": "01:10",
+      "heard": "減倉1%",
+      "expected": "減倉1/3",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:10「細節一 漲超30%減倉1/3」"
+    },
+    {
+      "time": "01:12",
+      "heard": "先落貸一部分利潤",
+      "expected": "先落袋一部分利潤",
+      "status": "confirmed",
+      "note": "語意（落袋為安）"
+    },
+    {
+      "time": "01:23",
+      "heard": "也上不到你的本金",
+      "expected": "也虧不到你的本金",
+      "status": "suspected",
+      "note": "依語意（回調也不會虧到本金）；字幕未核對"
+    },
+    {
+      "time": "00:23",
+      "heard": "評論區打出越來越好",
+      "expected": "評論區打出「越來越好」",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「越來越好」"
+    },
+    {
+      "time": "全片",
+      "heard": "周線",
+      "expected": "週線",
+      "status": "confirmed",
+      "note": "台灣用字；畫面為簡體「周线」"
+    }
+  ],
+  "keywords": [
+    "選股",
+    "波段",
+    "漲停股",
+    "週線MACD金叉",
+    "EMA20",
+    "生命線",
+    "減倉",
+    "停損",
+    "盈虧比",
+    "斌哥",
+    "A股用語"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：一套很「笨」的三步波段方法",
+      "note": "旁白（畫面為 AI 動畫角色與簡體字幕，頻道 cynthiaao44，自稱「斌哥」）說股市裡有一套很笨的交易方法，能穩穩吃滿波段；2021 年他在廣州研討會遇到一位大佬，靠這套方法把六位數帳戶做到大八位數（作者自述，未查證）。核心是三個步驟、三個細節（作者主張，未查證，不構成投資建議）。",
+      "keywords": [
+        "笨戰法",
+        "波段"
+      ]
+    },
+    {
+      "start": "00:33",
+      "frame": "slide_02.jpg",
+      "title": "第一步：篩選漲停股，剔除三連板以上",
+      "note": "把最近十天有過漲停的票加入自選，但三連板以上的直接剔除，因為主力多半已出逃，追進去就是接盤（作者主張，未查證；為 A 股「漲停／連板」用語，台股對應為漲停）。",
+      "keywords": [
+        "漲停股",
+        "三連板"
+      ]
+    },
+    {
+      "start": "00:43",
+      "frame": "slide_03.jpg",
+      "title": "第二步：週線定大趨勢，只留 MACD 金叉",
+      "note": "開啟個股週線圖，只留 MACD 金叉的標的；週線金叉代表大週期往上走，是波段操作的底氣與後盾（作者主張，未查證）。",
+      "keywords": [
+        "週線",
+        "MACD金叉"
+      ]
+    },
+    {
+      "start": "00:53",
+      "frame": "slide_04.jpg",
+      "title": "第三步：日線回踩 EMA20 放量陽線買入",
+      "note": "切到日線圖，盯住 EMA20 均線；當股價回調到 20 日均線附近、出現一根放量陽線就是訊號；買入後把 20 日均線當生命線，股價在上面就拿著、一旦跌破就走（作者主張，未查證，不構成投資建議）。",
+      "keywords": [
+        "EMA20",
+        "放量陽線",
+        "生命線"
+      ]
+    },
+    {
+      "start": "01:08",
+      "frame": "slide_05.jpg",
+      "title": "細節一：漲超 30% 減倉 1/3",
+      "note": "漲超 30% 先減倉三分之一，落袋一部分利潤、降低持倉成本，剩下倉位繼續跟，心態會穩很多（作者主張，未查證）。",
+      "keywords": [
+        "減倉",
+        "成本"
+      ]
+    },
+    {
+      "start": "01:16",
+      "frame": "slide_06.jpg",
+      "title": "細節二：漲超 50% 再減一半",
+      "note": "漲超 50% 再減一半，到這一步手裡只留三分之一的底倉繼續跟隨趨勢，後面即使回調也不會虧到本金（作者主張，未查證；「虧到本金」為依語意校正，見備註）。",
+      "keywords": [
+        "底倉",
+        "趨勢"
+      ]
+    },
+    {
+      "start": "01:24",
+      "frame": "slide_07.jpg",
+      "title": "細節三：買入次日跌破 EMA20 直接離場",
+      "note": "買入隔天就跌破 EMA20 要直接離場，不能有僥倖心理；EMA20 就是底線，破了就走；週線金叉的票跌破機率不大，但風險意識要有；賣了之後若再滿足買入條件就買回來（作者主張，未查證）。",
+      "keywords": [
+        "停損",
+        "EMA20"
+      ]
+    },
+    {
+      "start": "01:38",
+      "frame": "slide_08.jpg",
+      "title": "結語：靈活應變比死扛重要，簡單規則執行到極致",
+      "note": "作者說股市裡靈活應變比死扛重要一萬倍；這套方法風險可控、盈虧比不錯，真正能讓你穩定盈利的從來不是花俏戰法，而是把簡單規則執行到極致（作者主張，未查證，不構成投資建議）。",
+      "keywords": [
+        "靈活應變",
+        "盈虧比"
+      ]
+    }
+  ],
+  "video_type": "short-talk",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-01",
+    "fixes": 10,
+    "note": "畫面字幕核對；1 項 suspected"
+  }
+}
