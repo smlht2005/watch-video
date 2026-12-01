@@ -52,6 +52,12 @@
 |---|---|---|---|---|---|
 | 2026-11-19 | Facebook | 什麼是Harness | 07:57 (476.7s) | whisper (groq) | [開啟](./AI/harness-engineering/什麼是Harness_2026-11-19_Facebook__26612799381718386/) |
 
+## AI／Agent（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-01 | Facebook | Paperclip：把 AI 代理當公司管的開源工具 | 01:21 (81.1s) | whisper (groq) | [開啟](./AI/Agent/Paperclip-把-AI-代理當公司管的開源工具_2026-12-01_Facebook__1b7HrnuEWC/) |
+
 ## AI／GrokBot（4）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
