@@ -24,6 +24,7 @@ FIXED_ORDER = (
     ("報告（report.md）", lambda n: n.endswith("_report.md")),
     ("報告（report.docx）", lambda n: n.endswith("_report.docx")),
     ("摘要（summary.md）", lambda n: n == "summary.md"),
+    ("校正記錄（meta.json 的 known_asr_errors）", lambda n: n == "meta.json"),
     ("中譯（transcript.zh.md）", lambda n: n == "transcript.zh.md"),
     ("補充資料（supplement.md）", lambda n: n == "supplement.md"),
     ("SOP（md）", lambda n: n.endswith("_操作SOP.md")),
@@ -94,6 +95,19 @@ def candidate_lines(folder: Path) -> list:
 GATE_FROM = "2026-11-21"  # 這天起歸檔的影片必須完成第二輪校稿才給確認連結
 
 
+
+def suspected_lines(folder: Path) -> list:
+    """meta.json known_asr_errors 裡 status 為 suspected 的項目（時間、聽到→應為、說明），供使用者確認；沒有就回空清單。"""
+    try:
+        items = json.loads((folder / "meta.json").read_text(encoding="utf-8")).get("known_asr_errors") or []
+    except (OSError, ValueError):
+        return []
+    out = []
+    for e in items:
+        if isinstance(e, dict) and e.get("status") == "suspected":
+            out.append(f"  - {e.get('time', '')}｜{e.get('heard', '')} → {e.get('expected', '')}｜{e.get('note', '')}")
+    return out
+
 def second_pass_status(folder: Path):
     """回傳 (done, enforced)。"""
     try:
@@ -115,6 +129,9 @@ REPLY_TEMPLATE = """## 這次做了什麼
 ## 知識點候選
 {cands}
 
+## 存疑校正（known_asr_errors；連結見上方「校正記錄」）
+{suspected}
+
 ## 需要你確認的判斷
 <<Claude 填：標題、領域、標「推測」的校正、數字與主張未查證；沒有就寫「無」>>
 
@@ -122,13 +139,14 @@ REPLY_TEMPLATE = """## 這次做了什麼
 已 push 到 `{branch}`；你確認前不開 PR、不 merge。"""
 
 
-def reply_block(links, extra, cands, branch) -> str:
+def reply_block(links, extra, cands, branch, suspected=()) -> str:
     """固定格式的回覆骨架。連結一律是 markdown 清單、報告連結第一個；候選清單原樣（沒有候選時明說）。"""
     rows = [f"- [{label}]({url})" for label, url in links]
     return REPLY_TEMPLATE.format(
         links="\n".join(rows),
         extra=("\n" + "\n".join(extra) + "\n") if extra else "",
         cands="\n".join(cands) if cands else "（無候選；內容過少時說明理由）",
+        suspected="\n".join(suspected) if suspected else "（無存疑項目）",
         branch=branch)
 
 
@@ -163,7 +181,7 @@ def main():
     extra = wait_confirm_lines(folder)
     cands = candidate_lines(folder)
     if "--reply" in argv:
-        print(reply_block(links, extra, cands, branch))
+        print(reply_block(links, extra, cands, branch, suspected_lines(folder)))
         return
     for label, url in links:
         print(f"{label}: {url}")

@@ -5,7 +5,7 @@ Folder name: <title>_<date>_<platform>__<video-id>  (legacy folders named <date>
 A folder whose name ends with __<video-id> is reused (updated in place), so one
 video always maps to exactly one folder.
 
-Outputs per video: meta.json, transcript.md (Traditional; transcript.raw.md if converted), summary.md, frames/, <stem>_report.md (+ <stem>_report.docx with --docx), media/<stem>_video.<ext> (--keep-media)
+Outputs per video: meta.json, transcript.md (Traditional; transcript.raw.md only if the conversion changed more than punctuation), summary.md, frames/, <stem>_report.md (+ <stem>_report.docx with --docx), media/<stem>_video.<ext> (--keep-media)
 where <stem> = <title 20 chars>_<date>_<platform>__<video-id>
 
 Usage:
@@ -21,6 +21,7 @@ import datetime as dt
 import json
 import os
 import re
+import unicodedata
 import shutil
 import subprocess
 import sys
@@ -355,6 +356,14 @@ def hashtags(raw: str):
     return list(dict.fromkeys(re.findall(r"#([^\s#|]+)", raw)))
 
 
+
+def meaningful_change(raw: str, final: str) -> bool:
+    """True when `final` differs from `raw` in more than punctuation / whitespace (Simplified→Traditional, glossary
+    replacements, filler removal all count; half→full-width punctuation does not). transcript.raw.md is written only
+    then (2026-12-02: a Chinese talk whose only conversion was punctuation left two near-identical files)."""
+    core = lambda t: "".join(c for c in t if not c.isspace() and unicodedata.category(c)[0] not in "PZ")
+    return core(raw) != core(final)
+
 def clean_title(title: str) -> str:
     t = re.sub(r'[\\/:*?"<>|]', "", title)
     t = re.sub(r"[\s｜，。！？、；：,.!?;（）()\[\]【】「」『』]+", "-", t).strip("-")
@@ -671,8 +680,8 @@ def main():
         meta["section_label"] = prev["section_label"]
     (dest / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (dest / "transcript.md").write_text(f"# {title}\n\n{transcript}\n", encoding="utf-8")
-    raw_path = dest / "transcript.raw.md"  # untouched ASR output, kept only if conversion changed it
-    if transcript_raw != transcript:
+    raw_path = dest / "transcript.raw.md"  # untouched ASR output, kept only if the conversion changed more than punctuation
+    if meaningful_change(transcript_raw, transcript):
         raw_path.write_text(f"# {title_raw}\n\n{transcript_raw}\n", encoding="utf-8")
     else:
         raw_path.unlink(missing_ok=True)
