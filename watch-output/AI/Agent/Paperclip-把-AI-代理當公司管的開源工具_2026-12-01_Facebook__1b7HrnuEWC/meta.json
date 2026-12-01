@@ -1,0 +1,224 @@
+{
+  "url": "https://www.facebook.com/share/r/1b7HrnuEWC/",
+  "platform": "Facebook",
+  "video_id": "1b7HrnuEWC",
+  "title": "Paperclip：把 AI 代理當公司管的開源工具",
+  "title_raw": "10K views · 96 reactions | 有人做了一套開源工具，讓你把一整隊 AI 代理當成公司來管，有組織圖、有任務單、有預算上限。 它叫 Paperclip，GitHub 上有約 10.8 萬顆星。跑在你自己電腦上的網頁應用，Claude Code、Codex、Cursor、Gemini CLI、OpenClaw 都能接進來。每個代理有職稱、主管和匯報線，你開任務單交辦，代理在單子底下留言回報；公司、代理、專案都能設花費上限，快到會警示，到頂就暫停。 還有審核關卡、共用技能加版本還原、一個部署開多間公司。一行 npx 指令啟動，免註冊，要 Node 24 以上，MIT 授權。官方寫明聊天連接器還是實驗功能，匿名使用統計預設開著，可以關。 如果手上有一整隊 AI 代理，你會先派它們做哪一件事？ 👇 #AI代理 #開源 #寫程式 #ClaudeCode #AI新聞 | 小礦工挖挖礦",
+  "title_override": "Paperclip：把 AI 代理當公司管的開源工具",
+  "category": "AI/Agent",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {
+    "註冊賬號": 1
+  },
+  "source_hashtags": [
+    "AI代理",
+    "開源",
+    "寫程式",
+    "ClaudeCode",
+    "AI新聞"
+  ],
+  "uploader": "小礦工挖挖礦",
+  "duration": "01:21 (81.1s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-01",
+  "last_updated": "2026-12-01",
+  "known_asr_errors": [
+    {
+      "time": "00:10",
+      "heard": "把Codex這些代理接進來",
+      "expected": "把Claude Code、Codex這些代理接進來",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:11「把 Claude Code」與貼文說明"
+    },
+    {
+      "time": "00:38",
+      "heard": "花費上線／到上線",
+      "expected": "花費上限／到上限",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「設花費上限」與貼文說明"
+    },
+    {
+      "time": "00:45",
+      "heard": "Cloud Codex／Gamini／OpenCloud",
+      "expected": "Claude Code、Codex／Gemini CLI／OpenClaw",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「Claude·Codex·Cursor／Gemini CLI·OpenClaw」與貼文說明"
+    },
+    {
+      "time": "00:51",
+      "heard": "稽核關卡",
+      "expected": "審核關卡",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「審核關卡」與貼文說明"
+    },
+    {
+      "time": "01:02",
+      "heard": "許可權",
+      "expected": "權限",
+      "status": "confirmed",
+      "note": "台灣用語；語意"
+    },
+    {
+      "time": "00:19",
+      "heard": "一夜看完",
+      "expected": "一眼看完",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「儀表板一頁看完」；語意"
+    },
+    {
+      "time": "00:29",
+      "heard": "及時",
+      "expected": "即時",
+      "status": "confirmed",
+      "note": "來源：畫面卡片「留言回報．即時執行」"
+    },
+    {
+      "time": "00:44",
+      "heard": "他不挑代理",
+      "expected": "它不挑代理",
+      "status": "confirmed",
+      "note": "語意"
+    }
+  ],
+  "keywords": [
+    "Paperclip",
+    "AI代理",
+    "代理管理",
+    "組織圖",
+    "任務單",
+    "預算上限",
+    "審核關卡",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "Gemini CLI",
+    "OpenClaw",
+    "npx",
+    "MIT授權"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "Paperclip：把一整隊 AI 代理當公司來管",
+      "note": "作者（頻道「小礦工挖挖礦」，Facebook Reel）介紹開源專案 Paperclip：讓你把一整隊 AI 代理當成一間公司來管，有組織圖、任務單、預算；GitHub 約 10.8 萬顆星（貼文說明）。畫面為 Paperclip 官方 README 導覽影片（作者與專案自述，未查證）。",
+      "keywords": [
+        "Paperclip",
+        "AI代理"
+      ]
+    },
+    {
+      "start": "00:08",
+      "frame": "slide_02.jpg",
+      "title": "跑在自己電腦上的網頁應用，接入各種代理",
+      "note": "它是跑在自己電腦上的網頁應用，把 Claude Code、Codex 這些代理接進來；看起來像任務管理工具，儀表板一頁看完有幾個代理、幾件任務在跑、這個月花了多少錢、還有誰在等你核准。",
+      "keywords": [
+        "本機網頁應用",
+        "儀表板"
+      ]
+    },
+    {
+      "start": "00:19",
+      "frame": "slide_03.jpg",
+      "title": "組織與任務：職稱、主管、匯報線、任務單",
+      "note": "每個代理有職稱（像 CEO、CTO）、有主管和匯報線；目標由上往下交辦，你開一張任務單指派下去，代理在單子底下留言回報，執行中的畫面也能即時看。",
+      "keywords": [
+        "組織圖",
+        "任務單"
+      ]
+    },
+    {
+      "start": "00:31",
+      "frame": "slide_04.jpg",
+      "title": "心跳喚醒：有任務或排程才起來做事",
+      "note": "代理不是一直開著，而是被「心跳」喚醒，有任務或排程才起來做事，也能設定例行工作。",
+      "keywords": [
+        "心跳",
+        "排程"
+      ]
+    },
+    {
+      "start": "00:36",
+      "frame": "slide_05.jpg",
+      "title": "預算：花費上限、快到警示、到頂暫停",
+      "note": "作者說最實用的是預算：公司、代理、專案都能設花費上限，快到時警示，到上限自動暫停，免得迴圈失控燒光額度。",
+      "keywords": [
+        "預算上限",
+        "自動暫停"
+      ]
+    },
+    {
+      "start": "00:44",
+      "frame": "slide_06.jpg",
+      "title": "不挑代理：Claude Code、Codex、Cursor、Gemini CLI、OpenClaw",
+      "note": "它不挑代理，Claude Code、Codex、Cursor、Gemini CLI、OpenClaw 都能接，每個代理可以各自選模型。",
+      "keywords": [
+        "多代理",
+        "模型選擇"
+      ]
+    },
+    {
+      "start": "00:51",
+      "frame": "slide_07.jpg",
+      "title": "審核關卡：新代理要你點頭，可暫停改派或叫停",
+      "note": "新代理要你點頭才能上線，隨時能暫停、改派或直接叫停。",
+      "keywords": [
+        "審核關卡"
+      ]
+    },
+    {
+      "start": "00:56",
+      "frame": "slide_08.jpg",
+      "title": "技能共用與版本還原；一個部署開多間公司",
+      "note": "技能可以全隊共用，每次修改都有版本記錄、改壞了能還原；同一個部署能開好幾間公司，任務、代理與權限各自分開，整個組織還能匯出匯入。",
+      "keywords": [
+        "技能共用",
+        "多公司"
+      ]
+    },
+    {
+      "start": "01:06",
+      "frame": "slide_09.jpg",
+      "title": "啟動與授權：一行 npx、免註冊、Node 24 以上、MIT",
+      "note": "一行 npx 指令就能啟動，不用註冊帳號，要 Node 24 以上，MIT 授權。",
+      "keywords": [
+        "npx",
+        "MIT授權"
+      ]
+    },
+    {
+      "start": "01:11",
+      "frame": "slide_10.jpg",
+      "title": "官方提醒與結語：聊天連接器為實驗功能、統計可關",
+      "note": "官方寫明聊天和郵件連接器還是實驗功能，匿名使用統計預設開著、設定一個環境變數就能關；結尾問「如果手上有一整隊 AI 代理，你會先派它們做哪一件事？」。",
+      "keywords": [
+        "實驗功能",
+        "匿名統計"
+      ]
+    }
+  ],
+  "video_type": "short-talk",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "投影片",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-01",
+    "fixes": 13,
+    "note": "畫面字卡、字幕與貼文說明核對；無推測項"
+  }
+}
