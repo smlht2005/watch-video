@@ -7,7 +7,7 @@ video_id: "19rAaXNSaQ"
 uploader: "小礦工挖挖礦"
 category: "AI/github"
 date: "2026-12-01"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/github/Scrapling-Python-開源網頁爬取框架_2026-12-01_Facebook__19rAaXNSaQ"
 generated_by: watch-archive
 aliases:
@@ -29,6 +29,14 @@ tags:
   - "MCP"
   - "BSD三條款"
   - "GitHub"
+related:
+  - "[[github_Scrapling：整合請求、隱形瀏覽器與解析的 Python 爬取框架]]"
+  - "[[github_網站改版時用相似度演算法找回元素]]"
+  - "[[github_整站爬取：爬蟲類別、自動節流、暫停續爬]]"
+  - "[[github_一行程式把網頁轉成 Markdown 餵給 AI]]"
+  - "[[github_MCP 伺服器與技能：讓 AI 代理直接抓資料]]"
+  - "[[github_效能比較：文字擷取比 BeautifulSoup＋lxml 快約 785 倍（專案自測）]]"
+  - "[[github_抓資料前先看使用條款，別抓個資、別灌爆伺服器]]"
 ---
 
 # Scrapling：Python 開源網頁爬取框架
@@ -204,6 +212,16 @@ README裡的測試 文字擷取速度比BeautifulSoup搭lxml 快了約785倍.
 
 先說前提，抓資料之前，要先看該網站的使用條款，別抓個資，也別一次灌爆別人的伺服器，想要這個工具嗎，留言爬蟲，我傳給你。
 
+
+## 知識點
+
+- [[github_Scrapling：整合請求、隱形瀏覽器與解析的 Python 爬取框架]]
+- [[github_網站改版時用相似度演算法找回元素]]
+- [[github_整站爬取：爬蟲類別、自動節流、暫停續爬]]
+- [[github_一行程式把網頁轉成 Markdown 餵給 AI]]
+- [[github_MCP 伺服器與技能：讓 AI 代理直接抓資料]]
+- [[github_效能比較：文字擷取比 BeautifulSoup＋lxml 快約 785 倍（專案自測）]]
+- [[github_抓資料前先看使用條款，別抓個資、別灌爆伺服器]]
 
 ## 補充資料
 

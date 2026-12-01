@@ -9,7 +9,14 @@
   "AI/學了10遍還不會？ 可能從第1步就錯了.md"
  ],
  "19rAaXNSaQ": [
-  "AI/github/Scrapling：Python 開源網頁爬取框架.md"
+  "AI/github/Scrapling：Python 開源網頁爬取框架.md",
+  "知識點/github_MCP 伺服器與技能：讓 AI 代理直接抓資料.md",
+  "知識點/github_Scrapling：整合請求、隱形瀏覽器與解析的 Python 爬取框架.md",
+  "知識點/github_一行程式把網頁轉成 Markdown 餵給 AI.md",
+  "知識點/github_抓資料前先看使用條款，別抓個資、別灌爆伺服器.md",
+  "知識點/github_效能比較：文字擷取比 BeautifulSoup＋lxml 快約 785 倍（專案自測）.md",
+  "知識點/github_整站爬取：爬蟲類別、自動節流、暫停續爬.md",
+  "知識點/github_網站改版時用相似度演算法找回元素.md"
  ],
  "19wM8h9Hdy": [
   "身心生活/Padmasana is not painful if you do this way.md"
