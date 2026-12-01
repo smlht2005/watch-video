@@ -12,4 +12,8 @@
 
 7. **提交並給確認連結**（先確認 `meta.json.second_pass.done`；2026-11-21 起歸檔的影片沒標記時 `review_links.py` 會拒絕輸出，見 proofread.md）：在 `claude/...` 分支 commit 並 push（不強制 push、不重用已合併分支），然後跑 `python3 scripts/review_links.py watch-output/<領域>/<資料夾>`，把輸出的連結（資料夾、報告 md／docx、摘要、中譯、與 `main` 的差異）貼給使用者確認。**使用者確認前不開 PR、不 merge**；連結指向分支，未合併也打得開。`review_links.py` 也會印 `knowledge.md`／`links.md` 連結與編號的知識點候選清單：**回覆必須貼這份連結與清單**，請使用者用編號回答「確認 1,3,5／刪 2／改 4」。回覆同時列出需要使用者確認的判斷（領域是否合適、標題、標「推測」的校正）。有 `waitConfirm/` 時，`review_links.py` 會多印本機 `index.md` 路徑（GitHub 上看不到音檔，請使用者在本機點 ▶ 重聽）。
 
+   **回覆固定格式（2026-12-01 起，每次歸檔回覆都一樣）**：先跑 `python3 scripts/review_links.py watch-output/<領域>/<資料夾> --reply`，把輸出的骨架**整份**貼進回覆，只填兩段 `<<Claude 填…>>`（「這次做了什麼」「需要你確認的判斷」）。固定五段、順序不變：這次做了什麼／連結／知識點候選／需要你確認的判斷／目前狀態。**連結段的第一個一定是「報告（report.md）」**；不得用 `sed`、`head`、`cut`、`grep` 截取 `review_links.py` 的輸出（曾因此漏掉報告連結），也不要自己手寫連結；腳本印出 `WARNING: 找不到 *_report.md` 時先跑 `build_report.py`，不要在沒有報告連結時回覆。
+   **確認並合併後的回覆（固定三行）**：① PR 連結與 merge commit；② 知識點筆記數與分支狀態；③ 報告連結（合併後用 `review_links.py <資料夾> --ref main` 的「報告（report.md）」那一行，指向 `main`）。
+   **為什麼要固定**：`review_links.py` 以前依檔名排序，檔名在 2026-11-25 改成「標題_日期_平台__ID_report.md」後，報告行的位置隨標題首字（數字／英文／中文）而變，用 `sed -n '2p;3p'` 之類截取就會漏掉。現在由腳本固定順序（報告第一），回覆格式也由 `--reply` 固定。
+
 8. **確認後開 PR 並 merge**：使用者確認（或指出要修改的地方，改完再重給連結）後，才開 PR；合併方式依使用者指示（PR + Squash and merge，或直接合併），使用者沒說就先問。

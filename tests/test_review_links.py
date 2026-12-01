@@ -44,5 +44,54 @@ class Gitignore(unittest.TestCase):
             self.assertEqual(run.returncode, 0, f"{path} should be gitignored")
 
 
+class FixedOrder(unittest.TestCase):
+    """報告連結永遠第一個（2026-12-01 修正：以前依檔名排序，標題首字不同，報告的位置每次都不一樣，被 sed／head 截掉就消失）。"""
+
+    OTHERS = ["knowledge.md", "mindmap.md", "mindmap.png", "summary.md", "meta.json", "transcript.md"]
+
+    def labels(self, names):
+        return [label for label, _ in rl.labelled_files(iter(names))]  # an iterator on purpose
+
+    def test_report_is_first_whatever_the_title_starts_with(self):
+        for title in ("0050-每月買", "Padmasana-is-not", "放量上漲容易回調", "a-lowercase", "~odd"):
+            names = self.OTHERS + [f"{title}_2026-11-26_TikTok__123_report.md"]
+            self.assertEqual(self.labels(names)[0], "報告（report.md）", title)
+
+    def test_fixed_labels_and_order(self):
+        names = self.OTHERS + ["中文標題_2026-11-26_TikTok__1_report.md", "中文標題_2026-11-26_TikTok__1_report.docx", "transcript.zh.md", "supplement.md"]
+        self.assertEqual(self.labels(names), [
+            "報告（report.md）", "報告（report.docx）", "摘要（summary.md）", "中譯（transcript.zh.md）", "補充資料（supplement.md）",
+            "思維導圖（mindmap.md）", "思維導圖（mindmap.png）", "知識點候選（knowledge.md）"])
+
+    def test_unrelated_files_are_dropped(self):
+        self.assertEqual(self.labels(["meta.json", "transcript.md", "frames.json"]), [])
+
+    def test_build_links_accepts_label_pairs(self):
+        links = rl.build_links("o/r", "br", "dir", [("報告（report.md）", "x_report.md")])
+        self.assertEqual(links[1][0], "報告（report.md）")
+        self.assertTrue(links[1][1].endswith("/dir/x_report.md"))
+
+
+class ReplyBlock(unittest.TestCase):
+    def test_fixed_sections_in_fixed_order_and_report_first(self):
+        links = rl.build_links("o/r", "br", "dir", [("報告（report.md）", "x_report.md"), ("摘要（summary.md）", "summary.md")])
+        out = rl.reply_block(links, [], ["知識點候選（請用編號回覆）：", "  1. A"], "br")
+        heads = [l for l in out.splitlines() if l.startswith("## ")]
+        self.assertEqual(heads, ["## 這次做了什麼", "## 連結", "## 知識點候選", "## 需要你確認的判斷", "## 目前狀態"])
+        self.assertLess(out.index("[報告（report.md）]"), out.index("[摘要（summary.md）]"))
+        self.assertIn("  1. A", out)
+        self.assertIn("不開 PR、不 merge", out)
+
+    def test_no_candidates_says_so(self):
+        self.assertIn("（無候選", rl.reply_block([("資料夾", "u")], [], [], "br"))
+
+class RefAndCompare(unittest.TestCase):
+    def test_no_compare_link_when_pointing_at_main(self):
+        self.assertFalse(any("compare" in url for _, url in rl.build_links("o/r", "main", "dir", [])))
+
+    def test_compare_link_kept_for_a_feature_branch(self):
+        self.assertTrue(any(url.endswith("compare/main...br") for _, url in rl.build_links("o/r", "br", "dir", [])))
+
+
 if __name__ == "__main__":
     unittest.main()
