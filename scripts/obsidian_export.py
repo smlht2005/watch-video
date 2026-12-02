@@ -38,6 +38,7 @@ DEFAULT_VAULT = ROOT / "obsidian-vault"
 MARK = "generated_by: watch-archive"
 MANIFEST = ".watch-archive.json"  # {video_id: [vault-relative paths we wrote]}; the only proof a file is ours
 WIKI_RE = re.compile(r"\[\[([^\]|#]+)(?:[#|][^\]]*)?\]\]")
+NAME_MAX_BYTES = 230  # and at most this many UTF-8 bytes: file systems allow 255, " (<id>) N.md" needs ~20; existing names stay as they are
 NAME_MAX = 100  # note file names keep this many characters (60 cut real titles such as '…part2' to '…part')
 UNSAFE = re.compile(r'[\\/:*?"<>|#^\[\]]')  # characters Windows or Obsidian link names cannot hold
 
@@ -47,8 +48,17 @@ def q(v) -> str:
     return json.dumps(str(v), ensure_ascii=False)
 
 
+def clip_bytes(name: str, limit: int = None) -> str:
+    """Cut `name` so its UTF-8 form fits `limit` bytes: Linux file names stop at 255 bytes, and a CJK character is 3
+    (100 Chinese characters are already 300); the budget leaves room for ' (<id>) N.md'."""
+    limit = NAME_MAX_BYTES if limit is None else limit
+    while len(name.encode("utf-8")) > limit:
+        name = name[:-1]
+    return name.strip()
+
+
 def safe_name(title: str) -> str:
-    return UNSAFE.sub("", title).strip()[:NAME_MAX].strip() or "note"
+    return clip_bytes(UNSAFE.sub("", title).strip()[:NAME_MAX].strip()) or "note"
 
 
 def tag_of(word: str) -> str:
@@ -424,12 +434,15 @@ def domain_prefix(cat: str) -> str:
     return safe_name(cat.rpartition("/")[2] or cat)
 
 
+def point_base(title: str, cat: str = "") -> str:
+    """File name (no extension) of a knowledge point: '<domain-or-subdomain>_<title>', cut to the byte budget."""
+    base = safe_name(title)
+    return clip_bytes(f"{domain_prefix(cat)}_{base}") if cat else base
+
+
 def point_note_path(vault: Path, title: str, vid: str, manifest: dict, taken=(), cat: str = "") -> Path:
     """<vault>/知識點/<domain-or-subdomain>_<title>.md; another video's (or the user's) note of that name is never overwritten."""
-    base = safe_name(title)
-    if cat:
-        base = f"{domain_prefix(cat)}_{base}"
-    return free_path(vault, vault / POINT_DIR, base, vid, manifest, taken)
+    return free_path(vault, vault / POINT_DIR, point_base(title, cat), vid, manifest, taken)
 
 
 def point_md(pt: dict, meta: dict, vid: str, cat: str, note_stem: str, tags: list, image_rel: str = "",
@@ -500,13 +513,13 @@ def export(dest: Path, vault: Path, with_pages: bool = False) -> list:
     # name (identical, or equal in their first NAME_MAX characters) would overwrite each other: keep the first only
     point_paths, by_name = {}, {}
     for pt in points:
-        key = safe_name(pt["title"])
+        key = point_base(pt["title"], cat)
         if key in by_name:
-            problems.append(f"知識點「{pt['title']}」與「{by_name[key]}」的檔名相同（標題重複或前 {NAME_MAX} 字相同），已略過後者，請改名")
+            problems.append(f"知識點「{pt['title']}」與「{by_name[key]}」的檔名相同（標題重複，或長標題截斷後相同），已略過後者，請改名")
             continue
         by_name[key] = pt["title"]
         point_paths[pt["title"]] = point_note_path(vault, pt["title"], vid, manifest, set(point_paths.values()), cat)
-    points = [pt for pt in points if pt["title"] in point_paths and by_name.get(safe_name(pt["title"])) == pt["title"]]
+    points = [pt for pt in points if pt["title"] in point_paths and by_name.get(point_base(pt["title"], cat)) == pt["title"]]
     sop_src = next(iter(sorted((dest / "kb").glob("*_操作SOP.md"))), None) if (dest / "kb").is_dir() else None
     targets_sop = [sop_src.stem] if sop_src else []
 

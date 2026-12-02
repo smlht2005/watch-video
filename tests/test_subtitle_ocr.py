@@ -342,6 +342,9 @@ class Locks(unittest.TestCase):
     def test_garbled_lock_is_stale(self):
         d = self.dir()
         so.lock_path(d, 0).write_text("", encoding="utf-8")
+        self.assertFalse(so.claim_segment(d, 0))  # just created: its taker may still be writing it
+        old = __import__("time").time() - so.LOCK_WRITE_GRACE - 1
+        os.utime(so.lock_path(d, 0), (old, old))
         self.assertTrue(so.claim_segment(d, 0))
 
     def test_real_pid_check(self):
