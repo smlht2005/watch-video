@@ -13,13 +13,13 @@
 ## 流程圖文字版
 
 ```text
-網址 ─▶ 0 環境 ─▶ 1 選參數(不強制 --lang；長錄影加 --timestamps/--resolution；本地轉錄加 --local；講座／講經加 --clean-fillers) ─▶ 2 歸檔(下載→平台字幕或 Groq／WhisperX 轉錄→偵測語言→中文轉繁體→詞典校正→(講座／講經)去語助詞→截圖→報告)
-     ─▶ 3 校稿(先驗收：語言錯／重複幻覺／30 秒漏轉（已自動補漏）／提示詞外洩→保存舊稿後回到 2 重跑、兩次互補；第一輪批次替換（佛經講解座且有燒入字幕才加做字幕 OCR 比對，超過 30 分鐘自動分段、可續跑、--background 低負載）→第二輪逐行重讀全文；佛學／講經：推測詞用 clip_check.py --wait-confirm 剪音檔給使用者聽音確認) ─▶ 4a 看截圖分投影片或主題(slides；明說步驟的影片一步驟一段一張圖，否則每段 2–4 分鐘；pick_frames.py 逐秒挑「對到重點」的截圖並人工確認；截圖不足→補 cue 回到 2 重跑；講者交疊→改挑乾淨投影片)
+網址 ─▶ 0 環境 ─▶ 1 選參數(不強制 --lang；長錄影加 --timestamps/--resolution；本地轉錄加 --local；講座／講經加 --clean-fillers；養生健身／游泳自動標 video_type exercise) ─▶ 2 歸檔(下載→平台字幕或 Groq／WhisperX 轉錄→偵測語言→中文轉繁體→詞典校正→(講座／講經)去語助詞→截圖→報告)
+     ─▶ 3 校稿(先驗收：語言錯／重複幻覺／30 秒漏轉（已自動補漏）／提示詞外洩→保存舊稿後回到 2 重跑、兩次互補；第一輪批次替換（佛經講解座且有燒入字幕才加做字幕 OCR 比對，超過 30 分鐘自動分段、可續跑、--background 低負載）→第二輪逐行重讀全文；佛學／講經：推測詞用 clip_check.py --wait-confirm 剪音檔給使用者聽音確認) ─▶ 4a 看截圖分投影片或主題(slides；明說步驟的影片一步驟一段一張圖；動作類影片不論有無序數一動作一段＋cues 六欄＋開場／結語不編號＋安全提醒；否則每段 2–4 分鐘；pick_frames.py 逐秒挑「對到重點」的截圖並人工確認；截圖不足→補 cue 回到 2 重跑；講者交疊→改挑乾淨投影片)
      ─▶ 4b 補內容(摘要/關鍵字/校正/思維導圖 mindmap.md；非中文→transcript.zh.md) ─▶ 4c 補充資料(選用 supplement.md；畫面有講者沒唸的原文→逐字抄進補充；有原講稿→二次校對) ─▶ 4d 電腦工具教學→操作 SOP(選用 sop.md) ─▶ 5 重建報告 ─▶ 5b 目視檢查 ─▶ 6 交付 ─▶ 7 提交＋給確認連結 ─▶ 使用者確認 ─▶ 8 PR＋merge
 ```
 
 ## 重新產生流程圖 PNG
 
 藍＝腳本自動、橘＝Claude 判斷、綠＝交付；黃色虛線是兩條重跑回圈：「截圖不足時補 cue 重跑」（4a→2）與「語言錯／整段漏轉時重跑」（3→2）；圖源 `docs/watch-archive-flow.svg`。改圖後重新產生 PNG：
-- 雲端（Linux）：`/opt/pw-browsers/chromium-1194/chrome-linux/chrome --headless --no-sandbox --hide-scrollbars --window-size=1600,1100 --screenshot=docs/watch-archive-flow.png file://$PWD/docs/watch-archive-flow.svg`，再用 PIL 裁成 1600×900（視窗外框會吃掉底部，故先開大再裁）。
+- 雲端（Linux）：Chromium 路徑會隨版本變（如 `/opt/pw-browsers/chromium-1243/`），改用 Playwright：`node -e "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:900}});await p.goto('file://'+process.cwd()+'/docs/watch-archive-flow.svg');await p.screenshot({path:'docs/watch-archive-flow.png',clip:{x:0,y:0,width:1600,height:900}});await b.close()})()"`（直接 1600×900，不必裁）。
 - Windows：`"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless --disable-gpu --hide-scrollbars --window-size=1600,900 --screenshot=<絕對路徑>\docs\watch-archive-flow.png file:///<絕對路徑>/docs/watch-archive-flow.svg`（直接 1600×900，不必裁）。微軟正黑體比文泉驛寬，改字後要看圖確認沒有超出方框。
