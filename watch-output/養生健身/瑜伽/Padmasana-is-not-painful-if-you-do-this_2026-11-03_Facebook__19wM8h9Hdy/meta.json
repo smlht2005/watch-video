@@ -5,7 +5,7 @@
   "title": "Padmasana is not painful if you do this way",
   "title_raw": "164K views · 2.5K reactions | Padmasana is not painful if you do this way | Prashant Jakhmola",
   "title_override": "",
-  "category": "瑜伽",
+  "category": "養生健身/瑜伽",
   "whisper_hints": {
     "language": "auto",
     "prompt": ""
@@ -105,7 +105,7 @@
       ]
     }
   ],
-  "video_type": "",
+  "video_type": "exercise",
   "clean_fillers": "auto",
   "sop_mode": "off"
 }

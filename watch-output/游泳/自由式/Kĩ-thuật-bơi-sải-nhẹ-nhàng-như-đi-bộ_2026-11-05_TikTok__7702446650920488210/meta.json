@@ -100,7 +100,7 @@
       ]
     }
   ],
-  "video_type": "",
+  "video_type": "exercise",
   "clean_fillers": "auto",
   "sop_mode": "auto"
 }

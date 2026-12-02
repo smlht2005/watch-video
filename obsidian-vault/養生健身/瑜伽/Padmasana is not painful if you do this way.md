@@ -5,16 +5,16 @@ source: "https://www.facebook.com/share/v/19wM8h9Hdy/"
 platform: "Facebook"
 video_id: "19wM8h9Hdy"
 uploader: "Prashant Jakhmola"
-category: "身心生活"
+category: "養生健身/瑜伽"
 date: "2026-11-03"
 status: unreviewed
-origin_folder: "watch-output/身心生活/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy"
+origin_folder: "watch-output/養生健身/瑜伽/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy"
 generated_by: watch-archive
 aliases:
   - "Padmasana is not painful if you do this way"
 tags:
   - "watch-archive"
-  - "身心生活"
+  - "養生健身/瑜伽"
   - "蓮花坐"
   - "Padmasana"
   - "瑜伽"
@@ -26,6 +26,8 @@ tags:
 ---
 
 # Padmasana is not painful if you do this way
+
+> ⚠️ 動作與效果為講者主張，未查證；有傷病或疼痛者請先諮詢醫師或物理治療師。
 
 ## 思維導圖
 
@@ -49,9 +51,9 @@ tags:
 
 ### 主題 1：蓮花坐為何會痛：膝蓋是屈戌關節（00:00–00:33）
 
-![00:00](../_attachments/19wM8h9Hdy/frame_0007.jpg)
+![00:00](../../_attachments/19wM8h9Hdy/frame_0008.jpg)
 
-**重點：** 講者說膝蓋是屈戌關節，只能彎曲與伸直；蓮花坐看似扭轉膝蓋，其實動作應來自髖關節。畫面以關節圖說明。（講者主張，未查證）
+**重點：** 講者說膝蓋是屈戌（鉸鏈）關節，只能彎曲與伸直；蓮花坐看似扭轉膝蓋，把腿抬起來的動作其實來自髖關節。圖為講者示範抬腿（00:17 另有一張關節構造圖，標題被裁切）。（講者主張，未查證）
 
 **標籤：** #膝蓋 #屈戌關節 #髖關節
 
@@ -61,9 +63,9 @@ how to perform and achieve padmasana, the lotus pose, so you don't feel pain and
 
 ### 主題 2：準備一：膝不扭轉，抓腿推伸展髖（00:33–01:11）
 
-![00:33](../_attachments/19wM8h9Hdy/frame_0019.jpg)
+![00:33](../../_attachments/19wM8h9Hdy/frame_0020.jpg)
 
-**重點：** 先彎曲並確認膝蓋沒有扭轉，抱住腿往前推，伸展髖與臀肌，減輕蓮花坐對下背與薦骨的壓力；停留 5–10 次呼吸（講者建議）。
+**重點：** 先彎曲並確認膝蓋沒有扭轉，用力抓住小腿往前推，伸展髖與臀肌，減輕蓮花坐對下背與薦骨的壓力；停留 5–10 次呼吸（講者建議）。圖為抱腿推伸的畫面。
 
 **標籤：** #髖伸展 #5–10 次呼吸
 
@@ -73,9 +75,9 @@ of the knee which comes directly from the here joint so remember in padmasana yo
 
 ### 主題 3：換邊與扭轉：髖要放下（01:11–01:41）
 
-![01:11](../_attachments/19wM8h9Hdy/frame_0030.jpg)
+![01:11](../../_attachments/19wM8h9Hdy/frame_0032.jpg)
 
-**重點：** 另一側同樣做法：先確認沒有扭轉，抱腿放到另一側再扭轉；扭轉時髖要放下而不是抬起，才能伸展後側臀肌。
+**重點：** 換另一側，同樣先確認沒有扭轉，把整條腿抱起放到另一側再扭轉；扭轉時一手撐地、髖要放下而不是抬起，才能伸展後側臀肌。圖為扭轉時髖放下的畫面。
 
 **標籤：** #扭轉 #臀肌
 
@@ -85,9 +87,9 @@ to feel the stretch gently so you are ready other side the same way you're strai
 
 ### 主題 4：蝴蝶式作為前置準備（01:41–02:13）
 
-![01:41](../_attachments/19wM8h9Hdy/frame_0042.jpg)
+![01:41](../../_attachments/19wM8h9Hdy/frame_0042.jpg)
 
-**重點：** 講者稱蓮花坐前蝴蝶式非常重要，鼠蹊要有足夠柔軟度；並提出兩種進入蓮花坐的方式：旋轉彎曲，或完全彎曲放下再把腳拉近。
+**重點：** 講者稱蓮花坐前蝴蝶式非常重要，鼠蹊要有足夠柔軟度；並提出兩種進入蓮花坐的方式：旋轉彎曲，或完全彎曲放下再把腳拉近。圖為蝴蝶式。
 
 **標籤：** #蝴蝶式 #鼠蹊柔軟度
 
@@ -97,9 +99,9 @@ drop it out and how you drop it it means you should have a good flexibility in t
 
 ### 主題 5：安全抬腿：髖內旋（02:13–02:49）
 
-![02:13](../_attachments/19wM8h9Hdy/frame_0049.jpg)
+![02:13](../../_attachments/19wM8h9Hdy/frame_0050.jpg)
 
-**重點：** 要把腳放到另一條腿上時會有扭轉，講者示範安全做法：把整條腿從下方抬起，做髖關節內旋並來回擺動。畫面標示「Step-2」；結尾有「Complete video on YouTube」與帳號字樣。此段逐字稿片段化（見校正備註）。
+**重點：** 要把腳放到另一條腿上時會產生一點扭轉，講者示範較安全的做法：把整條腿從下方抬起，做髖關節內旋並來回擺動，再放下。圖為把腳抱到另一條腿上的畫面；02:16 起畫面有「Step-2」標籤，結尾有「Complete video on YouTube」與帳號字樣。此段逐字稿片段化（見校正備註）。
 
 **標籤：** #髖內旋 #Step-2
 
@@ -110,5 +112,5 @@ In step come the other leg because now you need to take this foot on top of the 
 
 ## 來源
 
-- 原始資料夾：`watch-output/身心生活/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy`
+- 原始資料夾：`watch-output/養生健身/瑜伽/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy`
 - 逐字稿來源：whisper (groq)
