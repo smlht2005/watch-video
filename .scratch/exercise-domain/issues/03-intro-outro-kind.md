@@ -4,12 +4,12 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] `kind: intro/outro` → 「開場：標題（時間）」「結語：標題（時間）」
-- [ ] 編號只數沒有 `kind` 的段，從 1 連號
-- [ ] 沒有 `kind` 的既有 fixture 輸出逐字不變
-- [ ] Obsidian `section_anchors` 與知識點出處連結指向新標題仍可解析
-- [ ] carousel（第 N 頁）行為不變
+- [x] `kind: intro/outro` → 「開場：標題（時間）」「結語：標題（時間）」
+- [x] 編號只數沒有 `kind` 的段，從 1 連號
+- [x] 沒有 `kind` 的既有 fixture 輸出逐字不變
+- [x] Obsidian `section_anchors` 與知識點出處連結指向新標題仍可解析
+- [x] carousel（第 N 頁）行為不變
 
 **Spec:** `.scratch/exercise-domain/spec.md`

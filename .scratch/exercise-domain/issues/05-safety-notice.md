@@ -4,11 +4,11 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] exercise 報告 md 有提醒行、位置在摘要之前
-- [ ] Obsidian 影片筆記開頭有同一行
-- [ ] docx 轉換後含提醒
-- [ ] 非 exercise 影片沒有提醒、輸出不變
+- [x] exercise 報告 md 有提醒行、位置在摘要之前
+- [x] Obsidian 影片筆記開頭有同一行
+- [x] docx 轉換後含提醒
+- [x] 非 exercise 影片沒有提醒、輸出不變
 
 **Spec:** `.scratch/exercise-domain/spec.md`

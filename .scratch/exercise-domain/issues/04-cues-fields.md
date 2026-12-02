@@ -4,11 +4,11 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] `cues` 依 JSON 順序渲染成粗體欄位名條列
-- [ ] `note` 與 `cues` 可並存，`note` 在前
-- [ ] 沒有 `cues` 時輸出不變
-- [ ] Obsidian 影片筆記帶出同樣條列；docx 正常轉換
+- [x] `cues` 依 JSON 順序渲染成粗體欄位名條列
+- [x] `note` 與 `cues` 可並存，`note` 在前
+- [x] 沒有 `cues` 時輸出不變
+- [x] Obsidian 影片筆記帶出同樣條列；docx 正常轉換
 
 **Spec:** `.scratch/exercise-domain/spec.md`

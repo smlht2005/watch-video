@@ -159,6 +159,7 @@ def strip_h1(md: str) -> str:
     return re.sub(r"\A# .*\n+", "", md)
 
 
+EXERCISE_NOTICE = "> ⚠️ 動作與效果為講者主張，未查證；有傷病或疼痛者請先諮詢醫師或物理治療師。"  # video_type exercise
 DEFAULT_SECTION_LABEL = "主題"  # most videos (interviews, talks, demos) have no slides; "投影片" only when set in meta
 
 
@@ -172,20 +173,31 @@ def section_label(meta, n: int) -> str:
     return f"{label} {n}"
 
 
+KIND_LABELS = {"intro": "開場", "outro": "結語"}  # slides[].kind: an unnumbered opening / closing section
+
+
 def slide_blocks(meta, segs):
-    """One block per slide: one frame, optional note, then the transcript spoken while it is on screen."""
+    """One block per slide: one frame, optional note and cues (fixed fields, e.g. 起始姿勢), then the transcript
+    spoken while it is on screen. A slide with kind intro/outro is headed 開場／結語 and not numbered; the others
+    are numbered from 1 (an image post keeps its page numbers)."""
     slides = sorted(meta["slides"], key=lambda x: to_sec(x["start"]))
     carousel = meta.get("media_type") == "carousel"  # image post: page N sits at 00:0N, no real timeline
     end = "" if carousel else meta.get("duration", "").split(" ")[0]
-    L = []
+    L, num = [], 0
     for n, sl in enumerate(slides):
         nxt = slides[n + 1]["start"] if n + 1 < len(slides) else end
         lo, hi = to_sec(sl["start"]), (to_sec(nxt) if nxt else 10 ** 9)
         title = f"：{sl['title']}" if sl.get("title") else ""
         span = "" if carousel else f"（{sl['start']}–{nxt}）"
-        L += [f"### {section_label(meta, n + 1)}{title}{span}", ""] + ([f"![{sl['start']}](frames/{sl['frame']})", ""] if sl.get("frame") else [])  # audio-only: no frame
+        kind = None if carousel else KIND_LABELS.get(sl.get("kind"))
+        if kind is None:
+            num += 1
+        label = kind or section_label(meta, n + 1 if carousel else num)
+        L += [f"### {label}{title}{span}", ""] + ([f"![{sl['start']}](frames/{sl['frame']})", ""] if sl.get("frame") else [])  # audio-only: no frame
         if sl.get("note"):
             L += [f"**重點：** {sl['note']}", ""]
+        if isinstance(sl.get("cues"), dict) and sl["cues"]:
+            L += [f"- **{k}：** {v}" for k, v in sl["cues"].items()] + [""]
         if sl.get("keywords"):
             L += ["**標籤：** " + " ".join(f"#{k}" for k in sl["keywords"]), ""]
         L += text_lines(meta, segs, lo, hi)
@@ -318,6 +330,8 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     if meta.get("keywords"):
         L.append("- **關鍵字：** " + " ".join(f"#{k}" for k in meta["keywords"]))
     L.append("")
+    if meta.get("video_type") == "exercise":
+        L += [EXERCISE_NOTICE, ""]
     L += ["## 摘要與名詞說明", "", close_open_fence(strip_h1(summary).strip()), ""]
     if meta.get("sop_mode") != "off":
         L += sop_lines(dest, frames)
@@ -407,7 +421,7 @@ def build_kb(dest: Path, meta, frames):
     return out
 
 
-# ---------- Markdown -> docx (small subset: headings, tables, bullets, images, **bold**, `code`) ----------
+# ---------- Markdown -> docx (small subset: headings, tables, bullets, > notices, images, **bold**, `code`) ----------
 
 def set_font(run, size=None, bold=None, mono=False):
     name = "Consolas" if mono else CJK_FONT
@@ -593,6 +607,8 @@ def md_to_docx(dest: Path, md: str, out: Path, kw=None, max_img_h=9, diagrams=fr
                 buf.seek(0)
                 doc.add_picture(buf, width=Cm(width_cm))
                 doc.paragraphs[-1].alignment = WD_ALIGN_PARAGRAPH.CENTER
+        elif line.startswith("> "):  # a one-line notice (e.g. the exercise safety notice): plain paragraph, no marker
+            add_inline(doc.add_paragraph(), line[2:].strip(), local=local)
         elif line.lstrip().startswith("- "):  # also indented sub-items under a numbered step
             add_inline(doc.add_paragraph(style="List Bullet"), line.lstrip()[2:], local=local)
         elif line.strip():

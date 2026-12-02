@@ -30,7 +30,7 @@ import shutil
 import sys
 from pathlib import Path
 
-from build_report import IMG_RE, gallery, read_segs, strip_h1 as _strip_h1, to_sec  # one copy shared with the report
+from build_report import EXERCISE_NOTICE, IMG_RE, gallery, read_segs, strip_h1 as _strip_h1, to_sec  # one copy shared with the report
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_ROOT = ROOT / "watch-output"
@@ -525,6 +525,8 @@ def export(dest: Path, vault: Path, with_pages: bool = False) -> list:
     front += ["---", ""]
 
     body = [f"# {title}", ""]
+    if meta.get("video_type") == "exercise":
+        body += [EXERCISE_NOTICE, ""]
     outline = mind_map_text(dest)
     if outline:
         body += ["## 思維導圖", "", outline, ""]
