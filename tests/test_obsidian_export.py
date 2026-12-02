@@ -245,15 +245,15 @@ class KnowledgePoints(Fixture):
     def test_only_confirmed_points_become_atomic_notes_with_source_and_default_flag(self):
         oe.export(self.folder(), self.vault)
         names = sorted(p.stem for p in self.pts().glob("*.md"))
-        self.assertEqual(names, ["沒填標示的點", "連結是在定義關係"])
-        text = (self.pts() / "連結是在定義關係.md").read_text(encoding="utf-8")
+        self.assertEqual(names, ["AI_沒填標示的點", "AI_連結是在定義關係"])
+        text = (self.pts() / "AI_連結是在定義關係.md").read_text(encoding="utf-8")
         self.assertIn("type: knowledge-point", text)
         self.assertIn("claim: \"講者／作者主張，未查證\"", text)
         self.assertIn("> 「第一頁文字」", text)
         self.assertIn("- [[知識管理]]｜上位概念：主題", text)
         self.assertIn("[[測試影片]]", text)  # provenance link is automatic
         video = (self.vault / "AI" / "測試影片.md").read_text(encoding="utf-8")
-        self.assertIn("- [[連結是在定義關係]]", video)
+        self.assertIn("- [[AI_連結是在定義關係]]", video)
         self.assertIn("status: reviewed", video)
         self.assertNotIn("還沒確認的點", video + "".join(p.read_text(encoding="utf-8") for p in self.pts().glob("*.md")))
 
@@ -262,10 +262,10 @@ class KnowledgePoints(Fixture):
         d = self.folder()
         Image.new("RGB", (3000, 2000), (9, 9, 9)).save(d / "frames" / "slide_01.jpg")
         oe.export(d, self.vault)
-        text = (self.pts() / "連結是在定義關係.md").read_text(encoding="utf-8")
+        text = (self.pts() / "AI_連結是在定義關係.md").read_text(encoding="utf-8")
         self.assertIn("![出處圖](../_attachments/abc123/slide_01.jpg)", text)
         self.assertLessEqual(max(Image.open(self.vault / "_attachments" / "abc123" / "slide_01.jpg").size), oe.IMG_MAX)
-        self.assertIn("slide_01.jpg", (self.pts() / "沒填標示的點.md").read_text(encoding="utf-8"))  # 00:31 -> nearest frame
+        self.assertIn("slide_01.jpg", (self.pts() / "AI_沒填標示的點.md").read_text(encoding="utf-8"))  # 00:31 -> nearest frame
 
     def test_no_headings_means_all_candidates_and_a_warning(self):
         import contextlib
@@ -340,10 +340,13 @@ class ReviewRegressions(Fixture):
         err = io.StringIO()
         with contextlib.redirect_stderr(err):
             oe.export(d, self.vault)
-        self.assertEqual(len(list((self.vault / "知識點").glob("*.md"))), 1)
+        notes = list((self.vault / "知識點").glob("*.md"))
+        self.assertEqual(len(notes), 1)
+        self.assertLessEqual(len(notes[0].name.encode("utf-8")), 255)  # Linux limit: 100 CJK chars alone are 300 bytes
+        self.assertTrue(notes[0].stem.startswith("AI_長"))
         self.assertIn("檔名相同", err.getvalue())
         video = next((self.vault / "AI").glob("*.md")).read_text(encoding="utf-8")
-        self.assertEqual(video.count(f"- [[{same}]]"), 1)
+        self.assertEqual(video.count(f"- [[{notes[0].stem}]]"), 1)
 
     def test_users_copy_of_a_generated_note_survives_reexport(self):
         d = self.folder()
@@ -424,7 +427,7 @@ class PointSourceContext(Fixture):
         (d / "knowledge.md").write_text(f"# 知識點\n## 已確認\n### 順勢加碼\n- 出處：{source}\n- 引文：「{quote}」\n- 說明：x\n## 候選\n", encoding="utf-8")
         oe.export(d, self.vault)
         note = next((self.vault / "AI").glob("*.md")).stem
-        return note, (self.vault / "知識點" / "順勢加碼.md").read_text(encoding="utf-8")
+        return note, (self.vault / "知識點" / "AI_順勢加碼.md").read_text(encoding="utf-8")
 
     def test_source_links_to_the_section_containing_the_time(self):
         note, text = self.make()
@@ -489,5 +492,5 @@ class PointSourceContext(Fixture):
         (d / "transcript.md").write_text("```\n[00:05] 開場白\n```\n", encoding="utf-8")
         (d / "knowledge.md").write_text("# 知識點\n## 已確認\n### 開場\n- 出處：00:05\n- 引文：「開場白」\n- 說明：x\n## 候選\n", encoding="utf-8")
         oe.export(d, self.vault)
-        text = (self.vault / "知識點" / "開場.md").read_text(encoding="utf-8")
+        text = (self.vault / "知識點" / "AI_開場.md").read_text(encoding="utf-8")
         self.assertIn("#投影片 1：開場", text)

@@ -16,6 +16,10 @@ _Avoid_: 試聽檔、clip
 使用者聽過待確認音檔（或看過畫面）後定案的推測詞，`status` 為 `confirmed`。
 _Avoid_: 已驗證、已查證（影片中的數字與主張另有「講者主張，未查證」的標法）
 
+**動作類影片**:
+`meta.json.video_type` 為 `exercise` 的影片：歸到 `glossary/categories.json` 的 `exercise_categories`（養生健身、游泳與其子領域）時自動標記。報告依動作分解分段（一個動作一段、開場／結語不編號、每段固定六欄 `cues`），開頭有安全提醒，不產操作 SOP。
+_Avoid_: 步驟式影片（那是講者明說序數的影片，不限領域）、健身影片（養生健身也含呼吸、登山）
+
 ## Obsidian 知識庫（學習重點，出處：王啟樺 Threads 圖文〈AI 時代為什麼 Obsidian 反而更重要？〉，作者主張，未查證）
 
 **知識庫筆記**:

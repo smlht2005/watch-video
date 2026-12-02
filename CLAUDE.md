@@ -17,6 +17,7 @@
 - 影片中的數字與主張一律標「講者主張，未查證」，不當成事實。
 - 報告要有思維導圖：4b 手寫 `mindmap.md`（縮排條列，最多 3 層：中心→主分支→子節點，每節點 15 字內，主分支約 10 個內，數字主張標「（講者主張）」）；`build_report.py` 畫成 `mindmap.png`，放在「圖文對照」之前並連結原圖與大綱。沒寫時由 `slides` 自動產生（第一行 auto 標記，重建會覆蓋）。SOP 與 `kb/` 不放；見 `.claude/skills/watch-archive/references/content.md` 4b。
 - 報告分段：每段 2–4 分鐘、不超過約 5 分鐘，每段都要有一張屬於該段內容的截圖。**例外：影片明說步驟（第一輪…第六輪、1、2、3…點、「三招」）時，一個步驟＝一段＝一張圖＋一段完整說明（`note` 2–4 句），不受 2–4 分鐘限制；步驟前的開場／原理、步驟後的結語各自成段（結語約 10 秒內可併進最後一步）；見 `.claude/skills/watch-archive/references/content.md` 4a。**
+- 動作類影片（養生健身、游泳與其子領域；`video_type: "exercise"` 自動帶入，`general` 可退出）：不管講者有沒有說序數，一個動作＝一段＝一張到位姿勢截圖；開場／結語寫 `kind: intro/outro` 不編號，其他段「動作 N」；每段 `cues` 固定六欄（起始姿勢／動作要領／呼吸／次數・秒數・組數／注意事項・常見錯誤／目標部位），沒講寫「影片未說明」；無口說影片依畫面切段、字幕抄進 `supplement.md`；知識點候選 2–4 則；不產 SOP；見 `.claude/skills/watch-archive/references/content.md` 4a「動作類影片」。
 - 長的螢幕錄影／notebook／投影片影片（自動抽圖會跳過緩慢捲動的畫面）：先歸檔一次、讀逐字稿找出各主題開始時間，在每個時間點後約 20–40 秒放 cue（避開標題卡與轉場），以 `--timestamps "MM:SS,…,H:MM:SS" --resolution 1024` 重跑；兩值記在 `meta.json`，`slides` 的圖檔會依時間自動對應。重跑後先拼縮圖檢查每張 cue 截圖都有內容。
 - 轉錄完先驗收再校稿：語言對不對、有沒有重複幻覺、有沒有約 30 秒的整段漏轉（`whisper.py` 已自動補漏，看 `[watch] refilled` 訊息）、有沒有提示詞外洩。要重跑時，先保存舊稿以便互補。
 - 報告截圖只放乾淨的畫面：講者與投影片交疊的轉場不要用，改挑投影片全螢幕的畫面（做法見 `.claude/skills/watch-archive/references/content.md` 4a）。
@@ -34,7 +35,7 @@
 - 他人影片檔不入庫，只存報告與截圖（`media/` 已 gitignore）。
 
 - 改領域（搬單支影片、領域改名、合併）一律用 `python3 scripts/move_category.py`（先 dry-run 給使用者看、說「搬」才 `--apply`；不自動開 PR；不要用 `organize.py` 或手動搬）；見 `.claude/skills/watch-archive/references/params.md`「改領域」。
-- 歸檔結果在 `watch-output/<領域>/<資料夾>/`；新影片歸檔時用 `--category` 指定領域，只能用白名單 `glossary/categories.json` 的值（AI／AI/claude-code／AI/提示詞／AI/TTS／AI/harness-engineering／AI/Agent／AI/GrokBot／AI/外掛／佛學／佛學/臨終關懷助念／商業理財／投資理財／投資理財/期貨／投資理財/0050／投資理財/ETF比較／投資理財/選股／投資理財/五日均線／投資理財/均線／投資理財/量價／投資理財/解套／身心生活／瑜伽／游泳／游泳/自由式／電子／雲端／未分類；收錄範圍、子領域與新增領域門檻見 `.claude/skills/watch-archive/references/params.md`）；沒指定會依詞典檔的 `category` 推測或落入「未分類」（印 WARNING），交付前確認。新增領域要先改白名單；領域名稱有中文時一律用繁體，不用簡體（輸入簡體會自動轉繁）。
+- 歸檔結果在 `watch-output/<領域>/<資料夾>/`；新影片歸檔時用 `--category` 指定領域，只能用白名單 `glossary/categories.json` 的值（AI／AI/claude-code／AI/提示詞／AI/TTS／AI/harness-engineering／AI/Agent／AI/GrokBot／AI/外掛／AI/github／佛學／佛學/臨終關懷助念／商業理財／投資理財／投資理財/期貨／投資理財/0050／投資理財/ETF比較／投資理財/選股／投資理財/ABF／投資理財/五日均線／投資理財/均線／投資理財/量價／投資理財/解套／身心生活／養生健身／養生健身/伸展肌力／養生健身/重訓／養生健身/瑜伽／養生健身/運動／養生健身/呼吸／養生健身/登山／游泳／游泳/自由式／電子／雲端／未分類；收錄範圍、子領域與新增領域門檻見 `.claude/skills/watch-archive/references/params.md`）；沒指定會依詞典檔的 `category` 推測或落入「未分類」（印 WARNING），交付前確認。新增領域要先改白名單；領域名稱有中文時一律用繁體，不用簡體（輸入簡體會自動轉繁）。
 
 ## 已知限制（細節見 README「限制與風險」）
 

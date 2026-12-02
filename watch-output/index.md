@@ -194,7 +194,7 @@
 |---|---|---|---|---|---|
 | 2026-11-24 | TikTok | 買入的票跌得越狠，反而賺得越多 | 05:26 (325.9s) | whisper (groq) | [開啟](./投資理財/解套/買入的票跌得越狠-反而賺得越多_2026-11-24_TikTok__7698655526284004616/) |
 
-## 身心生活（11）
+## 身心生活（10）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
@@ -204,17 +204,28 @@
 | 2026-10-21 | Web | Threads 讀書上癮的秘訣 | 03:10 (189.6s) | whisper (groq) | [開啟](./身心生活/Threads-讀書上癮的秘訣_2026-10-21_Web__Det4Ya3EyqQ/) |
 | 2026-10-20 | Instagram | 目標加期限加計畫加紀律（Jacob Yapping） | 00:31 (31.1s) | whisper (groq) | [開啟](./身心生活/目標加期限加計畫加紀律-Jacob-Yapping_2026-10-20_Instagram__DefvELKztAm/) |
 | 2026-10-20 | Instagram | 拖延的人搞反了順序：Tal Ben-Shahar 的「5 分鐘起飛」 | 01:50 (109.8s) | whisper (groq) | [開啟](./身心生活/拖延的人搞反了順序-Tal-Ben-Shahar-的-5-分鐘起飛_2026-10-20_Instagram__DeUFrNTDHFs/) |
-| 2026-10-19 | Facebook | 養生功法 呼吸五步法 | 07:56 (475.7s) | whisper (groq) | [開啟](./身心生活/養生功法-呼吸五步法_2026-10-19_Facebook__1DDHANhGtp/) |
 | 2026-10-19 | Facebook | 斷捨離2.0：重新定義什麼叫必要 | 08:08 (488.1s) | whisper (groq) | [開啟](./身心生活/斷捨離2-0-重新定義什麼叫必要_2026-10-19_Facebook__1KHcSPuXRR/) |
 | 2026-10-18 | TikTok | 負債兩千萬到心想事成：完成式話術與謝謝 | 05:11 (310.5s) | whisper (groq) | [開啟](./身心生活/負債兩千萬到心想事成-完成式話術與謝謝_2026-10-18_TikTok__7696050866951867655/) |
 | 2026-10-17 | TikTok | 22歲谷愛凌大腦強大的秘密！ 頂級強者都在練的「元認知」思維，教你拿回人生掌控權 | 01:26 (85.5s) | whisper (groq) | [開啟](./身心生活/22歲谷愛凌大腦強大的秘密-頂級強者都在練的-元認知-思維-教你拿回人生掌控權_2026-10-17_TikTok__7697214960836873479/) |
 | 2026-10-13 | Instagram | Video by huanhuantang9 | 03:26 (206.1s) | whisper (groq) | [開啟](./身心生活/Video-by-huanhuantang9_2026-10-13_Instagram__DeEla5bGo_q/) |
 
-## 瑜伽（1）
+## 養生健身／伸展肌力（1）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-11-03 | Facebook | Padmasana is not painful if you do this way | 02:49 (169.4s) | whisper (groq) | [開啟](./瑜伽/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy/) |
+| 2026-12-02 | Facebook | 椅子深蹲：往後坐、肚子出力站起來 | 00:29 (29.1s) | whisper (groq) | [開啟](./養生健身/伸展肌力/椅子深蹲-往後坐-肚子出力站起來_2026-12-02_Facebook__1AGZ3ajXbi/) |
+
+## 養生健身／瑜伽（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-11-03 | Facebook | Padmasana is not painful if you do this way | 02:49 (169.4s) | whisper (groq) | [開啟](./養生健身/瑜伽/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy/) |
+
+## 養生健身／呼吸（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-10-19 | Facebook | 養生功法 呼吸五步法 | 07:56 (475.7s) | whisper (groq) | [開啟](./養生健身/呼吸/養生功法-呼吸五步法_2026-10-19_Facebook__1DDHANhGtp/) |
 
 ## 游泳／自由式（2）
 

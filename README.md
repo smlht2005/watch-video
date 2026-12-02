@@ -78,7 +78,7 @@ python3 scripts/clip_check.py watch-output/佛學/<資料夾> --wait-confirm   #
 ### 提高轉錄準確度
 
 - **語言：預設不加 `--lang`，讓 Whisper 自動偵測。** 強制 `--lang` 會把任何語言硬轉成該語言（例如英文影片加 `--lang zh` 會得到不通順的中文，且事後無法偵測），腳本會對強制語言印警告。語言優先採用 **Whisper 自己回報的語言**（報告表頭 `Whisper language`）；平台字幕來源沒有這個資訊，才從文字的字元比例判斷。結果寫入 `meta.json.detected_language`（`zh`／`ja`／`ko`／`en`／`es`…／`other`／`unknown`）、`language_source`（`whisper`／`heuristic`／`heuristic (forced --lang)`）、`forced_lang` 與 `needs_zh_translation`（任何已知的非中文語言為 true；`other`／`unknown` 為 false；`ja`／`ko`／`other` 不做簡轉繁）；非中文影片由 Claude 依 `.claude/skills/watch-archive/references/content.md` 的 4b 補寫繁體中文中譯 `transcript.zh.md`。
-- `--category AI`：歸檔到 `watch-output/<領域>/`（記在 `meta.json.category`，重跑沿用；改值會搬資料夾）。領域必須在白名單 `glossary/categories.json` 內（目前 `AI`、`AI/claude-code`（AI 底下的子領域，資料夾 `watch-output/AI/claude-code/`，放以 Claude Code 為主角的影片；已有專屬詞典且是學習主題的子領域可提前開，不必等 5 支）、`佛學`、`商業理財`、`身心生活`、`電子`、`雲端`、`未分類`，也是 `index.md` 的小節順序）；清單外的值直接報錯，只有英文大小寫不同或寫成簡體時會自動校正（`ai`→`AI`、`佛学`→`佛學`）；領域名稱一律用繁體中文（單元測試檢查白名單）；`meta.json` 記住的舊值不在白名單時也報錯，請用 `--category` 重新指定。未指定時取第一個 `--glossary` 詞典檔的 `category` 欄位（多個詞典不一致時以第一個為準並印說明），再不行放「未分類」並印 `WARNING`。新增領域：先在 `categories.json` 加值，再視需要在詞典檔填 `category`（單元測試會檢查詞典的值都在白名單內）。舊的平面資料夾用 `python3 scripts/organize.py [--map map.json]` 搬進領域資料夾並重建 `index.md`；`--map` 的值先整批檢查，有錯就一個都不搬。
+- `--category AI`：歸檔到 `watch-output/<領域>/`（記在 `meta.json.category`，重跑沿用；改值會搬資料夾）。領域必須在白名單 `glossary/categories.json` 內（例：`AI`、`AI/claude-code`（AI 底下的子領域，資料夾 `watch-output/AI/claude-code/`，放以 Claude Code 為主角的影片；已有專屬詞典且是學習主題的子領域可提前開，不必等 5 支）、`佛學`、`商業理財`、`投資理財`、`身心生活`、`養生健身`（子領域 伸展肌力／重訓／瑜伽／運動／呼吸／登山）、`游泳`、`電子`、`雲端`、`未分類`；完整清單與界線見 `.claude/skills/watch-archive/references/params.md`，白名單順序也是 `index.md` 的小節順序）；清單外的值直接報錯，只有英文大小寫不同或寫成簡體時會自動校正（`ai`→`AI`、`佛学`→`佛學`）；領域名稱一律用繁體中文（單元測試檢查白名單）；`meta.json` 記住的舊值不在白名單時也報錯，請用 `--category` 重新指定。未指定時取第一個 `--glossary` 詞典檔的 `category` 欄位（多個詞典不一致時以第一個為準並印說明），再不行放「未分類」並印 `WARNING`。新增領域：先在 `categories.json` 加值，再視需要在詞典檔填 `category`（單元測試會檢查詞典的值都在白名單內）。舊的平面資料夾用 `python3 scripts/organize.py [--map map.json]` 搬進領域資料夾並重建 `index.md`；`--map` 的值先整批檢查，有錯就一個都不搬。
 - `--glossary ai-chips,electronics`：載入詞典領域（`common` 一律載入；重跑會記住，存在 `meta.json.glossaries`）。詞典放在 `glossary/`：
   - `glossary/common.json`：任何主題都不會出錯的修正（例如簡轉繁後的「里／裡」）。
   - `glossary/domains/<領域>.json`：領域詞典，目前有 `ai-chips`、`ai-video`、`electronics`、`kubernetes`、`claude-code`、`neo4j`、`pure-land`（淨土宗／佛學講座）、`lengyan`（楞嚴經講經）。新增領域只要新增一個檔案；可加 `"category"` 欄位，讓 `--category` 未指定時自動歸類。
@@ -93,25 +93,36 @@ python3 scripts/clip_check.py watch-output/佛學/<資料夾> --wait-confirm   #
 
 ```text
 watch-output/
-├── index.md                                   # 所有影片索引：依領域分節（例 `## AI（12）`），節內由新到舊
-└── <領域>/                                    # 粗分類：AI（含子領域 claude-code）、佛學、商業理財、身心生活、電子、雲端、未分類…
-    └── <標題>_<日期>_<平台>__<影片ID>/          # 同一影片 ID 只會有一個資料夾，重跑為更新
-        ├── <stem>_report.md（--docx 另產 .docx）   # 圖文報告（摘要 → 補充資料 → 思維導圖 → 畫面+逐字稿(+中譯) → 已知轉錄錯誤 → 補充資料連結）
-        ├── meta.json                              # 網址、標題、上傳者、轉錄來源、關鍵字、已知轉錄錯誤
-        ├── transcript.md                          # 逐字稿（預設轉為繁體中文，時間戳不變）
+├── index.md                                   # 所有影片索引：依白名單順序分節（例 `## AI（12）`、`## 養生健身／伸展肌力（1）`），節內由新到舊
+└── <領域>[/<子領域>]/                          # 白名單 glossary/categories.json：AI（含 claude-code…）、佛學、投資理財、身心生活、養生健身（伸展肌力／重訓／瑜伽／運動／呼吸／登山）、游泳、電子、雲端、未分類…
+    └── <標題>_<日期>_<平台>__<影片ID>/          # 標題取 --title 或平台標題（去掉觀看數等前綴）；同一影片 ID 只有一個資料夾，重跑為更新，改標題／改領域會搬資料夾
+        ├── <stem>_report.md（--docx 另產 .docx）   # 圖文報告：表頭 →（動作類）安全提醒 → 摘要 →（SOP）→ 補充資料 → 思維導圖 → 圖文對照 → 已知轉錄錯誤 → 補充資料連結
+        ├── meta.json                              # 網址、標題、領域、video_type、slides、關鍵字、已知轉錄錯誤、second_pass…
+        ├── transcript.md                          # 逐字稿（預設繁體中文，時間戳不變；唯一給腳本用的逐字稿）
         ├── transcript.raw.md                      # 轉換前的原始轉錄（只有簡轉繁、詞典替換或去語助詞改了標點以外的字才產生；中文口說通常沒有）
         ├── transcript.zh.md                       # 非中文影片的繁體中文中譯（Claude 補寫，重跑保留）
+        ├── transcript.whisper.md                  # 少數佛學影片：改以字幕 OCR 為底稿時保留的 Whisper 原稿
         ├── summary.md                             # 摘要（時間戳重點 + 名詞/縮寫說明）
-        ├── supplement.md                          # 選用：影片未呈現的補充資料（重跑保留，報告自動納入）
+        ├── supplement.md                          # 選用：影片未呈現的補充資料（貼文本文、畫面原文…；重跑保留，報告自動納入）
         ├── mindmap.md / mindmap.png               # 思維導圖：Claude 手寫的縮排大綱（重跑保留）→ build_report 畫成 PNG；沒有時由 slides 自動產生
-        ├── sop.md                                 # 選用：電腦工具教學影片的操作 SOP（Claude 手寫，重跑保留）
+        ├── knowledge.md                           # 知識點：## 已確認／## 候選（Claude 只寫候選；已確認的匯出成 Obsidian 知識點筆記）
+        ├── links.md                               # 選用：概念連結（已確認／候選，每條寫關係）
+        ├── sop.md                                 # 選用：電腦工具教學影片的操作 SOP（Claude 手寫，重跑保留；動作類不產）
         ├── <影片標題>_操作SOP.md（--docx 另產 .docx）# 只有 SOP 與截圖的版本（有 sop.md 時產生）
         ├── kb/                                    # 知識庫包：<影片標題>_操作SOP.md（YAML frontmatter）＋ attachments/ 圖片，可放進 Obsidian／Notion
-        ├── frames/、frames.json                   # 截圖與其時間戳（小檔，進 git）
-        └── media/<stem>_video.<ext>               # 僅 --keep-media；只存本機（gitignore）
+        ├── frames/、frames.json                   # 截圖與其時間戳（進 git）：frame_NNNN.jpg 自動抽圖、cue_NN.jpg（--timestamps）、slide_NN.jpg（pick_frames.py apply 挑的段落圖；重跑歸檔會清掉）
+        ├── media/<stem>_video.<ext>               # 僅 --keep-media；只存本機（gitignore）
+        └── waitConfirm/                           # 佛學推測詞的待確認音檔與 index.md（clip_check.py；只存本機，gitignore）
+
+obsidian-vault/                                # python3 scripts/obsidian_export.py 的輸出（進 git）
+├── 00-索引.md                                  # 影片筆記、知識點、待建立節點
+├── <領域>[/<子領域>]/<影片標題>.md               # 影片筆記：思維導圖（文字）＋圖文對照（動作類開頭有安全提醒）
+├── 知識點/<子領域或領域>_<知識點標題>.md          # 已確認的知識點各一篇（如 伸展肌力_深蹲往後坐，重心不往前.md；原標題存 aliases）
+├── _attachments/<影片ID>/                      # 筆記用的縮圖
+└── .watch-archive.json                        # 匯出清單（manifest），重匯時只覆蓋自己產生的檔案
 ```
 
-`<stem>` = `<標題前20字>_<日期>_<平台>__<影片ID>`，單看檔名即可辨識是哪支影片。
+`<stem>` = `<標題前20字>_<日期>_<平台>__<影片ID>`，單看檔名即可辨識是哪支影片（例：`椅子深蹲-往後坐-肚子出力站起來_2026-12-02_Facebook__1AGZ3ajXbi_report.md`）。Obsidian 檔名過長時截到 230 bytes（Linux 檔名上限 255 bytes）。
 
 ### `meta.json` 中重跑不會被覆蓋的欄位
 
@@ -119,7 +130,9 @@ watch-output/
 |---|---|
 | `keywords` | 整份報告的關鍵字標籤 |
 | `section_keywords` | 各畫面標籤，key 為畫面起始時間，如 `"00:12"` |
-| `slides` | 投影片分段（`start`、`frame`、`title`、`note`、`keywords`）；有設定時每張投影片只放一張圖，說明文字與逐字稿接在下方 |
+| `slides` | 投影片分段（`start`、`frame`、`title`、`note`、`keywords`；選填 `kind: intro/outro` 標題為「開場／結語」不編號、`cues` 固定欄位條列）；有設定時每張投影片只放一張圖，說明文字與逐字稿接在下方 |
+| `video_type` | `tutorial`（電腦工具教學→SOP）、`lecture`（講座→去語助詞）、`exercise`（動作類，歸到 `exercise_categories` 時自動帶入）、`general`（退出自動判定）；手動值重跑保留 |
+| `section_label` | 段落標題名稱（預設「主題」；簡報錄影手寫「投影片」；動作類自動「動作」）；重跑保留 |
 | `known_asr_errors` | 轉錄誤聽校正（時間、聽成、應為） |
 | `first_archived` | 首次歸檔日期 |
 | `detected_language`／`language_source`／`forced_lang`／`needs_zh_translation` | 由腳本每次重跑時重新判斷（不保留舊值） |
@@ -136,6 +149,15 @@ watch-output/
 - **截圖**：寫 `![說明](frame@MM:SS)`，建報告時換成最接近該時間的 `frames/` 截圖，重跑後重新編號也對得上。
 - **產出**：主報告多一節「操作 SOP」；另有 `<影片標題>_操作SOP.md`（`--docx` 另產 `.docx`）；以及 `kb/` 知識庫包（YAML frontmatter＋`attachments/step-MMSS.jpg`，相對路徑）。Obsidian：用「Open folder as vault」開 `kb/` 或複製進 vault；Notion：Import → Markdown & CSV，選 `kb/` 壓成的 zip。重建只會更新自己產生的檔（`*_操作SOP.md`、`attachments/step-*.jpg`），不會動你在 `kb/` 裡新增的筆記、圖片或 `.obsidian/` 設定。
 - 完整寫法見 `.claude/skills/watch-archive/references/sop-4d.md`。
+
+### 動作類影片（養生健身、游泳）
+
+歸到 `glossary/categories.json` 的 `exercise_categories`（`養生健身`、`游泳` 與其子領域）時，`meta.json` 自動帶入 `video_type: "exercise"`、`section_label: "動作"`、`sop_mode: "off"`（手動值優先；沒示範動作的影片改 `general`）。
+
+- **分段**：不論講者有沒有說「第一步」，一個動作（或分解階段）一段，短到幾秒也照切；開場／結語寫 `kind: intro/outro`，標題「開場：…」「結語：…」不編號，其他段「動作 1：…」連號。
+- **固定欄位**：每段 `cues` 六欄：起始姿勢／動作要領／呼吸／次數・秒數・組數／注意事項・常見錯誤／目標部位；影片沒講的寫「影片未說明」，效果主張標「講者主張，未查證」。
+- **截圖**挑到位姿勢；報告開頭自動加安全提醒；知識點候選 2–4 則；不產 SOP；無口說影片依畫面切段、字幕抄進 `supplement.md`。
+- 完整寫法見 `.claude/skills/watch-archive/references/content.md` 4a「動作類影片」。
 
 ### 補充資料（`supplement.md`）
 

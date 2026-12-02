@@ -218,7 +218,9 @@ class Tools(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp,                 mock.patch.object(cc, "WATCH_SCRIPTS", Path(tmp)),                 mock.patch.dict(sys.modules):
             sys.modules.pop("config", None)
             sys.modules.pop("download", None)
-            self.assertEqual(cc.auth_args(), [])
+            # other tests may leave the real watch scripts on sys.path: hide them so only the missing dir is searched
+            with mock.patch.object(sys, "path", [p for p in sys.path if not p.rstrip("/").endswith("watch/scripts")]):
+                self.assertEqual(cc.auth_args(), [])
 
     def test_video_format_falls_back_to_muxed_stream(self):
         self.assertIn("/b[height<=720]", cc.VIDEO_FMT)

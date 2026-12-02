@@ -43,6 +43,7 @@ import socket
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
@@ -397,6 +398,9 @@ def pid_alive(pid):
     return True
 
 
+LOCK_WRITE_GRACE = 5  # seconds an unreadable (just created, not yet written) lock is still taken as live
+
+
 def lock_path(seg_dir, start):
     return Path(seg_dir) / f"seg_{start:05d}.lock"
 
@@ -407,7 +411,12 @@ def lock_is_stale(path, ttl=LOCK_TTL, now=time.time, alive=pid_alive):
     try:
         info = json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return True   # empty/garbled lock: the taker died while writing it
+        # empty/garbled lock: either the taker died while writing it, or it is still writing it right now (it creates
+        # the file first, then writes): only a lock that stayed unreadable for a while is abandoned
+        try:
+            return time.time() - os.path.getmtime(path) > LOCK_WRITE_GRACE
+        except OSError:
+            return True
     if info.get("host") == socket.gethostname():
         return not alive(info.get("pid", -1))
     return now() - info.get("time", 0) > ttl
@@ -422,7 +431,7 @@ def claim_segment(seg_dir, start, ttl=LOCK_TTL, now=time.time, alive=pid_alive):
         except FileExistsError:
             if not lock_is_stale(path, ttl, now, alive):
                 return False
-            grabbed = f"{path}.grab.{os.getpid()}"
+            grabbed = f"{path}.grab.{os.getpid()}.{threading.get_ident()}"
             try:   # rename (not delete) so that only one of several takers gets hold of the dead lock
                 os.rename(path, grabbed)
             except OSError:
