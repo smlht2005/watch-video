@@ -93,25 +93,36 @@ python3 scripts/clip_check.py watch-output/佛學/<資料夾> --wait-confirm   #
 
 ```text
 watch-output/
-├── index.md                                   # 所有影片索引：依領域分節（例 `## AI（12）`），節內由新到舊
-└── <領域>/                                    # 粗分類：AI（含子領域 claude-code…）、佛學、投資理財、身心生活、養生健身（含伸展肌力…）、游泳、電子、雲端、未分類…
-    └── <標題>_<日期>_<平台>__<影片ID>/          # 同一影片 ID 只會有一個資料夾，重跑為更新
-        ├── <stem>_report.md（--docx 另產 .docx）   # 圖文報告（摘要 → 補充資料 → 思維導圖 → 畫面+逐字稿(+中譯) → 已知轉錄錯誤 → 補充資料連結）
-        ├── meta.json                              # 網址、標題、上傳者、轉錄來源、關鍵字、已知轉錄錯誤
-        ├── transcript.md                          # 逐字稿（預設轉為繁體中文，時間戳不變）
+├── index.md                                   # 所有影片索引：依白名單順序分節（例 `## AI（12）`、`## 養生健身／伸展肌力（1）`），節內由新到舊
+└── <領域>[/<子領域>]/                          # 白名單 glossary/categories.json：AI（含 claude-code…）、佛學、投資理財、身心生活、養生健身（伸展肌力／重訓／瑜伽／運動／呼吸／登山）、游泳、電子、雲端、未分類…
+    └── <標題>_<日期>_<平台>__<影片ID>/          # 標題取 --title 或平台標題（去掉觀看數等前綴）；同一影片 ID 只有一個資料夾，重跑為更新，改標題／改領域會搬資料夾
+        ├── <stem>_report.md（--docx 另產 .docx）   # 圖文報告：表頭 →（動作類）安全提醒 → 摘要 →（SOP）→ 補充資料 → 思維導圖 → 圖文對照 → 已知轉錄錯誤 → 補充資料連結
+        ├── meta.json                              # 網址、標題、領域、video_type、slides、關鍵字、已知轉錄錯誤、second_pass…
+        ├── transcript.md                          # 逐字稿（預設繁體中文，時間戳不變；唯一給腳本用的逐字稿）
         ├── transcript.raw.md                      # 轉換前的原始轉錄（只有簡轉繁、詞典替換或去語助詞改了標點以外的字才產生；中文口說通常沒有）
         ├── transcript.zh.md                       # 非中文影片的繁體中文中譯（Claude 補寫，重跑保留）
+        ├── transcript.whisper.md                  # 少數佛學影片：改以字幕 OCR 為底稿時保留的 Whisper 原稿
         ├── summary.md                             # 摘要（時間戳重點 + 名詞/縮寫說明）
-        ├── supplement.md                          # 選用：影片未呈現的補充資料（重跑保留，報告自動納入）
+        ├── supplement.md                          # 選用：影片未呈現的補充資料（貼文本文、畫面原文…；重跑保留，報告自動納入）
         ├── mindmap.md / mindmap.png               # 思維導圖：Claude 手寫的縮排大綱（重跑保留）→ build_report 畫成 PNG；沒有時由 slides 自動產生
-        ├── sop.md                                 # 選用：電腦工具教學影片的操作 SOP（Claude 手寫，重跑保留）
+        ├── knowledge.md                           # 知識點：## 已確認／## 候選（Claude 只寫候選；已確認的匯出成 Obsidian 知識點筆記）
+        ├── links.md                               # 選用：概念連結（已確認／候選，每條寫關係）
+        ├── sop.md                                 # 選用：電腦工具教學影片的操作 SOP（Claude 手寫，重跑保留；動作類不產）
         ├── <影片標題>_操作SOP.md（--docx 另產 .docx）# 只有 SOP 與截圖的版本（有 sop.md 時產生）
         ├── kb/                                    # 知識庫包：<影片標題>_操作SOP.md（YAML frontmatter）＋ attachments/ 圖片，可放進 Obsidian／Notion
-        ├── frames/、frames.json                   # 截圖與其時間戳（小檔，進 git）
-        └── media/<stem>_video.<ext>               # 僅 --keep-media；只存本機（gitignore）
+        ├── frames/、frames.json                   # 截圖與其時間戳（進 git）：frame_NNNN.jpg 自動抽圖、cue_NN.jpg（--timestamps）、slide_NN.jpg（pick_frames.py apply 挑的段落圖；重跑歸檔會清掉）
+        ├── media/<stem>_video.<ext>               # 僅 --keep-media；只存本機（gitignore）
+        └── waitConfirm/                           # 佛學推測詞的待確認音檔與 index.md（clip_check.py；只存本機，gitignore）
+
+obsidian-vault/                                # python3 scripts/obsidian_export.py 的輸出（進 git）
+├── 00-索引.md                                  # 影片筆記、知識點、待建立節點
+├── <領域>[/<子領域>]/<影片標題>.md               # 影片筆記：思維導圖（文字）＋圖文對照（動作類開頭有安全提醒）
+├── 知識點/<子領域或領域>_<知識點標題>.md          # 已確認的知識點各一篇（如 伸展肌力_深蹲往後坐，重心不往前.md；原標題存 aliases）
+├── _attachments/<影片ID>/                      # 筆記用的縮圖
+└── .watch-archive.json                        # 匯出清單（manifest），重匯時只覆蓋自己產生的檔案
 ```
 
-`<stem>` = `<標題前20字>_<日期>_<平台>__<影片ID>`，單看檔名即可辨識是哪支影片。
+`<stem>` = `<標題前20字>_<日期>_<平台>__<影片ID>`，單看檔名即可辨識是哪支影片（例：`椅子深蹲-往後坐-肚子出力站起來_2026-12-02_Facebook__1AGZ3ajXbi_report.md`）。Obsidian 檔名過長時截到 230 bytes（Linux 檔名上限 255 bytes）。
 
 ### `meta.json` 中重跑不會被覆蓋的欄位
 
