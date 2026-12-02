@@ -51,6 +51,28 @@ def load_categories():
     return cats if DEFAULT_CATEGORY in cats else cats + [DEFAULT_CATEGORY]
 
 
+def load_exercise_categories():
+    """Movement categories (categories.json "exercise_categories", e.g. 養生健身, 游泳): a video filed under one of
+    them or its child is an exercise video. Missing file or key -> []."""
+    f = glossary_dir() / "categories.json"
+    vals = json.loads(f.read_text(encoding="utf-8")).get("exercise_categories", []) if f.exists() else []
+    return [v for v in vals if isinstance(v, str) and v]
+
+
+def resolve_video_type(category: str, remembered: str, exercise_cats=None) -> str:
+    """A hand-set video_type (lecture, tutorial, general, exercise…) is kept; otherwise 'exercise' when the category
+    is a movement category or its child (養生健身/伸展肌力), else ''. Set 'general' to opt a video out."""
+    if remembered:
+        return remembered
+    cats = load_exercise_categories() if exercise_cats is None else exercise_cats
+    return "exercise" if any(category == c or category.startswith(c + "/") for c in cats) else ""
+
+
+def resolve_section_label(video_type: str, remembered: str) -> str:
+    """Heading label: a hand-set one is kept; exercise videos get 動作 (動作 1：…); else '' (build_report's 主題)."""
+    return remembered or ("動作" if video_type == "exercise" else "")
+
+
 def check_category(name: str, cats) -> str:
     """Canonical category from the allowed list; ASCII case and Simplified Chinese (佛学 -> 佛學) are fixed, anything else is an error."""
     name = (name or "").strip()
@@ -407,13 +429,16 @@ def apply_fillers(transcript: str, to_zh_tw: bool, mode: str, domains, video_typ
     return transcript, 0, 0
 
 
-def resolve_sop_mode(sop: bool, no_sop: bool, remembered: str) -> str:
-    """'on'/'off' forced by --sop/--no-sop (remembered across reruns); otherwise 'auto' = Claude decides from the video."""
+def resolve_sop_mode(sop: bool, no_sop: bool, remembered: str, video_type: str = "") -> str:
+    """'on'/'off' forced by --sop/--no-sop (remembered across reruns); otherwise 'off' for an exercise video (its
+    per-movement fields are the steps) and 'auto' = Claude decides from the video for the rest."""
     if sop:
         return "on"
     if no_sop:
         return "off"
-    return remembered if remembered in ("on", "off") else "auto"
+    if remembered in ("on", "off"):
+        return remembered
+    return "off" if video_type == "exercise" else "auto"
 
 
 def pick_whisper(explicit: str | None, local: bool, remembered: str, groq_key: bool) -> str | None:
@@ -642,6 +667,7 @@ def main():
     dest.mkdir(exist_ok=True)
 
     prev = json.loads((dest / "meta.json").read_text(encoding="utf-8")) if (dest / "meta.json").exists() else {}
+    video_type = resolve_video_type(category, prev.get("video_type", ""))
     meta = {
         "url": args.url,
         "platform": platform,
@@ -672,12 +698,13 @@ def main():
         "keywords": prev.get("keywords", []),  # hand-curated: never overwrite
         "section_keywords": prev.get("section_keywords", {}),  # keyed by frame start time
         "slides": prev.get("slides", []),  # hand-curated: one entry per slide, overrides per-frame sections
-        "video_type": prev.get("video_type", ""),  # hand-curated: "tutorial" for a screen-operation tutorial
+        "video_type": video_type,  # hand-curated wins ("tutorial", "lecture", "general"); else exercise by category
         "clean_fillers": fillers_mode,
-        "sop_mode": resolve_sop_mode(args.sop, args.no_sop, prev.get("sop_mode", early_meta.get("sop_mode", ""))),
+        "sop_mode": resolve_sop_mode(args.sop, args.no_sop, prev.get("sop_mode", early_meta.get("sop_mode", "")), video_type),
     }
-    if prev.get("section_label"):  # hand-curated: "投影片" for a slide-deck recording (default heading label is 主題)
-        meta["section_label"] = prev["section_label"]
+    label = resolve_section_label(video_type, prev.get("section_label", ""))
+    if label:  # hand-curated ("投影片" for a slide-deck recording) or 動作 for exercise; default heading label is 主題
+        meta["section_label"] = label
     (dest / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (dest / "transcript.md").write_text(f"# {title}\n\n{transcript}\n", encoding="utf-8")
     raw_path = dest / "transcript.raw.md"  # untouched ASR output, kept only if the conversion changed more than punctuation
