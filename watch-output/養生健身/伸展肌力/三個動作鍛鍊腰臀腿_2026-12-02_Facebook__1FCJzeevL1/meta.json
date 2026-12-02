@@ -1,0 +1,123 @@
+{
+  "url": "https://www.facebook.com/share/r/1FCJzeevL1/",
+  "platform": "Facebook",
+  "video_id": "1FCJzeevL1",
+  "title": "三個動作鍛鍊腰臀腿",
+  "title_raw": "三個動作鍛煉腰臀腿",
+  "title_override": "三個動作鍛鍊腰臀腿",
+  "category": "養生健身/伸展肌力",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "長興奧利給",
+  "duration": "00:19 (18.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-02",
+  "last_updated": "2026-12-02",
+  "known_asr_errors": [
+    {
+      "time": "00:13",
+      "heard": "[00:13] 動作三",
+      "expected": "[00:14] 動作三",
+      "status": "confirmed",
+      "note": "只調時間戳：來源：畫面字幕 00:13 仍是動作二的「每邊做20個」，00:14 才出現「動作三提膝下壓」"
+    }
+  ],
+  "keywords": [
+    "腰臀腿",
+    "後弓步",
+    "後踢腿",
+    "提膝下壓",
+    "徒手訓練",
+    "居家運動",
+    "下肢肌力"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "腰是慢慢練好的",
+      "note": "講者說自己的腰不是治好的，是慢慢練好的；接下來三個動作可以把腰、臀、腿全部鍛鍊到（講者主張，未查證）。",
+      "keywords": [
+        "腰臀腿",
+        "居家運動"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:05",
+      "title": "原地後弓步",
+      "note": "一腳向後跨成弓步再收回，左右腿交替。",
+      "cues": {
+        "起始姿勢": "雙腳併攏站立（依畫面）",
+        "動作要領": "一腳向後跨步、膝蓋彎曲成弓步，再收回；示範時雙手上舉（依畫面）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "左右腿交替，每邊 20 個；組數影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "腰、臀、腿（講者主張，未查證）"
+      },
+      "keywords": [
+        "後弓步"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:09",
+      "title": "上舉後踢腿",
+      "note": "雙手上舉，一腿向後踢，左右腿交替。",
+      "cues": {
+        "起始姿勢": "站立（依畫面）",
+        "動作要領": "雙手向上舉起，同時一腿向後踢（依畫面）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "左右腿交替，每邊 20 個；組數影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "腰、臀、腿（講者主張，未查證）"
+      },
+      "keywords": [
+        "後踢腿"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:14",
+      "title": "提膝下壓",
+      "note": "提起一側膝蓋再放下，左右腿交替；示範時雙臂向外伸展配合擺動。",
+      "cues": {
+        "起始姿勢": "站立，雙臂向外伸展（依畫面）",
+        "動作要領": "提膝到約腰部高度再放下（依畫面）；「下壓」的具體做法影片未說明",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "左右腿交替，每邊 20 個；組數影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "腰、臀、腿（講者主張，未查證）"
+      },
+      "keywords": [
+        "提膝"
+      ],
+      "frame": "slide_04.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-02",
+    "fixes": 1,
+    "note": ""
+  }
+}
