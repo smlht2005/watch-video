@@ -54,6 +54,16 @@ python3 scripts/rename_title.py --map titles.json                               
 - **`--apply` 做的事**：改 `meta.json` 的 `title`／`title_override`／`original_title`（原標題，第二次改名仍保留第一個）、資料夾改名（標題最多 40 字、標點改連字號）、本機 `media/` 影片檔同步改名、重建報告（舊檔名的報告與 SOP 自動清掉；表頭多一行「原標題」）、重建 `watch-output/index.md`、重匯 Obsidian（影片筆記改檔名、`aliases` 保留原標題）、掃新壞連結。知識點筆記以知識點標題命名，不受影響。
 - **回覆三件事**：改了哪些影片（舊 → 新）、新壞連結幾條、有沒有被略過；commit 但**不自動開 PR**。
 
+## 重複影片（同一支影片有兩份）
+
+同一支影片因來源不同歸檔了兩次（例：YouTube 網址那份被擋、只有字幕；另一份是 Drive／上傳的 mp4，有截圖）。**不要直接刪其中一份**，也不要自己決定留哪份：
+
+1. **先比對再問使用者**：兩份的 `meta.json`（來源網址、`transcript_source`、`slides`、`frames/`）、手寫檔（`knowledge.md`、`supplement.md`、`mindmap.md`）、報告與 Obsidian 筆記有沒有一邊獨有的內容；列出差異與建議，由使用者決定留哪份。
+2. **預設留有來源網址（`video_id` 為平台 ID）的那份當主體**，把另一份獨有的內容併進來：`frames/` 與 `frames.json`、`slides`、`section_label`、手寫導圖；移除主體的 `no_frames_reason`；在主體 `supplement.md` 註明「畫面截圖來源：同一支影片的 XX 副本」。
+3. **逐字稿以 Whisper 為主**（時間戳較細、和投影片分段、中譯對得上）：字幕版改存 `transcript.captions.md` 留作對照，Whisper 版成為 `transcript.md`，中譯 `transcript.zh.md` 換成對應 Whisper 的那份；`transcript_source`、`known_asr_errors`、`glossaries`、`glossary_applied`、`whisper_hints` 跟著換成 Whisper 版的；字幕版的誤聽記錄寫進 `supplement.md`。換完逐字稿要重新檢查 `knowledge.md` 的引文（必須是 `transcript.md` 單行內找得到的原文，出處時間取該行時間）。
+4. **刪另一份**：`git rm` 資料夾、Obsidian 影片筆記與 `_attachments/<影片ID>/`、`obsidian-vault/.watch-archive.json` 的條目（`obsidian_export.drop_stale(vault, vid, set(), manifest)` 後 `save_manifest`），再 `wa.update_index()`、重建並重匯主體。刪的資料夾仍可從 git 歷史還原（例：`git show <commit>:<路徑>`）。
+5. 兩份若都有已確認知識點，先合併到主體的 `knowledge.md`（引文與出處重新對照）再刪。
+
 ## 步驟 1：選參數
 
 **沒有把握就用預設**，以下各項只在條件符合時才加：

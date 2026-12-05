@@ -1,17 +1,60 @@
-[00:00] 歡迎收看 KIND 教學；KIND 是 Kubernetes in Docker 的縮寫，是一個可在開發機上執行輕量本地 Kubernetes 叢集的強大工具。
-[00:11] 本教學會教你如何安裝 KIND，並用它在 Docker 容器內建立 Kubernetes 叢集。這對測試、學習與本地開發特別有用，不需要昂貴的雲端資源或複雜的虛擬機設定。
-[00:30] KIND 專為以 Docker 容器節點執行本地 Kubernetes 叢集而設計。它原本是為了測試 Kubernetes 本身而建立，現已成為本地開發與持續整合（CI）流程的絕佳選擇。KIND 不用虛擬機，而是以 Docker 容器模擬 Kubernetes 節點，因此極快且省資源。主要優點包括：叢集建立快、資源用量遠低於傳統虛擬機方案、支援多節點叢集，並適合在接近真實的 Kubernetes 環境中測試應用程式。
-[01:13] 安裝 KIND 前須確認系統符合先決條件。第一，必須安裝並啟動 Docker Engine，建議 20.10 以上版本以獲得最佳相容性。第二，需要 kubectl，即與叢集互動的 Kubernetes 命令列工具，請安裝與你要執行的叢集版本相容的版本。
-[01:40] 最後，確認系統資源足夠：至少 2 GB 記憶體與 20 GB 可用磁碟空間，才能讓 KIND 叢集順暢運作。
-[01:55] 安裝 KIND 很簡單，依作業系統略有不同。Linux 使用者以 curl 下載 kind 執行檔，用 chmod 設為可執行，再移到本地 bin 目錄。macOS 最簡單的方式是 Homebrew：brew install kind。
-[02:16] Windows 使用者可用 Chocolatey：choco install kind。安裝後執行 kind version 驗證，會顯示版本並確認 KIND 已可使用。
-[02:36] 以 KIND 建立第一個叢集非常簡單。最基本的指令是 kind create cluster，會建立名為 kind 的單節點叢集；若要自訂名稱，加上 --name 參數，例如 my-cluster。叢集建立後，KIND 會自動設定 kubectl 連線。可用 kubectl cluster-info 搭配 context 驗證叢集運作；context 名稱格式為 kind- 加上叢集名稱。這個驗證步驟可確保叢集已就緒。
-[03:22] 單節點叢集很實用，但 KIND 真正的強項是建立更貼近實際測試情境的多節點叢集。要建立多節點叢集，需撰寫 YAML 設定檔，指定叢集 kind 與 API 版本，並在 nodes 區段定義各節點角色：一個 control-plane 節點與多個 worker 節點。
-[03:49] 例如可設定一個 control-plane 與三個 worker 來模擬類生產環境。建好設定檔後，執行 kind create cluster --config 指向該 YAML 檔，KIND 就會把每個節點建成獨立的 Docker 容器，並組成可運作的多節點 Kubernetes 叢集。
-[04:17] 使用 KIND 的重要一環，是把叢集內的服務暴露給主機，方法是設定連接埠對應（port mapping）。在叢集設定檔 control-plane 節點下加入 extraPortMappings，指定容器埠對應到哪個主機埠；例如容器 80 對應主機 8080（HTTP）、容器 443 對應主機 8443（HTTPS），並指定通訊協定（通常為 TCP）。如此即可從本機瀏覽器或其他工具直接存取 KIND 叢集內的服務，讓開發與測試更方便。
-[05:08] 管理 KIND 叢集靠幾個基本指令：kind get clusters 列出所有叢集；kubectl get nodes 檢視叢集節點；kind delete cluster --name 刪除指定叢集；kind export kubeconfig 把叢集設定匯出到 kubeconfig，kind get kubeconfig 則輸出 kubeconfig 內容。特別實用的是 kind load docker-image，可把 Docker 映像直接載入叢集節點，無須推送到遠端映像庫，開發時頻繁建置、測試映像特別方便。
-[05:56] 瞭解 kubectl context 對使用 KIND 很重要，尤其是管理多個叢集時。KIND 會自動建立並設定 kubectl context，名稱一律是 kind- 加上叢集名稱。用 kubectl config get-contexts 檢視所有 context 並標示目前使用者；用 kubectl config use-context kind-my-cluster 切換叢集；用 kubectl config current-context 快速確認目前連到哪個叢集。
-[06:34] 正確管理 context 能確保你始終在預期的叢集上作業，避免誤改到錯誤的環境。
-[06:45] KIND 用途多元。本地開發：無需雲端費用即可取得完整 Kubernetes 環境，在貼近生產的條件下測試應用。測試與 CI：以可快速建立與銷毀的臨時叢集做自動化測試。學習 Kubernetes：提供安全的沙箱，可放心實驗各種概念與設定。展示與概念驗證（PoC）：快速架起可運作的 Kubernetes 環境來呈現應用或構想。這些用途讓 KIND 成為 Kubernetes 開發者工具箱的必備工具。
-[07:40] 如果喜歡這支影片，請按讚並訂閱。
-[07:46] 歡迎造訪 codelucky.com 獲得更多實用內容。
+[00:00] 歡迎收看 Kind 教學，Kind 是「Kubernetes in Docker」的縮寫。
+[00:05] Kind 是一個強大的工具，讓你在開發機器上直接執行輕量的本機 Kubernetes 叢集。
+[00:11] 在這個教學中，你會學到如何設定 Kind，並用它在 Docker 容器內建立 Kubernetes 叢集。
+[00:18] 這對測試、學習與本機開發特別有用，不需要昂貴的雲端資源或複雜的虛擬機設定。
+[00:30] Kind 是專為使用 Docker 容器節點來執行本機 Kubernetes 叢集而設計的工具。
+[00:37] 它原本是為了測試 Kubernetes 本身而建立，後來成為本機開發與持續整合（CI）流程的絕佳選擇。
+[00:46] Kind 不使用虛擬機，而是以 Docker 容器模擬 Kubernetes 節點，因此速度極快、資源效率高。
+[00:54] Kind 的主要優點包括：叢集建立快速、相較傳統虛擬機方案資源用量極少、支援多節點叢集，並且很適合在接近真實的 Kubernetes 環境中測試應用程式。
+[01:13] 安裝 Kind 之前，必須確認系統符合一些前置需求。
+[01:18] 首先，機器上必須安裝並執行 Docker Engine，建議 20.10 以上版本以獲得最佳相容性。
+[01:27] 第二，需要 kubectl，也就是用來與叢集互動的 Kubernetes 命令列工具。
+[01:34] 請安裝與你計畫執行的 Kubernetes 叢集版本相容的版本。
+[01:40] 最後，確保系統有足夠資源：至少 2GB RAM 與 20GB 可用磁碟空間。
+[01:48] 這些需求能確保 Kind 叢集順暢運作。
+[01:55] Kind 的安裝很簡單，依作業系統略有不同。Linux 使用者可用 curl 下載 Kind 執行檔，以 chmod 設為可執行，再移到本機的 bin 目錄。
+[02:09] macOS 使用者最簡單的方式是 Homebrew，執行 brew install kind。
+[02:15] Windows 使用者可用 Chocolatey，執行 choco install kind。
+[02:21] 安裝後，在終端機執行 kind version 確認 Kind 已正確安裝。
+[02:29] 這會顯示已安裝的版本，確認 Kind 可以使用。
+[02:36] 用 Kind 建立第一個 Kubernetes 叢集非常簡單。
+[02:40] 最基本的指令是 kind create cluster，會建立一個預設名稱為 kind 的單節點叢集。
+[02:46] 若想自訂叢集名稱，使用 --name 參數加上你想要的叢集名稱，例如 my-cluster。
+[02:56] 叢集建立後，Kind 會自動設定 kubectl 連線到它。
+[03:02] 你可以用 kubectl cluster-info 搭配適當的 context 驗證叢集是否正常運作。
+[03:09] context 名稱的格式是 kind- 加上你的叢集名稱。
+[03:13] 這個驗證步驟可確保叢集已可運作、可以使用。
+[03:21] 單節點叢集很實用，但 Kind 真正厲害的地方，是為了更貼近真實的測試情境而建立多節點叢集。
+[03:30] 要建立多節點叢集，需要以 YAML 格式定義設定檔。
+[03:35] 這個設定檔會指定叢集的 kind 與 API 版本，接著是 nodes 區段，
+[03:42] 在其中定義每個節點的角色。
+[03:45] 你可以指定一個 control plane 節點與多個 worker 節點。
+[03:49] 例如，可設定一個控制平面節點加三個工作節點來模擬正式環境。建好設定檔後，只要執行 kind create cluster 並以 --config 參數指向你的 YAML 檔。
+[04:06] 接著 Kind 會把所有指定的節點建立成獨立的 Docker 容器，
+[04:11] 並組成可運作的多節點 Kubernetes 叢集。
+[04:17] 使用 Kind 的一個重要面向，是讓叢集內執行的服務能對外存取。
+[04:22] 這是透過連接埠對應（port mapping）設定完成的。
+[04:27] 在叢集設定檔中，可在 control plane 節點下加入 extra port mapping 區段，
+[04:34] 在這裡指定哪些容器連接埠要對應到哪些主機連接埠。
+[04:38] 例如，將容器連接埠 80 對應到主機連接埠 8080 作為 HTTP 流量，容器連接埠 443 對應到主機連接埠 8443 作為 HTTPS 流量。
+[04:50] 同時也要指定協定，通常是 TCP。
+[04:54] 這個設定讓你能從本機瀏覽器或其他工具直接存取 Kind 叢集內執行的服務，讓開發與測試方便許多。
+[05:08] 管理 Kind 叢集只需要幾個基本指令。
+[05:12] 要列出所有 Kind 叢集，使用 kind get clusters。
+[05:16] 要查看叢集內的節點，使用 kubectl get nodes。
+[05:19] 要刪除叢集，執行 kind delete cluster 並以 --name 參數指定要移除的叢集。
+[05:27] kind export kubeconfig 指令會把叢集設定匯出到 kubeconfig 檔，kind get kubeconfig 則顯示 kubeconfig 路徑。
+[05:37] 特別實用的是 kind load docker-image，可把 Docker 映像檔直接載入叢集節點，不必推送到遠端映像檔倉庫。
+[05:47] 這在經常建置與測試容器映像檔的開發過程中特別有幫助。管理多個叢集時，理解 kubectl context 非常重要。
+[06:03] Kind 會自動為你的叢集建立並設定 kubectl context，名稱一律以 kind- 開頭，後面接叢集名稱。
+[06:11] 要查看所有可用的 context，使用 kubectl config get-contexts。
+[06:16] 這會顯示所有已設定的叢集，並標示目前使用的 context。
+[06:20] 要在不同叢集間切換，使用 kubectl config use-context 加上 context 名稱，例如 kind-my-cluster。
+[06:28] 要快速確認目前連線的叢集，執行 kubectl config current-context。
+[06:34] 妥善管理 context 可確保你始終操作在預期的叢集上，避免誤改到錯誤的環境。
+[06:45] Kind 用途廣泛，在 Kubernetes 生態系中有多種重要用途。
+[06:51] 本機開發：提供完整的 Kubernetes 環境而不必負擔雲端費用，讓你在接近正式環境的條件下測試應用程式。
+[07:02] 測試與持續整合流程：Kind 可搭配可快速建立與銷毀的短暫叢集進行自動化測試。
+[07:12] 學習 Kubernetes：Kind 提供安全的沙箱環境，讓你放心實驗各種 Kubernetes 概念與設定，不怕弄壞重要資源。
+[07:23] 展示與概念驗證：Kind 可快速建立可運作的 Kubernetes 環境，有效展示你的應用或想法。
+[07:34] 這些用途讓 Kind 成為任何 Kubernetes 開發者工具箱中不可或缺的工具。

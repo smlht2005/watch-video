@@ -101,6 +101,7 @@ watch-output/
         ├── meta.json                              # 網址、標題、領域、video_type、slides、關鍵字、已知轉錄錯誤、second_pass…
         ├── transcript.md                          # 逐字稿（預設繁體中文，時間戳不變；唯一給腳本用的逐字稿）
         ├── transcript.raw.md                      # 轉換前的原始轉錄（只有簡轉繁、詞典替換或去語助詞改了標點以外的字才產生；中文口說通常沒有）
+        ├── transcript.captions.md                 # 少數影片：同一支影片有平台字幕版與 Whisper 版時，字幕版留作對照（Whisper 版為 transcript.md）
         ├── transcript.zh.md                       # 非中文影片的繁體中文中譯（Claude 補寫，重跑保留）
         ├── transcript.whisper.md                  # 少數佛學影片：改以字幕 OCR 為底稿時保留的 Whisper 原稿
         ├── summary.md                             # 摘要（時間戳重點 + 名詞/縮寫說明）

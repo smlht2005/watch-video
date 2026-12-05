@@ -7,43 +7,47 @@
   "title_override": "KIND 教學：在 Docker 建立本機 Kubernetes 叢集",
   "whisper_hints": {
     "language": "auto",
-    "prompt": ""
+    "prompt": "Kubernetes、kubectl、kubeconfig、Kind、Docker、control plane、worker node、cluster、context、YAML"
   },
-  "glossaries": [],
-  "glossary_applied": {},
+  "glossaries": [
+    "kubernetes"
+  ],
+  "glossary_applied": {
+    "kindversion": 1,
+    "kindcreatecluster": 1,
+    "KindGetClusters": 1,
+    "kubectlGetNodes": 1,
+    "kubectl clusterinfo": 1,
+    "KindMyCluster": 1,
+    "Chocolaty": 1,
+    "config get contexts": 1,
+    "config use context": 1,
+    "config current context": 1,
+    "kind load docker image": 1
+  },
   "source_hashtags": [],
   "uploader": "CodeLucky",
   "duration": "07:55 (475.0s)",
   "detail": "balanced",
-  "transcript_source": "captions (en, automatic, original)",
+  "transcript_source": "whisper (groq)（Drive 副本）；YouTube 自動字幕另存 transcript.captions.md",
   "question": "請摘要影片內容並附時間戳",
   "first_archived": "2026-10-11",
   "last_updated": "2026-10-11",
   "known_asr_errors": [
     {
-      "time": "01:13",
-      "heard": "Cubectal",
-      "expected": "kubectl"
+      "time": "02:40",
+      "heard": "kindcreatecluster / kindversion / KindGetClusters / kubectlGetNodes",
+      "expected": "kind create cluster / kind version / kind get clusters / kubectl get nodes（指令空格被吞，已由詞典修正）"
     },
     {
-      "time": "02:16",
-      "heard": "Chocolaty",
-      "expected": "Chocolatey"
+      "time": "06:20",
+      "heard": "kubectl config use context / current context",
+      "expected": "use-context / current-context（連字號，已由詞典修正）"
     },
     {
-      "time": "03:22",
-      "heard": "YL format",
-      "expected": "YAML format"
-    },
-    {
-      "time": "01:13",
-      "heard": "Version 20.10 10",
-      "expected": "Docker 20.10（推測）"
-    },
-    {
-      "time": "05:08",
-      "heard": "cubic config",
-      "expected": "kubeconfig"
+      "time": "05:47",
+      "heard": "…building and testing container images Understanding kubectl contexts…",
+      "expected": "兩句被合併、缺標點，內容無誤"
     }
   ],
   "keywords": [
@@ -166,5 +170,7 @@
   ],
   "category": "雲端",
   "original_title": "Kind Tutorial: Kubernetes in Docker - Complete Beginner's Guide to Local K8s Clusters",
-  "section_label": "投影片"
+  "section_label": "投影片",
+  "detected_language": "en",
+  "needs_zh_translation": true
 }

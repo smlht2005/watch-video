@@ -50,6 +50,6 @@ description: 看影片並歸檔成圖文報告。使用者給影片網址（Face
 9. **改領域（搬單支影片、領域改名、合併）**：不要手動搬資料夾或用 `organize.py`（它會改到別支 `meta.json` 的換行）。用 `python3 scripts/move_category.py --video <資料夾> --to <領域>` 或 `--from <舊領域> --to <新領域>`：**先 dry-run 列清單給使用者看**，使用者說「搬」之後才加 `--apply`；完成後回覆三件事（搬了哪些影片、Obsidian 知識點筆記改名幾篇、有沒有新壞連結），commit 但**不自動開 PR**。細節見 `.claude/skills/watch-archive/references/params.md`「改領域」。
 8. **確認後才開 PR 並 merge**：合併方式依使用者指示；沒說就先問。
 
-**標題是外語或佔位標題**：歸檔加 `--title "中文標題"`；已歸檔的改用 `python3 scripts/rename_title.py`（dry-run → 使用者說「改」才 `--apply`），見 `.claude/skills/watch-archive/references/params.md`「改標題」。
+**標題是外語或佔位標題**：歸檔加 `--title "中文標題"`；已歸檔的改用 `python3 scripts/rename_title.py`（dry-run → 使用者說「改」才 `--apply`），見 `.claude/skills/watch-archive/references/params.md`「改標題」。**同一支影片有兩份**：先比對並問使用者，再把較完整的內容併進有來源網址的那份、刪另一份，見 `.claude/skills/watch-archive/references/params.md`「重複影片」。**既有影片依新規則重做分段**：不要重跑歸檔，見 `.claude/skills/watch-archive/references/content.md` 4a「動作類影片」第 7 點。
 
 失敗時回報錯誤類別與原因（網路／下載／轉錄／權限），不要印出 key。

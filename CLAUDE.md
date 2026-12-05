@@ -35,6 +35,8 @@
 - 他人影片檔不入庫，只存報告與截圖（`media/` 已 gitignore）。
 
 - 標題一律中文（2026-12 起）：影片標題是外語（英／日／越／俄…）或沒有意義的佔位標題（`Video by …`、`videoplayback (2).mp4`）時，歸檔就加 `--title "中文標題"`（專有名詞可保留英文；用繁體；依內容自擬的標「（自擬）」記在回覆），原標題自動存進 `meta.json.original_title`（報告表頭多一行「原標題」、Obsidian aliases 保留）；回覆「需要你確認的判斷」要列出譯名。**已歸檔影片改標題一律用 `python3 scripts/rename_title.py`**（先 dry-run 列「舊標題 → 新標題」給使用者看、說「改」才 `--apply`；不要用 `--title` 重跑 `watch_archive.py`，會清掉截圖與覆蓋逐字稿）；見 `.claude/skills/watch-archive/references/params.md`「改標題」。
+- 同一支影片有兩份（不同來源歸檔兩次）：先比對差異並問使用者，不要直接刪；預設留有來源網址的那份當主體，把另一份獨有的截圖、分段、導圖併進來；逐字稿以 Whisper 為主（字幕版另存 `transcript.captions.md`）；併完重新核對 `knowledge.md` 引文，再刪另一份（含 Obsidian 筆記、附件、manifest 條目）；步驟見 `.claude/skills/watch-archive/references/params.md`「重複影片」。
+- 既有影片要依新規則重做分段時，不要重跑 `watch_archive.py`（會清掉截圖、覆蓋逐字稿）：下載影片到暫存區、用 `pick_frames.py --video` 挑圖、改 `meta.json` 的 `slides`／`section_label`、重建；見 `.claude/skills/watch-archive/references/content.md` 4a「動作類影片」第 7 點。
 - 改領域（搬單支影片、領域改名、合併）一律用 `python3 scripts/move_category.py`（先 dry-run 給使用者看、說「搬」才 `--apply`；不自動開 PR；不要用 `organize.py` 或手動搬）；見 `.claude/skills/watch-archive/references/params.md`「改領域」。
 - 歸檔結果在 `watch-output/<領域>/<資料夾>/`；新影片歸檔時用 `--category` 指定領域，只能用白名單 `glossary/categories.json` 的值（AI／AI/claude-code／AI/提示詞／AI/TTS／AI/harness-engineering／AI/Agent／AI/GrokBot／AI/外掛／AI/github／佛學／佛學/臨終關懷助念／商業理財／投資理財／投資理財/期貨／投資理財/0050／投資理財/ETF比較／投資理財/選股／投資理財/ABF／投資理財/五日均線／投資理財/均線／投資理財/量價／投資理財/解套／身心生活／養生健身／養生健身/伸展肌力／養生健身/重訓／養生健身/瑜伽／養生健身/運動／養生健身/呼吸／養生健身/登山／游泳／游泳/自由式／電子／雲端／未分類；收錄範圍、子領域與新增領域門檻見 `.claude/skills/watch-archive/references/params.md`）；沒指定會依詞典檔的 `category` 推測或落入「未分類」（印 WARNING），交付前確認。新增領域要先改白名單；領域名稱有中文時一律用繁體，不用簡體（輸入簡體會自動轉繁）。
 
