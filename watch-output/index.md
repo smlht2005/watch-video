@@ -5,15 +5,15 @@
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
 | 2026-11-07 | TikTok | 上週我讓 AI 連續跑了整整 27 個小時不間斷。Claude Code、Codex、Hermes Agent 三家公司同時推出了 /go... | 15:55 (955.0s) | whisper (groq) | [開啟](./AI/上週我讓-AI-連續跑了整整-27-個小時不間斷-Claude-Code-Cod_2026-11-07_TikTok__7673187275961912597/) |
-| 2026-10-28 | TikTok | A super simple Codex setup guide, no sign-up needed. Get it installed... | 03:29 (208.9s) | whisper (groq) | [開啟](./AI/A-super-simple-Codex-setup-guide-no-sign_2026-10-28_TikTok__7701528602084494610/) |
+| 2026-10-28 | TikTok | Codex 超簡單安裝教學：換成 DeepSeek 更省錢 | 03:29 (208.9s) | whisper (groq) | [開啟](./AI/Codex-超簡單安裝教學-換成-DeepSeek-更省錢_2026-10-28_TikTok__7701528602084494610/) |
 | 2026-10-28 | TikTok | 5個神級Skill，裝完Codex直接開掛！ | 02:01 (121.1s) | whisper (groq) | [開啟](./AI/5個神級Skill-裝完Codex直接開掛_2026-10-28_TikTok__7700787825901325575/) |
 | 2026-10-27 | Threads | AI 時代為什麼 Obsidian 反而更重要？ | 10 頁（完整） | 圖片文字（逐頁人工抄錄，非語音轉錄） | [開啟](./AI/AI時代為什麼Obsidian反而更重要_2026-10-27_Threads__De9qij5FKBy/) |
 | 2026-10-26 | TikTok | 分享一段Claude的技術主管的ai指令，讓AI進行深度思考 | 02:44 (164.4s) | whisper (groq) | [開啟](./AI/分享一段Claude的技術主管的ai指令-讓AI進行深度思考_2026-10-26_TikTok__7700971611037404430/) |
 | 2026-10-21 | Instagram | 新模型來了，你的提示詞有一半該刪了：7 個改法 | 02:52 (171.6s) | whisper (groq) | [開啟](./AI/新模型來了-你的提示詞有一半該刪了-7-個改法_2026-10-21_Instagram__DejZRx-gtMG/) |
 | 2026-10-19 | Facebook | 學了10遍還不會？ 可能從第1步就錯了 | 00:51 (50.6s) | whisper (groq) | [開啟](./AI/學了10遍還不會-可能從第1步就錯了_2026-10-19_Facebook__1461324902567196/) |
 | 2026-10-14 | YouTube | 為什麼整個 GitHub 都在瘋傳 REA？別人的程式碼，現在是你的了? | 08:27 (506.6s) | captions (zh, manual, original) | [開啟](./AI/為什麼整個-GitHub-都在瘋傳-REA-別人的程式碼-現在是你的了_2026-10-14_YouTube__nmzKH9t4Zos/) |
+| 2026-10-13 | Instagram | 本週 GitHub 熱門 AI 開源專案 Top 7 | 00:56 (56.4s) | whisper (groq) | [開啟](./AI/本週-GitHub-熱門-AI-開源專案-Top-7_2026-10-13_Instagram__DeJhY7PAMrR/) |
 | 2026-10-13 | YouTube | 免費製作 AI 影片：ComfyUI 接上 Claude（MCP） | 15:03 (903.3s) | whisper (groq) | [開啟](./AI/免費製作-AI-影片-ComfyUI-接上-Claude-MCP_2026-10-13_YouTube__fAWliYuOiuc/) |
-| 2026-10-13 | Instagram | Video by good_job_ai | 00:56 (56.4s) | whisper (groq) | [開啟](./AI/Video-by-good_job_ai_2026-10-13_Instagram__DeJhY7PAMrR/) |
 | 2026-10-12 | GoogleDrive | MiniMax H3 最開放模型！本地無限制，越獄解鎖更多玩法！想生成什麼就生成 | 09:17 (557.4s) | whisper (groq) | [開啟](./AI/MiniMax-H3-最開放模型-本地無限制-越獄解鎖更多玩法-想生成什麼就生成_2026-10-12_GoogleDrive__1EIhyh60imHgwatjkElA-8di38oYtiv0T/) |
 | 2026-10-12 | X | DeepLearning.AI × Neo4j：Agentic Knowledge Graph Construction（知識圖譜與 Google ADK 多代理） | 1:04:46 (3885.8s) | captions (en, manual, unknown) | [開啟](./AI/DeepLearning-AI-×-Neo4j-Agentic-Knowledg_2026-10-12_X__2108904705854411211/) |
 | 2026-10-11 | TikTok | 中國芯 黃仁勳最怕中國AI的事 DeepSeek剛剛做到了 | 05:29 (329.3s) | whisper (groq) | [開啟](./AI/中國芯-黃仁勳最怕中國AI的事-DeepSeek剛剛做到了_2026-10-11_TikTok__7686440557509545237/) |
@@ -28,9 +28,9 @@
 | 2026-11-22 | TikTok | 照著別人的爆款店，三步搭出你自己的 Shopify 店。 先說清楚：不是抄人家的 logo 和文案，是學人家怎麼讓客人下單。 Claude... | 01:14 (73.7s) | whisper (groq) | [開啟](./AI/claude-code/照著別人的爆款店-三步搭出你自己的-Shopify-店-先說清楚-不是抄人家的_2026-11-22_TikTok__7710796109655887122/) |
 | 2026-11-11 | TikTok | Claude 推出試算表與白板：Anthropic 六批工具一次看 | 02:13 (133.2s) | whisper (groq) | [開啟](./AI/claude-code/Claude-推出試算表與白板-Anthropic-六批工具一次看_2026-11-11_TikTok__7706784812530568468/) |
 | 2026-11-09 | Instagram | CodeGraph 讓 Claude Code 查程式碼地圖 | 00:53 (53.5s) | whisper (groq) | [開啟](./AI/claude-code/CodeGraph-讓-Claude-Code-查程式碼地圖_2026-11-09_Instagram__DfUMThQE3fc/) |
-| 2026-10-21 | Instagram | Video by jarrenpoh | 01:02 (62.1s) | whisper (groq) | [開啟](./AI/claude-code/Video-by-jarrenpoh_2026-10-21_Instagram__DddPhkuxDUo/) |
+| 2026-10-21 | Instagram | M3E Canvas：拖拉畫 App 畫面、一鍵轉成 prompt | 01:02 (62.1s) | whisper (groq) | [開啟](./AI/claude-code/M3E-Canvas-拖拉畫-App-畫面-一鍵轉成-prompt_2026-10-21_Instagram__DddPhkuxDUo/) |
 | 2026-10-21 | Instagram | GitHub 爆紅 4 個 AI Agent 工具 | 00:47 (47.4s) | whisper (groq) | [開啟](./AI/claude-code/GitHub-爆紅-4-個-AI-Agent-工具_2026-10-21_Instagram__DehA7RfTkaN/) |
-| 2026-10-11 | X | Ryan Carter - An Anthropic Engineer Just Revealed How Advanced Users Are Unlocking ... | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter---An-Anthropic-Engineer-Just_2026-10-11_X__2109089199014220129/) |
+| 2026-10-11 | X | Ryan Carter：Claude Code 的 token 與提示快取省錢術 | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter-Claude-Code-的-token-與提示快取省錢術_2026-10-11_X__2109089199014220129/) |
 | 2026-10-11 | Instagram | Claude 額度省用法：CLAUDE.md 模型分工 | 00:42 (42.1s) | whisper (groq) | [開啟](./AI/claude-code/Claude-額度省用法-CLAUDE-md-模型分工_2026-10-11_Instagram__DeUPXT1s44U/) |
 
 ## AI／提示詞（1）
@@ -206,7 +206,7 @@
 | 2026-10-19 | Facebook | 斷捨離2.0：重新定義什麼叫必要 | 08:08 (488.1s) | whisper (groq) | [開啟](./身心生活/斷捨離2-0-重新定義什麼叫必要_2026-10-19_Facebook__1KHcSPuXRR/) |
 | 2026-10-18 | TikTok | 負債兩千萬到心想事成：完成式話術與謝謝 | 05:11 (310.5s) | whisper (groq) | [開啟](./身心生活/負債兩千萬到心想事成-完成式話術與謝謝_2026-10-18_TikTok__7696050866951867655/) |
 | 2026-10-17 | TikTok | 22歲谷愛凌大腦強大的秘密！ 頂級強者都在練的「元認知」思維，教你拿回人生掌控權 | 01:26 (85.5s) | whisper (groq) | [開啟](./身心生活/22歲谷愛凌大腦強大的秘密-頂級強者都在練的-元認知-思維-教你拿回人生掌控權_2026-10-17_TikTok__7697214960836873479/) |
-| 2026-10-13 | Instagram | Video by huanhuantang9 | 03:26 (206.1s) | whisper (groq) | [開啟](./身心生活/Video-by-huanhuantang9_2026-10-13_Instagram__DeEla5bGo_q/) |
+| 2026-10-13 | Instagram | 表達不是天賦是技能：每天三個出聲練習 | 03:26 (206.1s) | whisper (groq) | [開啟](./身心生活/表達不是天賦是技能-每天三個出聲練習_2026-10-13_Instagram__DeEla5bGo_q/) |
 
 ## 養生健身／伸展肌力（3）
 
@@ -220,7 +220,7 @@
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-11-03 | Facebook | Padmasana is not painful if you do this way | 02:49 (169.4s) | whisper (groq) | [開啟](./養生健身/瑜伽/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy/) |
+| 2026-11-03 | Facebook | 蓮花坐不痛的做法 | 02:49 (169.4s) | whisper (groq) | [開啟](./養生健身/瑜伽/蓮花坐不痛的做法_2026-11-03_Facebook__19wM8h9Hdy/) |
 
 ## 養生健身／呼吸（1）
 
@@ -238,8 +238,8 @@
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-11-05 | TikTok | Сохраняйте и пробуйте новое упражнение для развития 2х ударного кроля... | 00:16 (15.9s) | whisper (groq) | [開啟](./游泳/自由式/Сохраняйте-и-пробуйте-новое-упражнение-д_2026-11-05_TikTok__7695091310620871969/) |
-| 2026-11-05 | TikTok | Kĩ thuật bơi sải nhẹ nhàng như đi bộ | 00:13 (12.5s) | whisper (groq) | [開啟](./游泳/自由式/Kĩ-thuật-bơi-sải-nhẹ-nhàng-như-đi-bộ_2026-11-05_TikTok__7702446650920488210/) |
+| 2026-11-05 | TikTok | 收藏並試試：發展 2 beat 自由式的新練習 | 00:16 (15.9s) | whisper (groq) | [開啟](./游泳/自由式/收藏並試試-發展-2-beat-自由式的新練習_2026-11-05_TikTok__7695091310620871969/) |
+| 2026-11-05 | TikTok | 像走路一樣輕鬆的 2 beat 自由式 | 00:13 (12.5s) | whisper (groq) | [開啟](./游泳/自由式/像走路一樣輕鬆的-2-beat-自由式_2026-11-05_TikTok__7702446650920488210/) |
 
 ## 電子（1）
 
@@ -252,4 +252,4 @@
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
 | 2026-10-11 | Drive | videoplayback (2).mp4 | 07:55 (475.2s) | whisper (groq) | [開啟](./雲端/videoplayback-2-mp4_2026-10-11_Drive__view/) |
-| 2026-10-11 | YouTube | Kind Tutorial: Kubernetes in Docker - Complete Beginner's Guide to Local K8s Clusters | 07:55 (475.0s) | captions (en, automatic, original) | [開啟](./雲端/Kind-Tutorial-Kubernetes-in-Docker---Com_2026-10-11_YouTube__N4kwKtdcDWA/) |
+| 2026-10-11 | YouTube | KIND 教學：在 Docker 建立本機 Kubernetes 叢集 | 07:55 (475.0s) | captions (en, automatic, original) | [開啟](./雲端/KIND-教學-在-Docker-建立本機-Kubernetes-叢集_2026-10-11_YouTube__N4kwKtdcDWA/) |

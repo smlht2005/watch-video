@@ -1,4 +1,4 @@
-Status: in-progress
+Status: in-progress（9 支已改名；videoplayback (2).mp4 待使用者決定重複處理）
 
 # 外語／佔位標題改成中文標題
 
