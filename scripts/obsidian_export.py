@@ -531,6 +531,7 @@ def export(dest: Path, vault: Path, with_pages: bool = False) -> list:
              f"video_id: {q(vid)}", f"uploader: {q(meta.get('uploader', ''))}", f"category: {q(cat)}",
              f"date: {q(meta.get('last_updated', ''))}", f"status: {'reviewed' if (links_conf or points) else 'unreviewed'}",
              f"origin_folder: {q(origin(dest))}", MARK, "aliases:", f"  - {q(title)}",
+             *([f"  - {q(meta['original_title'])}"] if meta.get("original_title") and meta["original_title"] != title else []),
              "tags:"] + [f"  - {q(t)}" for t in tags]
     related = [f"[[{t}]]" for t in targets + targets_sop + [pp.stem for pp in point_paths.values()]]
     if related:

@@ -54,6 +54,7 @@ flowchart LR
 ```bash
 python3 scripts/watch_archive.py "<影片網址>" [--glossary ai-chips,electronics] [--category AI] [--lang zh（一般不要加）] [--title "自訂標題"] [--terms "詞1,詞2"] [--timestamps "MM:SS,..."] [--resolution 1024] [--question "..."] [--keep-media] [--local | --whisper groq|openai|whisperx]
 python3 scripts/build_report.py watch-output/<領域>/<資料夾>   # 編輯 summary.md / meta.json 後重建報告
+python3 scripts/rename_title.py --video <資料夾或影片ID> --title "中文標題"   # 已歸檔影片改標題（dry-run；加 --apply 執行；不要用 --title 重跑歸檔）
 python3 scripts/clip_check.py watch-output/佛學/<資料夾> --wait-confirm   # 佛學／講經：推測詞剪成音檔＋截圖放 waitConfirm/，開 index.md 點 ▶ 重聽確認（不入庫）
 ```
 
@@ -132,6 +133,7 @@ obsidian-vault/                                # python3 scripts/obsidian_export
 | `section_keywords` | 各畫面標籤，key 為畫面起始時間，如 `"00:12"` |
 | `slides` | 投影片分段（`start`、`frame`、`title`、`note`、`keywords`；選填 `kind: intro/outro` 標題為「開場／結語」不編號、`cues` 固定欄位條列）；有設定時每張投影片只放一張圖，說明文字與逐字稿接在下方 |
 | `video_type` | `tutorial`（電腦工具教學→SOP）、`lecture`（講座→去語助詞）、`exercise`（動作類，歸到 `exercise_categories` 時自動帶入）、`general`（退出自動判定）；手動值重跑保留 |
+| `original_title` | 原標題：外語或佔位標題被中文標題取代時自動保存（`--title` 歸檔或 `rename_title.py` 改名）；報告表頭顯示「原標題」，Obsidian `aliases` 保留；重跑沿用 |
 | `section_label` | 段落標題名稱（預設「主題」；簡報錄影手寫「投影片」；動作類自動「動作」）；重跑保留 |
 | `known_asr_errors` | 轉錄誤聽校正（時間、聽成、應為） |
 | `first_archived` | 首次歸檔日期 |

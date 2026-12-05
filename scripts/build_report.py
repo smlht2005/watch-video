@@ -320,6 +320,9 @@ def sop_lines(dest: Path, frames: list):
     return include_lines(dest / "sop.md", "操作 SOP（依影片整理，照著做）", frames)
 
 
+PLACEHOLDER_TITLE_RE = re.compile(r"^Video by |^videoplayback|\.(mp4|mov|mkv|avi|webm)\s*$", re.I)  # titles that carry no meaning
+
+
 def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     L = [f"# {meta['title']}", ""]
     L += [f"- 來源：{meta['url']}",
@@ -327,6 +330,9 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
           f"- {'頁數' if meta.get('media_type') == 'carousel' else '長度'}：{meta.get('duration', '')}",
           f"- 逐字稿來源：{meta.get('transcript_source', '')}",
           f"- 更新日期：{meta.get('last_updated', '')}"]
+    if meta.get("original_title"):
+        note = "（佔位標題，新標題為依內容自擬）" if PLACEHOLDER_TITLE_RE.search(meta["original_title"]) else ""
+        L.insert(3, f"- 原標題：{meta['original_title']}{note}")  # right after 來源: the foreign / placeholder title the Chinese one replaced
     if meta.get("keywords"):
         L.append("- **關鍵字：** " + " ".join(f"#{k}" for k in meta["keywords"]))
     L.append("")
