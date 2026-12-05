@@ -194,12 +194,11 @@
 |---|---|---|---|---|---|
 | 2026-11-24 | TikTok | 買入的票跌得越狠，反而賺得越多 | 05:26 (325.9s) | whisper (groq) | [開啟](./投資理財/解套/買入的票跌得越狠-反而賺得越多_2026-11-24_TikTok__7698655526284004616/) |
 
-## 身心生活（10）
+## 身心生活（9）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
 | 2026-11-11 | Facebook | 每天十分鐘寫下五件事讓自己進步 | 01:30 (89.8s) | whisper (groq) | [開啟](./身心生活/每天十分鐘寫下五件事讓自己進步_2026-11-11_Facebook__1K5oJdZBoZ/) |
-| 2026-11-03 | Facebook | Padmasana is not painful if you do this way | 02:49 (169.4s) | whisper (groq) | [開啟](./身心生活/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy/) |
 | 2026-10-25 | Facebook | 越活越順的人，每天都在用的8個正向暗示！ | 00:15 (15.0s) | whisper (groq) | [開啟](./身心生活/越活越順的人-每天都在用的8個正向暗示_2026-10-25_Facebook__1172561908430922/) |
 | 2026-10-21 | Web | Threads 讀書上癮的秘訣 | 03:10 (189.6s) | whisper (groq) | [開啟](./身心生活/Threads-讀書上癮的秘訣_2026-10-21_Web__Det4Ya3EyqQ/) |
 | 2026-10-20 | Instagram | 目標加期限加計畫加紀律（Jacob Yapping） | 00:31 (31.1s) | whisper (groq) | [開啟](./身心生活/目標加期限加計畫加紀律-Jacob-Yapping_2026-10-20_Instagram__DefvELKztAm/) |
