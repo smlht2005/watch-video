@@ -19,7 +19,12 @@
   "知識點/github_網站改版時用相似度演算法找回元素.md"
  ],
  "19wM8h9Hdy": [
-  "養生健身/瑜伽/Padmasana is not painful if you do this way.md"
+  "知識點/瑜伽_先彎再放，確保膝蓋沒有扭轉.md",
+  "知識點/瑜伽_扭轉時把髖部放下，而不是抬起.md",
+  "知識點/瑜伽_用扭轉伸展臀部，為蓮花坐做準備.md",
+  "知識點/瑜伽_膝蓋是屈戌關節，蓮花坐的「扭轉」不應來自膝蓋.md",
+  "知識點/瑜伽_蝴蝶式是蓮花坐前必做的準備動作.md",
+  "養生健身/瑜伽/蓮花坐不痛的做法.md"
  ],
  "1A35KhRvns": [
   "知識點/伸展肌力_下坡靠股四頭肌的離心控制剎車.md",
@@ -56,6 +61,13 @@
   "AI/不要再把PDF直接丟給AI，多做這3步品質差很多｜AI超級大腦2小時線上講座.md"
  ],
  "1DDHANhGtp": [
+  "知識點/呼吸_五步是一條完整的路，不許跳、不許急.md",
+  "知識點/呼吸_全程一個鬆字，寧可慢三個月不可快三天.md",
+  "知識點/呼吸_氣沒送對地方：講者主張疲、虛、睡不好的根源.md",
+  "知識點/呼吸_第一步丁樁：脊樑立直身體放鬆，守住鼻尖.md",
+  "知識點/呼吸_第三步沉爐：像泉水自己往低處走，別拿石頭堵路.md",
+  "知識點/呼吸_第二步龜窩：呼氣時輕輕帶，不是拿意念往下摁.md",
+  "知識點/呼吸_第四步開合：氣在走你別推它.md",
   "養生健身/呼吸/養生功法 呼吸五步法.md"
  ],
  "1DsGxovjKk": [
@@ -127,7 +139,7 @@
   "AI/DeepLearning.AI × Neo4j：Agentic Knowledge Graph Construction（知識圖譜與 Google ADK 多代理）.md"
  ],
  "2109089199014220129": [
-  "AI/claude-code/Ryan Carter - An Anthropic Engineer Just Revealed How Advanced Users Are Unlocking ....md"
+  "AI/claude-code/Ryan Carter：Claude Code 的 token 與提示快取省錢術.md"
  ],
  "2109141804620619953": [
   "AI/AYi - Scale 創始人，現在在 Meta 帶超級智慧實驗室的 Alexandr Wang，說了句很顛覆的話，他說現在是人類歷史上建十億美元公司....md"
@@ -276,7 +288,7 @@
   "知識點/量價_縮量不跌，底部已現.md"
  ],
  "7695091310620871969": [
-  "游泳/自由式/Сохраняйте и пробуйте новое упражнение для развития 2х ударного кроля....md"
+  "游泳/自由式/收藏並試試：發展 2 beat 自由式的新練習.md"
  ],
  "7696050866951867655": [
   "身心生活/負債兩千萬到心想事成：完成式話術與謝謝.md"
@@ -303,11 +315,11 @@
   "AI/分享一段Claude的技術主管的ai指令，讓AI進行深度思考.md"
  ],
  "7701528602084494610": [
-  "AI/A super simple Codex setup guide, no sign-up needed. Get it installed....md",
-  "AI/A super simple Codex setup guide, no sign-up needed. Get it_操作SOP.md"
+  "AI/Codex 超簡單安裝教學：換成 DeepSeek 更省錢.md",
+  "AI/Codex 超簡單安裝教學：換成 DeepSeek 更省錢_操作SOP.md"
  ],
  "7702446650920488210": [
-  "游泳/自由式/Kĩ thuật bơi sải nhẹ nhàng như đi bộ.md"
+  "游泳/自由式/像走路一樣輕鬆的 2 beat 自由式.md"
  ],
  "7705367988588924168": [
   "投資理財/股票.md",
@@ -518,7 +530,7 @@
   "商業理財/我問了一個負債3000萬的人，怎麼財富自由？ feat. 黃士豪.md"
  ],
  "DddPhkuxDUo": [
-  "AI/claude-code/Video by jarrenpoh.md"
+  "AI/claude-code/M3E Canvas：拖拉畫 App 畫面、一鍵轉成 prompt.md"
  ],
  "De9qij5FKBy": [
   "AI/AI 時代為什麼 Obsidian 反而更重要？.md",
@@ -531,10 +543,10 @@
   "知識點/AI_連結會暴露你的思考方式.md"
  ],
  "DeEla5bGo_q": [
-  "身心生活/Video by huanhuantang9.md"
+  "身心生活/表達不是天賦是技能：每天三個出聲練習.md"
  ],
  "DeJhY7PAMrR": [
-  "AI/Video by good_job_ai.md"
+  "AI/本週 GitHub 熱門 AI 開源專案 Top 7.md"
  ],
  "DeUFrNTDHFs": [
   "身心生活/拖延的人搞反了順序：Tal Ben-Shahar 的「5 分鐘起飛」.md"
@@ -581,7 +593,7 @@
   "知識點/投資理財_金字塔加碼法.md"
  ],
  "N4kwKtdcDWA": [
-  "雲端/Kind Tutorial Kubernetes in Docker - Complete Beginner's Guide to Local K8s Clusters.md"
+  "雲端/KIND 教學：在 Docker 建立本機 Kubernetes 叢集.md"
  ],
  "OcQc8e9m-v8": [
   "佛學/會性法師-大佛頂首楞嚴經-第104集.md"
@@ -614,9 +626,6 @@
  ],
  "uGeglEasD60": [
   "佛學/淨土安心法門(三).md"
- ],
- "view": [
-  "雲端/videoplayback (2).mp4.md"
  ],
  "wlq6fpv-EN8": [
   "投資理財/五十歲退休後段班莫慌！「月存兩萬三」10年逆轉退休金！- 闕又上 劉寶傑《寶傑怎麼說》20261112-2.md",

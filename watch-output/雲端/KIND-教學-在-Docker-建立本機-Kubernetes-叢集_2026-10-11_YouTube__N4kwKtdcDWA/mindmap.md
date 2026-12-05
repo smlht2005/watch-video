@@ -1,0 +1,25 @@
+- KIND 教學：Docker 建本機 K8s
+  - 什麼是 KIND
+    - 以 Docker 容器當節點
+    - 建立快、資源少、可多節點
+  - 前置需求與安裝
+    - Docker 20.10+、kubectl
+    - kind version 驗證
+  - 建立第一個叢集
+    - kind create cluster
+    - --name 自訂名稱
+  - 多節點叢集
+    - YAML：1 control-plane 3 worker
+    - --config 指定設定檔
+  - 連接埠對應
+    - extraPortMappings
+    - 80→8080、443→8443
+  - 叢集管理指令
+    - get clusters／nodes
+    - delete cluster、load docker-image
+  - kubectl context
+    - 前綴 kind-
+    - get／use／current-context
+  - 常見使用情境
+    - 開發、測試與 CI/CD
+    - 學習與概念驗證

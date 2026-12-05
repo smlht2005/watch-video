@@ -40,6 +40,30 @@ python3 scripts/move_category.py --from <舊領域> --to <新領域>            
 - **空掉的舊領域**：改名／合併時舊名從白名單移除；搬單支造成舊領域變空時預設保留在白名單，並提醒使用者是否移除。
 - **完成後回覆三件事**：搬了哪些影片、Obsidian 知識點筆記改名幾篇、有沒有新壞連結。
 
+## 改標題（外語／佔位標題 → 中文標題）
+
+用 `scripts/rename_title.py`，**不要用 `--title` 重跑 `watch_archive.py`**（重跑會重新下載、清空 `frames/` 的手挑截圖、覆蓋逐字稿）：
+
+```bash
+python3 scripts/rename_title.py --video <資料夾或影片ID> --title "中文標題"          # 單支；dry-run
+python3 scripts/rename_title.py --map titles.json                                    # 多支：{"<資料夾或影片ID>": "<中文標題>"}
+# 以上都是 dry-run（只列「舊標題 → 新標題」對照表）；使用者說「改」之後才加 --apply
+```
+
+- **新標題規則**：必須含中文、用繁體、不含 `\ / : * ? " < > |`；專有名詞可保留英文（Codex、Kubernetes、Anthropic…）；沒有意義的佔位標題（`Video by …`）依內容自擬並標「（自擬）」。壞標題或資料夾名稱衝突時整批都不改。
+- **`--apply` 做的事**：改 `meta.json` 的 `title`／`title_override`／`original_title`（原標題，第二次改名仍保留第一個）、資料夾改名（標題最多 40 字、標點改連字號）、本機 `media/` 影片檔同步改名、重建報告（舊檔名的報告與 SOP 自動清掉；表頭多一行「原標題」）、重建 `watch-output/index.md`、重匯 Obsidian（影片筆記改檔名、`aliases` 保留原標題）、掃新壞連結。知識點筆記以知識點標題命名，不受影響。
+- **回覆三件事**：改了哪些影片（舊 → 新）、新壞連結幾條、有沒有被略過；commit 但**不自動開 PR**。
+
+## 重複影片（同一支影片有兩份）
+
+同一支影片因來源不同歸檔了兩次（例：YouTube 網址那份被擋、只有字幕；另一份是 Drive／上傳的 mp4，有截圖）。**不要直接刪其中一份**，也不要自己決定留哪份：
+
+1. **先比對再問使用者**：兩份的 `meta.json`（來源網址、`transcript_source`、`slides`、`frames/`）、手寫檔（`knowledge.md`、`supplement.md`、`mindmap.md`）、報告與 Obsidian 筆記有沒有一邊獨有的內容；列出差異與建議，由使用者決定留哪份。
+2. **預設留有來源網址（`video_id` 為平台 ID）的那份當主體**，把另一份獨有的內容併進來：`frames/` 與 `frames.json`、`slides`、`section_label`、手寫導圖；移除主體的 `no_frames_reason`；在主體 `supplement.md` 註明「畫面截圖來源：同一支影片的 XX 副本」。
+3. **逐字稿以 Whisper 為主**（時間戳較細、和投影片分段、中譯對得上）：字幕版改存 `transcript.captions.md` 留作對照，Whisper 版成為 `transcript.md`，中譯 `transcript.zh.md` 換成對應 Whisper 的那份；`transcript_source`、`known_asr_errors`、`glossaries`、`glossary_applied`、`whisper_hints` 跟著換成 Whisper 版的；字幕版的誤聽記錄寫進 `supplement.md`。換完逐字稿要重新檢查 `knowledge.md` 的引文（必須是 `transcript.md` 單行內找得到的原文，出處時間取該行時間）。
+4. **刪另一份**：`git rm` 資料夾、Obsidian 影片筆記與 `_attachments/<影片ID>/`、`obsidian-vault/.watch-archive.json` 的條目（`obsidian_export.drop_stale(vault, vid, set(), manifest)` 後 `save_manifest`），再 `wa.update_index()`、重建並重匯主體。刪的資料夾仍可從 git 歷史還原（例：`git show <commit>:<路徑>`）。
+5. 兩份若都有已確認知識點，先合併到主體的 `knowledge.md`（引文與出處重新對照）再刪。
+
 ## 步驟 1：選參數
 
 **沒有把握就用預設**，以下各項只在條件符合時才加：
@@ -51,6 +75,7 @@ python3 scripts/move_category.py --from <舊領域> --to <新領域>            
    - **領域（`--category`）**：網址後第二個參數對得上白名單就照用；對不上則當主題關鍵字（見上方「呼叫參數」）；沒指定時依詞典推測，沒把握就建議 `/grill-me`。
    - 依主題 → `--glossary <領域>`，領域在 `glossary/domains/`（目前 `ai-chips`、`ai-video`、`plugins`、`futures`、`etf-0050`、`five-day-ma`、`electronics`、`kubernetes`、`claude-code`、`neo4j`、`pure-land`、`lengyan`；`common` 一律載入）。找不到合適領域就不加，並在 `.claude/skills/watch-archive/references/content.md` 的「校正去哪裡」考慮新增。
    - 標題只有 #標籤或很雜亂 → `--title "描述性標題"`（可用影片開頭標題卡文字）。
+   - **標題是外語或沒有意義的佔位標題** → 一律加 `--title "中文標題"`（繁體、專有名詞可保留英文；自擬的在回覆標「（自擬）」）。原標題會自動存進 `meta.json.original_title`；回覆的「需要你確認的判斷」列出譯名。已歸檔的影片見下方「改標題」。
    - 人名、術語只在這支影片出現 → `--terms "詞1,詞2"`。
    - **講座／講經／演講（口語、有大量「呢」「啊」等語助詞）**：看標題或上傳者判斷是不是講座類影片，是的話歸檔時加 `--clean-fillers`（用 `--glossary pure-land` 的佛學講座會自動開啟，不必加）；之後可在 `meta.json` 寫 `"video_type": "lecture"`，重跑歸檔時 `auto` 模式也會去語助詞。不想去除加 `--keep-fillers`。選擇記在 `meta.json.clean_fillers`（`auto`／`on`／`off`），重跑沿用。
    - **電腦工具教學影片**（螢幕示範軟體／網頁／CLI／App 操作）→ 步驟 4d 會另寫操作 SOP；不想要時加 `--no-sop`，想強制時加 `--sop`（兩者擇一，記在 `meta.json.sop_mode`）。

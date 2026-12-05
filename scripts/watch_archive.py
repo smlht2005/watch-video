@@ -386,6 +386,15 @@ def meaningful_change(raw: str, final: str) -> bool:
     core = lambda t: "".join(c for c in t if not c.isspace() and unicodedata.category(c)[0] not in "PZ")
     return core(raw) != core(final)
 
+def original_title_for(title: str, derived: str, remembered: str) -> str:
+    """The original (non-Chinese) title, kept when --title / title_override replaced it with a Chinese one: a remembered
+    value wins; otherwise `derived` (the title the platform gave) is kept when it has no Chinese character and differs
+    from the title in use. '' when nothing was replaced."""
+    if remembered:
+        return remembered
+    return derived if derived and derived != title and not re.search(r"[\u4e00-\u9fff]", derived) else ""
+
+
 def clean_title(title: str) -> str:
     t = re.sub(r'[\\/:*?"<>|]', "", title)
     t = re.sub(r"[\s｜，。！？、；：,.!?;（）()\[\]【】「」『』]+", "-", t).strip("-")
@@ -675,6 +684,7 @@ def main():
         "title": title,
         "title_raw": title_raw,
         "title_override": title_override,
+        "original_title": original_title_for(title, tidy_title(title_raw, field(report, "Uploader")), prev.get("original_title", "")),  # set when a Chinese --title replaced a foreign one
         "category": category,
         "whisper_hints": {"language": lang or "auto", "prompt": prompt},
         "whisper_choice": whisper_choice,
