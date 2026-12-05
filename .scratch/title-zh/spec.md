@@ -1,4 +1,4 @@
-Status: in-progress（9 支已改名；videoplayback (2).mp4 待使用者決定重複處理）
+Status: done（10 支：9 支改名；videoplayback (2).mp4 併入 KIND 教學 YouTube 版後刪除）
 
 # 外語／佔位標題改成中文標題
 
@@ -8,4 +8,4 @@ Status: in-progress（9 支已改名；videoplayback (2).mp4 待使用者決定�
 - 寫法：純中文標題（繁體），專有名詞保留英文；原標題存 `meta.json.original_title`，報告表頭多「原標題」（佔位標題註明「新標題為依內容自擬」），Obsidian `aliases` 保留。
 - 做法：`scripts/rename_title.py`（dry-run → 使用者說「改」→ `--apply`），不重跑 `watch_archive.py`。對照表在 `titles.json`：`python3 scripts/rename_title.py --map .scratch/title-zh/titles.json`。
 - 順序：先等使用者確認 Padmasana／呼吸五步法的知識點，再 `--apply`，與知識點確認合併同一個 PR。
-- 已完成：`rename_title.py`、測試、CLAUDE.md／params.md／SKILL.md／README；待做：`--apply` 與 commit。
+- 已完成：rename_title.py、測試、文件、9 支改名、重複的 KIND 影片（Drive 副本）併入 YouTube 版（截圖、11 段分段、手寫導圖）後刪除。

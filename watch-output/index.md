@@ -247,9 +247,8 @@
 |---|---|---|---|---|---|
 | 2026-10-11 | Facebook | 想要學好電路板一定搞透電流電壓電阻 | 05:29 (329.2s) | whisper (groq) | [開啟](./電子/想要學好電路板一定搞透電流電壓電阻_2026-10-11_Facebook__1DsGxovjKk/) |
 
-## 雲端（2）
+## 雲端（1）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-10-11 | Drive | videoplayback (2).mp4 | 07:55 (475.2s) | whisper (groq) | [開啟](./雲端/videoplayback-2-mp4_2026-10-11_Drive__view/) |
 | 2026-10-11 | YouTube | KIND 教學：在 Docker 建立本機 Kubernetes 叢集 | 07:55 (475.0s) | captions (en, automatic, original) | [開啟](./雲端/KIND-教學-在-Docker-建立本機-Kubernetes-叢集_2026-10-11_YouTube__N4kwKtdcDWA/) |
