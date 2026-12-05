@@ -63,5 +63,20 @@
     "file": "frame_0013.jpg",
     "t": "00:12",
     "reason": "uniform"
+  },
+  {
+    "file": "slide_01.jpg",
+    "t": "00:00",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_02.jpg",
+    "t": "00:07",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_03.jpg",
+    "t": "00:10",
+    "reason": "clean-slide"
   }
 ]

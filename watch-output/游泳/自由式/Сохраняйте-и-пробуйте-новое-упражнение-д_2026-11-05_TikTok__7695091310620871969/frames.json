@@ -78,5 +78,10 @@
     "file": "frame_0016.jpg",
     "t": "00:15",
     "reason": "uniform"
+  },
+  {
+    "file": "slide_01.jpg",
+    "t": "00:07",
+    "reason": "clean-slide"
   }
 ]
