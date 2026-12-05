@@ -216,10 +216,11 @@
 | 2026-12-02 | Facebook | 椅子深蹲：往後坐、肚子出力站起來 | 00:29 (29.1s) | whisper (groq) | [開啟](./養生健身/伸展肌力/椅子深蹲-往後坐-肚子出力站起來_2026-12-02_Facebook__1AGZ3ajXbi/) |
 | 2026-12-02 | Facebook | 三個動作鍛鍊腰臀腿 | 00:19 (18.7s) | whisper (groq) | [開啟](./養生健身/伸展肌力/三個動作鍛鍊腰臀腿_2026-12-02_Facebook__1FCJzeevL1/) |
 
-## 養生健身／瑜伽（1）
+## 養生健身／瑜伽（2）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-05 | Facebook | 不傷膝蓋的盤蓮花，秘訣原來是這個 | 01:46 (105.8s) | whisper (groq) | [開啟](./養生健身/瑜伽/不傷膝蓋的盤蓮花-秘訣原來是這個_2026-12-05_Facebook__1AHhRH1bvX/) |
 | 2026-11-03 | Facebook | 蓮花坐不痛的做法 | 02:49 (169.4s) | whisper (groq) | [開啟](./養生健身/瑜伽/蓮花坐不痛的做法_2026-11-03_Facebook__19wM8h9Hdy/) |
 
 ## 養生健身／呼吸（1）
@@ -251,4 +252,4 @@
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-10-11 | YouTube | KIND 教學：在 Docker 建立本機 Kubernetes 叢集 | 07:55 (475.0s) | captions (en, automatic, original) | [開啟](./雲端/KIND-教學-在-Docker-建立本機-Kubernetes-叢集_2026-10-11_YouTube__N4kwKtdcDWA/) |
+| 2026-10-11 | YouTube | KIND 教學：在 Docker 建立本機 Kubernetes 叢集 | 07:55 (475.0s) | whisper (groq)（Drive 副本）；YouTube 自動字幕另存 transcript.captions.md | [開啟](./雲端/KIND-教學-在-Docker-建立本機-Kubernetes-叢集_2026-10-11_YouTube__N4kwKtdcDWA/) |
