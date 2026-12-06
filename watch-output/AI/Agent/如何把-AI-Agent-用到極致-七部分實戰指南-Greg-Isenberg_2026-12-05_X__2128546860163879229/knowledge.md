@@ -1,9 +1,6 @@
 # 知識點
 
 ## 已確認
-
-## 候選
-
 ### 好的提示詞多半就是好的任務說明（brief）
 - 出處：第 3 章
 - 引文：「Good prompting is mostly writing a good brief.」
@@ -51,3 +48,5 @@
 - 引文：「What strikes me is that every part of this guide is the same move.」
 - 說明：在結語，作者總結整份指南的共通點：把原本只存在你腦中的東西（你想要什麼、你知道什麼、怎麼做一項工作、好的標準是什麼）寫下來放在 agent 讀得到的地方；他說這越做越容易，而且檔案比工具活得久；若只做一件事，今天就建立記憶資料夾（作者主張，未查證）。
 - 標示：作者主張，未查證
+
+## 候選

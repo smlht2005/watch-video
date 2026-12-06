@@ -7,7 +7,7 @@ video_id: "2128546860163879229"
 uploader: "Greg Isenberg（@gregisenberg）"
 category: "AI/Agent"
 date: "2026-12-05"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/Agent/如何把-AI-Agent-用到極致-七部分實戰指南-Greg-Isenberg_2026-12-05_X__2128546860163879229"
 generated_by: watch-archive
 aliases:
@@ -26,6 +26,15 @@ tags:
   - "品味-taste"
   - "多-agent-並行"
   - "routine-排程"
+related:
+  - "[[Agent_好的提示詞多半就是好的任務說明（brief）]]"
+  - "[[Agent_AGENTS.md 是記憶資料夾裡最重要的檔案]]"
+  - "[[Agent_比感覺上更常開新的工作階段，並用交接檔接續]]"
+  - "[[Agent_技能（skill）是一頁、一項工作、用白話寫的指示]]"
+  - "[[Agent_評測用是非題，不用 1 到 5 分量表]]"
+  - "[[Agent_評審要用和做事不同的模型]]"
+  - "[[Agent_留幾個調整時不看的案例，檢查技能是真的進步]]"
+  - "[[Agent_每一部分都是同一個動作：把腦中的東西寫下來]]"
 ---
 
 # 如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg）
@@ -875,6 +884,17 @@ Podcast 主持人 @startupideaspod
 
 與我們合作：LateCheckout.Agency（打造 AI 原生的產品與組織／工作流程／軟體）、Ideabrowser.com（可免費取得創業點子）、BoringMarketing.com（前線部署式行銷）
 
+
+## 知識點
+
+- [[Agent_好的提示詞多半就是好的任務說明（brief）]]
+- [[Agent_AGENTS.md 是記憶資料夾裡最重要的檔案]]
+- [[Agent_比感覺上更常開新的工作階段，並用交接檔接續]]
+- [[Agent_技能（skill）是一頁、一項工作、用白話寫的指示]]
+- [[Agent_評測用是非題，不用 1 到 5 分量表]]
+- [[Agent_評審要用和做事不同的模型]]
+- [[Agent_留幾個調整時不看的案例，檢查技能是真的進步]]
+- [[Agent_每一部分都是同一個動作：把腦中的東西寫下來]]
 
 ## 補充資料
 

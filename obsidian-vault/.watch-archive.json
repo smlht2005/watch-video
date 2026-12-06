@@ -237,7 +237,15 @@
   "知識點/GrokBot_讓 AI 造 AI：先造一個 AI 設計師.md"
  ],
  "2128546860163879229": [
-  "AI/Agent/如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg）.md"
+  "AI/Agent/如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg）.md",
+  "知識點/Agent_AGENTS.md 是記憶資料夾裡最重要的檔案.md",
+  "知識點/Agent_好的提示詞多半就是好的任務說明（brief）.md",
+  "知識點/Agent_技能（skill）是一頁、一項工作、用白話寫的指示.md",
+  "知識點/Agent_每一部分都是同一個動作：把腦中的東西寫下來.md",
+  "知識點/Agent_比感覺上更常開新的工作階段，並用交接檔接續.md",
+  "知識點/Agent_留幾個調整時不看的案例，檢查技能是真的進步.md",
+  "知識點/Agent_評審要用和做事不同的模型.md",
+  "知識點/Agent_評測用是非題，不用 1 到 5 分量表.md"
  ],
  "26612799381718386": [
   "AI/harness-engineering/什麼是Harness.md",
