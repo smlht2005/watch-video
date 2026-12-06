@@ -124,9 +124,17 @@ def carousel_lines(parts):
     return L
 
 
+LENGTH_LABEL = {"carousel": "頁數", "article": "章節數"}  # header row naming meta.duration
+POST_TYPES = ("carousel", "article")  # image post / text article: no real timeline, one line = one paragraph
+
+
 def text_lines(meta, segs, lo, hi):
     """Original text for [lo, hi) seconds, plus its translation from transcript.zh.md if present."""
     L = []
+    if meta.get("media_type") == "article":  # paragraphs on both sides: an article's translation is long
+        L += carousel_lines(t for ts, t in segs if lo <= to_sec(ts) < hi)
+        zh = carousel_lines(t for ts, t in meta.get("_zh", []) if lo <= to_sec(ts) < hi)
+        return L + (["**中譯：**", ""] + zh if zh else [])
     if meta.get("media_type") == "carousel":
         L += carousel_lines(t for ts, t in segs if lo <= to_sec(ts) < hi)
     else:
@@ -168,6 +176,8 @@ def section_label(meta, n: int) -> str:
     is meta.section_label (e.g. "投影片" for a slide-deck recording) or 主題."""
     if meta.get("media_type") == "carousel":
         return f"第 {n} 頁"
+    if meta.get("media_type") == "article":
+        return f"章節 {n}"
     label = meta.get("section_label")
     label = label.strip() if isinstance(label, str) and label.strip() else DEFAULT_SECTION_LABEL
     return f"{label} {n}"
@@ -181,7 +191,7 @@ def slide_blocks(meta, segs):
     spoken while it is on screen. A slide with kind intro/outro is headed 開場／結語 and not numbered; the others
     are numbered from 1 (an image post keeps its page numbers)."""
     slides = sorted(meta["slides"], key=lambda x: to_sec(x["start"]))
-    carousel = meta.get("media_type") == "carousel"  # image post: page N sits at 00:0N, no real timeline
+    carousel = meta.get("media_type") in POST_TYPES  # page N at 00:0N / an article's k-th line at k s: no real timeline
     end = "" if carousel else meta.get("duration", "").split(" ")[0]
     L, num = [], 0
     for n, sl in enumerate(slides):
@@ -327,7 +337,7 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     L = [f"# {meta['title']}", ""]
     L += [f"- 來源：{meta['url']}",
           f"- 平台 / 上傳者：{meta['platform']} / {meta.get('uploader', '')}",
-          f"- {'頁數' if meta.get('media_type') == 'carousel' else '長度'}：{meta.get('duration', '')}",
+          f"- {LENGTH_LABEL.get(meta.get('media_type'), '長度')}：{meta.get('duration', '')}",
           f"- 逐字稿來源：{meta.get('transcript_source', '')}",
           f"- 更新日期：{meta.get('last_updated', '')}"]
     if meta.get("original_title"):
