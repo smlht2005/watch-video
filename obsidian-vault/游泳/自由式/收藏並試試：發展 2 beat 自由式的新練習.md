@@ -7,7 +7,7 @@ video_id: "7695091310620871969"
 uploader: "poseidon.swim"
 category: "游泳/自由式"
 date: "2026-11-05"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/游泳/自由式/收藏並試試-發展-2-beat-自由式的新練習_2026-11-05_TikTok__7695091310620871969"
 generated_by: watch-archive
 aliases:
@@ -25,6 +25,9 @@ tags:
   - "呼吸管"
   - "蛙鞋"
   - "華沙"
+related:
+  - "[[自由式_發展 2 beat 自由式有專門的練習]]"
+  - "[[自由式_練習可以戴呼吸管與蛙鞋來降低難度]]"
 ---
 
 # 收藏並試試：發展 2 beat 自由式的新練習
@@ -63,6 +66,11 @@ Thanks for watching!
 
 **中譯：** （全片無人聲；Whisper 只輸出「Thanks for watching!」，疑為無語音片段的幻覺。標題與說明欄為俄文，中譯見補充資料 S1。）
 
+
+## 知識點
+
+- [[自由式_發展 2 beat 自由式有專門的練習]]
+- [[自由式_練習可以戴呼吸管與蛙鞋來降低難度]]
 
 ## 補充資料
 
