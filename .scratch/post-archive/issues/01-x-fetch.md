@@ -1,6 +1,6 @@
 # 01 X 抓取器（x_fetch.py）
 
-Status: ready-for-agent
+Status: done
 Blocked by: —
 
 - 以 fxtwitter 取推文；回傳 PostInfo。
