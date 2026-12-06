@@ -1,6 +1,6 @@
 # 08 文件更新
 
-Status: ready-for-agent
+Status: done
 Blocked by: 03, 04
 
 - CLAUDE.md 硬規則加一條圖文貼文／文章的流程摘要。

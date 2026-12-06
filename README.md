@@ -186,7 +186,7 @@ python3 scripts/obsidian_export.py <資料夾> --vault <你的 vault>       # �
 - 筆記：屬性（YAML）、思維導圖（文字條列）、圖文對照（每段截圖＋說明＋逐字稿，截圖縮到 1024 px）、知識點清單、已確認連結、補充資料；不放摘要與思維導圖 PNG。`知識點/` 每個知識點一篇（引文、出處、出處圖、標示）；`00-索引.md` 列筆記、知識點、待建立節點。每次歸檔都匯出。
 - **只放你確認過的**：`links.md`、`knowledge.md` 分「已確認／候選」，Claude 只寫候選；連結每條要有關係類型與說明，不用相似度自動連。
 - 重匯只覆蓋帶 `generated_by: watch-archive` 的檔案，你自己的筆記與圖片不動；圖文貼文的每一頁都在圖文對照裡（舊旗標 `--with-pages` 已停用）。
-- Threads 圖文貼文：貼網址即自動抓本文與全部頁面圖（只讀公開頁）；頁面文字由 Claude 看圖抄錄。
+- 圖文貼文／文章：X（Article、帶圖推文、純文字推文、引用推文）與 Threads 網址直接歸檔，不必下載影片；X 文章是 `media_type: article`（「章節 N」、出處「第 N 章」，原文逐段進 `transcript.md`），帶圖推文與 Threads 是 `carousel`（「第 N 頁」，頁面文字由 Claude 看圖抄錄）。只讀公開頁／公開介面。
 - 開啟：`git pull` 後 Obsidian →「Open folder as vault」→ 選 `obsidian-vault/`。細節見 `.claude/skills/watch-archive/references/obsidian-4e.md`。
 
 ### 測試
@@ -205,6 +205,7 @@ python3 -m unittest discover -s tests -v   # 語言偵測、supplement.md／sop.
 ### 限制與風險
 
 - **平台**：YouTube 在雲端環境常被擋（HTTP 429、要求登入），歸檔會失敗；Google Drive 影片須設成「知道連結的任何人」才抓得到（403 通常是權限問題，歸檔後建議改回私人）。上游 `watch` skill 的 Gemini 引擎可能遇到服務塞車（503）或模型停用（例如 `gemini-2.5-flash` 已不開放新使用者；預設模型為 `gemini-3.7-flash`），失敗時不會自動降級。`watch_archive.py` 預設就用本機引擎（環境變數 `WATCH_ENGINE` 未設時為 `local`；Gemini 只回傳文字答案，沒有截圖與逐字稿可歸檔），只有明確設 `WATCH_ENGINE=gemini` 才會走 Gemini。
+- **圖文貼文來源**：X 透過第三方公開介面 fxtwitter（`api.fxtwitter.com`）取得，不用官方 API、不登入；對方改版或停止服務時會失敗（錯誤種類 `changed`／`network`），刪文或私人帳號為 `gone`，此時請貼原文或上傳圖片手動歸檔。語言用字元比例判斷（`en` 含其他拉丁字母語言）。Instagram／Facebook 圖文貼文尚未支援（待實測）。
 - **語言偵測**：Whisper 回報的語言在無語音（靜音、純音樂）、`nn` 等不可靠標籤時不採用；Whisper 與文字判斷明顯衝突時（例如中文影片開頭有英文歌）會在 `language_source` 標註並印警告，需人工確認；環境變數 `WATCH_WHISPER_LANGUAGE` 或 `--lang` 都算強制語言；WhisperX 後端的語言不可靠，不採用。Whisper 轉錄的影片直接採用 Whisper 回報的語言（目前只在一支中文 Instagram 影片實測過）；平台字幕來源與強制 `--lang` 時退回啟發式，只看文字的字元比例（門檻為經驗值，僅在少數影片實測），此時 `en` 代表拉丁字母的非中文（西班牙文也會標 `en`）；`other`（混雜）與 `unknown`（太短或缺失）必須人工確認；`--lang` 強制語言時偵測不出錯誤。`ja`／`ko`／`other` 不做簡轉繁，是為了避免把日文漢字改壞（会議→會議）。
 - **偵測的已知盲點**：日文以平假名判斷（至少一半含漢字的行有平假名，且占比 ≥15% 才判 `ja`，5–15% 判 `other` 交給人確認；中文只在少數行夾日文會維持 `zh`），所以①以漢字為主的日文（新聞標題、名詞列表）可能判成 `zh` 而被簡轉繁改字；②純片假名日文判成 `other`；③帶漢字的韓文可能判成 `zh`；④`unknown`（太短）仍會簡轉繁，短日文句（如「会議です」）會被改。整份逐字稿只有一兩行的極短影片，中文夾日文仍可能誤判。`main()` 的語言分流與資料夾改名目前沒有自動化測試。
 - **轉錄品質**：Whisper 常把 Claude 聽成 Cloud 等；詞典 `claude-code` 的替換假設講者在談 Claude，若影片在講雲端請勿載入。Whisper 提示詞以「、」串接，可能讓它偏向中文，尚未驗證。
