@@ -7,7 +7,7 @@ video_id: "1ExxGBRSHX"
 uploader: "Martin Chen"
 category: "攝影"
 date: "2026-12-06"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/攝影/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX"
 generated_by: watch-archive
 aliases:
@@ -23,6 +23,12 @@ tags:
   - "曝光"
   - "杉林溪"
   - "馬丁攝影班"
+related:
+  - "[[攝影_拍照與人像模式的選擇依據]]"
+  - "[[攝影_光圈數字越小景深越淺]]"
+  - "[[攝影_人像景深光圈的建議值]]"
+  - "[[攝影_曝光值控制範圍]]"
+  - "[[攝影_控制距離、F 值、亮度三件事]]"
 ---
 
 # 馬丁攝影班外拍：杉林溪 iPhone 人像景深教學
@@ -121,6 +127,14 @@ tags:
 
 來，後面背景是模糊的，他後面的背景是模糊的。
 
+
+## 知識點
+
+- [[攝影_拍照與人像模式的選擇依據]]
+- [[攝影_光圈數字越小景深越淺]]
+- [[攝影_人像景深光圈的建議值]]
+- [[攝影_曝光值控制範圍]]
+- [[攝影_控制距離、F 值、亮度三件事]]
 
 ## 補充資料
 
