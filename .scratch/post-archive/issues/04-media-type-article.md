@@ -1,6 +1,6 @@
 # 04 media_type article
 
-Status: ready-for-agent
+Status: done
 Blocked by: —
 
 - build_report.py：段落標題「章節 N：…」、表頭「章節數」，段落文字照 carousel 保留段落與條列。
