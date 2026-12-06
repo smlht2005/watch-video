@@ -8,9 +8,9 @@
   "title_override": "",
   "original_title": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)",
   "category": "AI/Agent",
-  "media_type": "carousel",
+  "media_type": "article",
   "uploader": "Greg Isenberg（@gregisenberg）",
-  "duration": "11 段（X Article 全文，約 6,100 字英文、4 張圖）",
+  "duration": "11 章（X Article 全文，約 6,100 字英文、4 張圖）",
   "detail": "balanced",
   "transcript_source": "X Article 全文（fxtwitter 公開介面擷取，非語音轉錄）",
   "detected_language": "en",
@@ -156,5 +156,8 @@
     "date": "2026-12-05",
     "fixes": 0,
     "note": "X Article 全文照原文擷取；中譯逐段對照原文撰寫，無語音辨識錯字"
-  }
+  },
+  "share_ids": [
+    "2129307447638811008"
+  ]
 }
