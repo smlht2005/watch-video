@@ -24,6 +24,8 @@ import urllib.error
 import urllib.request
 from urllib.parse import urlparse
 
+import post_fetch
+
 UA = {"User-Agent": "watch-archive/1.0"}
 API = "https://api.fxtwitter.com"
 HOSTS = ("x.com", "twitter.com", "fxtwitter.com", "vxtwitter.com", "fixupx.com")
@@ -33,7 +35,7 @@ BULLET_TYPES = ("blockquote", "unordered-list-item", "ordered-list-item")
 STAT_KEYS = ("likes", "retweets", "replies", "quotes", "bookmarks", "views")
 
 
-class XError(Exception):
+class XError(post_fetch.PostError):
     """Fetch failure; the message starts with network: / gone: / changed:."""
 
 

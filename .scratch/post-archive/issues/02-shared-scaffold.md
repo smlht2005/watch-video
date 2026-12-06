@@ -1,6 +1,6 @@
 # 02 共用骨架＋Threads 搬遷
 
-Status: ready-for-agent
+Status: done
 Blocked by: —
 
 - 把 threads_fetch.scaffold 一般化為共用骨架（PostInfo → meta.json、frames/、frames.json、transcript.md、supplement.md、slides 標題）。
