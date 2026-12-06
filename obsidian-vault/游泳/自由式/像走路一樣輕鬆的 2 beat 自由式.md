@@ -7,7 +7,7 @@ video_id: "7702446650920488210"
 uploader: "dayboisinhtonbmt"
 category: "游泳/自由式"
 date: "2026-11-05"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/游泳/自由式/像走路一樣輕鬆的-2-beat-自由式_2026-11-05_TikTok__7702446650920488210"
 generated_by: watch-archive
 aliases:
@@ -26,6 +26,8 @@ tags:
   - "打腿節奏"
   - "越南語標題"
   - "無人聲"
+related:
+  - "[[自由式_2 beat 自由式可以游得像走路一樣輕鬆]]"
 ---
 
 # 像走路一樣輕鬆的 2 beat 自由式
@@ -99,6 +101,10 @@ Thanks for watching!
 
 **標籤：** #循環 #左右交替
 
+
+## 知識點
+
+- [[自由式_2 beat 自由式可以游得像走路一樣輕鬆]]
 
 ## 補充資料
 
