@@ -26,7 +26,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import post_fetch
 import threads_fetch
+import x_fetch
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
@@ -489,29 +491,66 @@ def whisper_hints(backend: str, lang: str, prompt: str) -> tuple[dict, str, str,
     return ({"WATCH_WHISPERX_LANGUAGE": lang} if lang else {}), lang, "", warnings
 
 
-def archive_threads_post(url: str, category_arg: str, title_arg: str, fetch=None, get_bytes=None, docx=None) -> bool:
-    """Threads image post (carousel): caption + every page image -> folder skeleton + report. True when archived.
+def find_share_dirs(post_id: str):
+    """Folders that recorded `post_id` as a share link (meta.json share_ids): the content lives under another ID."""
+    out = []
+    for mp in sorted(OUT_ROOT.rglob("meta.json")) if OUT_ROOT.exists() else []:
+        try:
+            if post_id in (json.loads(mp.read_text(encoding="utf-8")).get("share_ids") or []):
+                out.append(mp.parent)
+        except ValueError:
+            continue
+    return out
 
-    False (after a WARNING) means "not an image post or fetch failed": the caller continues with the video pipeline.
-    The page text is still transcribed by Claude from frames/slide_NN.jpg (step 4); see
-    .claude/skills/watch-archive/references/obsidian-4e.md."""
+
+def post_fetcher(url: str):
+    """The PostInfo fetcher for an image/text post URL (X, Threads), or None for anything else."""
+    if x_fetch.is_x(url):
+        return x_fetch.fetch
+    if threads_fetch.is_threads(url):
+        return lambda u: (lambda info: threads_fetch.to_post(info) if info else {})(threads_fetch.fetch(u))
+    return None
+
+
+def post_todo(meta: dict) -> str:
+    """What Claude still writes after the skeleton (step 4 onward)."""
+    steps = (["看圖逐頁抄錄到 transcript.md"] if meta["media_type"] == "carousel" else [])
+    steps += (["寫 transcript.zh.md 中譯（逐行對照原文時間碼）"] if meta.get("needs_zh_translation") else [])
+    steps += ["寫 meta.json 的 slides（title／note／keywords）", "summary.md", "mindmap.md", "knowledge.md 候選",
+              "build_report.py → proofread_check.py --mark-done → obsidian_export.py → review_links.py --reply"]
+    return "下一步（步驟 4 起）：" + "、".join(steps) + "。"
+
+
+def archive_post(url: str, category_arg: str, title_arg: str, fetch=None, get_bytes=None, docx=None) -> bool:
+    """Image/text post (X article or tweet, Threads carousel) -> shared skeleton (post_fetch.scaffold) + report.
+
+    True when archived (or already recorded as a share link of an archived post). False (after a WARNING when the
+    fetch failed) means "a video post or not fetched": the caller continues with the video pipeline."""
+    fetch = fetch or post_fetcher(url)
     try:
-        info = (fetch or threads_fetch.fetch)(url)
-    except threads_fetch.ThreadsError as e:
-        print(f"WARNING: Threads image-post fetch failed ({e}); trying the video pipeline. If the post is a carousel, "
-              "upload its images instead (see .claude/skills/watch-archive/references/obsidian-4e.md).", file=sys.stderr)
+        post = fetch(url)
+    except post_fetch.PostError as e:
+        print(f"WARNING: image/text post fetch failed ({e}); trying the video pipeline. If it is an image post or an "
+              "article, upload its images / paste its text instead (see .claude/skills/watch-archive/references/obsidian-4e.md).",
+              file=sys.stderr)
         return False
-    if not info:
+    if not post:
         return False  # a video post: yt-dlp path
-    vid = safe_id(info["post_id"])
+    vid = safe_id(post["post_id"])
     existing = find_dirs(vid)
+    if not existing and (shared := find_share_dirs(post["post_id"])):
+        print(f"WARNING: {post['platform']} {post['post_id']} 已記在 {shared[0].relative_to(ROOT)} 的 share_ids（引用本文的貼文），"
+              "不另建資料夾；要重抓原文請用該資料夾 meta.json 的 url。", file=sys.stderr)
+        return True
     prev = json.loads((existing[0] / "meta.json").read_text(encoding="utf-8")) if existing and (existing[0] / "meta.json").exists() else {}
     try:
         category = pick_category(category_arg, prev.get("category", ""), [])
     except ValueError as e:
         sys.exit(str(e))
-    first_line = (info["caption"].splitlines() or [""])[0]
-    title = title_arg or prev.get("title_override") or prev.get("title") or tidy_title(first_line)[:TITLE_MAX] or "Threads 圖文貼文"
+    first_line = next((ln for s in post["sections"] for ln in s["lines"]), "") or next(
+        (body.strip().splitlines()[0] for _, body in post.get("notes") or [] if body.strip()), "")
+    derived = tidy_title(post.get("title") or first_line)[:TITLE_MAX]
+    title = title_arg or prev.get("title_override") or prev.get("title") or derived or f"{post['platform']} 貼文"
     OUT_ROOT.mkdir(exist_ok=True)
     cat_dir = OUT_ROOT / category
     cat_dir.mkdir(parents=True, exist_ok=True)
@@ -521,21 +560,34 @@ def archive_threads_post(url: str, category_arg: str, title_arg: str, fetch=None
         if moved != dest and not moved.exists():
             dest = Path(shutil.move(str(dest), str(moved)))
     else:
-        dest = cat_dir / build_report.make_folder_name(f"{dt.date.today():%Y-%m-%d}", "Threads", clean_title(title), vid)
+        dest = cat_dir / build_report.make_folder_name(f"{dt.date.today():%Y-%m-%d}", post["platform"], clean_title(title), vid)
     try:
-        meta = threads_fetch.scaffold(dest, info, url, title, category, get_bytes)
-    except threads_fetch.ThreadsError as e:
-        sys.exit(f"threads image download failed: {e}")
+        meta = post_fetch.scaffold(dest, post, url, title, category, get_bytes)
+    except post_fetch.PostError as e:
+        sys.exit(f"{post['platform']} image download failed: {e}")
     if title_arg:
         meta["title"] = meta["title_override"] = title_arg
-        (dest / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    if post.get("title"):
+        meta["title_raw"] = post["title"]
+    original = original_title_for(meta["title"], post.get("title", ""), prev.get("original_title", ""))
+    if original:
+        meta["original_title"] = original
+    (dest / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     build_report.build(dest, docx=docx)
     update_index()
+    unit = "頁圖" if meta["media_type"] == "carousel" else "章（原文已寫入 transcript.md）"
     print(f"archived -> {dest.relative_to(ROOT)}")
-    print(f"carousel: {len(info['images'])} 頁圖已下載到 frames/slide_NN.jpg，貼文本文在 supplement.md。"
-          "下一步（步驟 4）：看圖逐頁抄錄到 transcript.md、寫 meta.json 的 slides（title／note／keywords）、summary.md、mindmap.md；"
-          "之後 build_report.py → obsidian_export.py。")
+    print(f"{meta['media_type']}: {len(post['sections'])} {unit}；圖片在 frames/slide_NN.jpg，貼文本文與數據在 supplement.md。")
+    print(post_todo(meta))
     return True
+
+
+def archive_threads_post(url: str, category_arg: str, title_arg: str, fetch=None, get_bytes=None, docx=None) -> bool:
+    """Threads image post (carousel): archive_post with the Threads fetcher. `fetch` returns threads_fetch.fetch()'s
+    dict ({} for a video post); see .claude/skills/watch-archive/references/obsidian-4e.md."""
+    raw = fetch or threads_fetch.fetch
+    return archive_post(url, category_arg, title_arg, get_bytes=get_bytes, docx=docx,
+                        fetch=lambda u: (lambda info: threads_fetch.to_post(info) if info else {})(raw(u)))
 
 
 def parser() -> argparse.ArgumentParser:
@@ -578,6 +630,8 @@ def main():
 
     if threads_fetch.is_threads(args.url) and archive_threads_post(args.url, args.category, args.title or "", docx=args.docx):
         return
+    if x_fetch.is_x(args.url) and archive_post(args.url, args.category, args.title or "", docx=args.docx):
+        return  # X article / image or text tweet; a video tweet falls through to yt-dlp
 
     platform, raw_id = platform_and_id(args.url)
     vid = safe_id(raw_id)
