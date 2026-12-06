@@ -21,10 +21,11 @@
 | 2026-10-11 | X | AYi - Scale 創始人，現在在 Meta 帶超級智慧實驗室的 Alexandr Wang，說了句很顛覆的話，他說現在是人類歷史上建十億美元公司... | 02:40 (160.2s) | captions (en, manual, unknown) | [開啟](./AI/AYi---Scale-創始人-現在在-Meta-帶超級智慧實驗室的-Alexa_2026-10-11_X__2109141804620619953/) |
 | 2026-10-11 | Facebook | AI逐字稿怎麼驗收不偷工_2小時免費體驗課 | 01:26 (86.4s) | whisper (groq) | [開啟](./AI/AI逐字稿怎麼驗收不偷工_2小時免費體驗課_2026-10-11_Facebook__1Er8dLDmTU/) |
 
-## AI／claude-code（7）
+## AI／claude-code（8）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-06 | Instagram | Claude Code 專案結構：10 個檔案與資料夾 | 00:08 (8.0s) | whisper (groq) | [開啟](./AI/claude-code/Claude-Code-專案結構-10-個檔案與資料夾_2026-12-06_Instagram__DgPKEnABrFy/) |
 | 2026-11-22 | TikTok | 照著別人的爆款店，三步搭出你自己的 Shopify 店。 先說清楚：不是抄人家的 logo 和文案，是學人家怎麼讓客人下單。 Claude... | 01:14 (73.7s) | whisper (groq) | [開啟](./AI/claude-code/照著別人的爆款店-三步搭出你自己的-Shopify-店-先說清楚-不是抄人家的_2026-11-22_TikTok__7710796109655887122/) |
 | 2026-11-11 | TikTok | Claude 推出試算表與白板：Anthropic 六批工具一次看 | 02:13 (133.2s) | whisper (groq) | [開啟](./AI/claude-code/Claude-推出試算表與白板-Anthropic-六批工具一次看_2026-11-11_TikTok__7706784812530568468/) |
 | 2026-11-09 | Instagram | CodeGraph 讓 Claude Code 查程式碼地圖 | 00:53 (53.5s) | whisper (groq) | [開啟](./AI/claude-code/CodeGraph-讓-Claude-Code-查程式碼地圖_2026-11-09_Instagram__DfUMThQE3fc/) |
@@ -52,10 +53,11 @@
 |---|---|---|---|---|---|
 | 2026-11-19 | Facebook | 什麼是Harness | 07:57 (476.7s) | whisper (groq) | [開啟](./AI/harness-engineering/什麼是Harness_2026-11-19_Facebook__26612799381718386/) |
 
-## AI／Agent（1）
+## AI／Agent（2）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-05 | X | 如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg） | 11 章（X Article 全文，約 6,100 字英文、4 張圖） | X Article 全文（fxtwitter 公開介面擷取，非語音轉錄） | [開啟](./AI/Agent/如何把-AI-Agent-用到極致-七部分實戰指南-Greg-Isenberg_2026-12-05_X__2128546860163879229/) |
 | 2026-12-01 | Facebook | Paperclip：把 AI 代理當公司管的開源工具 | 01:21 (81.1s) | whisper (groq) | [開啟](./AI/Agent/Paperclip-把-AI-代理當公司管的開源工具_2026-12-01_Facebook__1b7HrnuEWC/) |
 
 ## AI／GrokBot（4）

@@ -1,0 +1,27 @@
+# 大綱
+- Claude Code 專案結構
+  - CLAUDE.md
+    - 開工時載入
+    - 專案概觀與慣例
+    - local 版可覆寫
+  - .mcp.json
+    - MCP 整合設定
+    - 隨 git 團隊共用
+  - settings.json
+    - 權限與工具存取
+    - 模型與 hooks
+  - rules/
+    - 依主題拆規則
+    - 可指定檔案路徑
+  - commands/
+    - 自訂斜線指令
+    - 重複工作流程
+  - skills/
+    - 依情境自動觸發
+    - 用到才載入
+  - agents/
+    - 角色化子代理
+    - 獨立 context
+  - hooks/
+    - 工具前後觸發
+    - 擋不安全操作
