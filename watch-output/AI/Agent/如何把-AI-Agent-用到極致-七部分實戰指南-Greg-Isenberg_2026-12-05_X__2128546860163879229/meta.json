@@ -1,0 +1,163 @@
+{
+  "url": "https://x.com/gregisenberg/status/2128546860163879229",
+  "share_url": "https://x.com/gregisenberg/status/2129307447638811008",
+  "platform": "X",
+  "video_id": "2128546860163879229",
+  "title": "如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg）",
+  "title_raw": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)",
+  "title_override": "",
+  "original_title": "How to get dangerously good with AI agents (Claude, Grok Bot, Gemini etc)",
+  "category": "AI/Agent",
+  "media_type": "article",
+  "uploader": "Greg Isenberg（@gregisenberg）",
+  "duration": "11 章（X Article 全文，約 6,100 字英文、4 張圖）",
+  "detail": "balanced",
+  "transcript_source": "X Article 全文（fxtwitter 公開介面擷取，非語音轉錄）",
+  "detected_language": "en",
+  "language_source": "manual",
+  "forced_lang": "",
+  "needs_zh_translation": true,
+  "glossaries": [],
+  "glossary_applied": {},
+  "known_asr_errors": [],
+  "first_archived": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "keywords": [
+    "AI Agent",
+    "Claude Code",
+    "Grok Bot",
+    "AGENTS.md",
+    "記憶",
+    "技能 skills",
+    "評測 evals",
+    "品味 taste",
+    "多 agent 並行",
+    "routine 排程"
+  ],
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "前言：優勢來自模型周圍的設置",
+      "note": "作者主張：多數人只用到 AI 一小部分能力；拉開差距的是模型周圍的設置——任務說明（briefs）、記憶、技能、評測、品味。全文七個部分都附可複製的提示詞，圖中五個方塊對應前五部分（作者主張，未查證）。",
+      "keywords": [
+        "設置",
+        "briefs",
+        "記憶",
+        "技能",
+        "評測",
+        "品味"
+      ]
+    },
+    {
+      "start": "00:07",
+      "title": "先選 agent 住在哪：本機型或雲端型",
+      "note": "兩種工具：本機型（Claude Code、Codex、自架開源如 Hermes Agent、OpenClaw）在電腦資料夾運行，可用 git；雲端型（作者偏好 Grok Bot）闔上筆電仍運作，每個 bot 有自己的記憶、技能共用。不必在此糾結，無論選哪個都把記憶、技能、評測存成純檔案。",
+      "keywords": [
+        "本機型",
+        "雲端型",
+        "Grok Bot"
+      ]
+    },
+    {
+      "start": "00:13",
+      "title": "1. 像對新進員工一樣寫任務說明（brief）",
+      "note": "好的提示詞多半就是好的任務說明：目標、背景、完成的樣子、避免、自我檢查，最後要求 agent 先問最多五個問題。補充習慣：口述、把試過沒用的放進「避免」、刻意要求它反對、結果不好就修說明再重跑、存下每份說明。",
+      "keywords": [
+        "brief",
+        "提問",
+        "口述"
+      ]
+    },
+    {
+      "start": "00:38",
+      "title": "2. 給它記憶：brain 資料夾與 AGENTS.md",
+      "note": "記憶就是一個純文字資料夾（AGENTS.md、me.md、voice.md、facts.md、decisions.md、people/、projects/），agent 每次先讀。最重要的是 AGENTS.md；用口述與訪談填滿、結束任務時要求更新；每檔約一頁、每週清理；用 handoff.md 與 subagent 避免 context rot。",
+      "keywords": [
+        "AGENTS.md",
+        "context rot",
+        "handoff"
+      ]
+    },
+    {
+      "start": "01:19",
+      "title": "3. 寫自己的技能（skills）",
+      "note": "技能是一頁、一項工作的白話指示。作法：先和 agent 做一次、修正到對，再請它寫成 SKILL.md；description 最重要；錯誤會變成新的一行；一技能一工作、說明完成的樣子、寫出理由；用全新工作階段驗證技能是否完成。",
+      "keywords": [
+        "SKILL.md",
+        "description",
+        "驗證"
+      ]
+    },
+    {
+      "start": "01:51",
+      "frame": "slide_06.jpg",
+      "title": "4. 用評測（evals）測試，並讓 agent 自動優化技能",
+      "note": "評測是對 agent 的測試：先讀最近 30 次紀錄、收集約 20 個真實案例（三分之一要難）、用是非題評分、評審用不同模型、先和人工評分校準；每案跑三次、記錄成本與時間、留 5 個不看的案例；最後讓 agent 在只改技能檔的迴圈裡自動優化（圖：通過率上升才保留）。",
+      "keywords": [
+        "evals",
+        "評審模型",
+        "通過率",
+        "自動迴圈"
+      ]
+    },
+    {
+      "start": "02:43",
+      "title": "5. 培養品味（taste.md）與主動性（agency）",
+      "note": "品味靠拒絕累積：taste.md 列喜歡／討厭的作品、一律要／絕不要，每次否決寫一句原因，並用比較與審查用 agent 協助。主動性：列出工作中讓你煩的事、每週挑最花時間的一項讓 agent 修；拒絕第一個「不行」；預先列出 agent 可自行決定與一律要問的事。",
+      "keywords": [
+        "taste.md",
+        "agency",
+        "煩惱清單"
+      ]
+    },
+    {
+      "start": "03:09",
+      "frame": "slide_08.jpg",
+      "title": "6. 同時運行多個 agent",
+      "note": "先寫三份互不依賴的任務說明，各用獨立 git worktree，由另一家模型當審查者，你只讀一份摘要（圖）。建議從二到三個 agent 開始、批次審查、保留 backlog、最強模型用於規劃與審查；先分辨 agent 是在等用量上限還是等你，再決定要不要加訂閱。",
+      "keywords": [
+        "worktree",
+        "審查者",
+        "backlog"
+      ]
+    },
+    {
+      "start": "03:31",
+      "frame": "slide_09.jpg",
+      "title": "7. 連接工具並設定排程",
+      "note": "一次連接一個工具，從唯讀的電子郵件與行事曆開始（多用 MCP 標準）；先手動做一次、存成技能、再排程（如晨間簡報，只寫草稿）；再設夜間回顧，讓 agent 讀當天工作階段並提出記憶與技能的修改建議，由你早上核准（圖）。密碼不放聊天，不可逆的事要先問；新 routine 先草稿模式。",
+      "keywords": [
+        "MCP",
+        "routine",
+        "夜間回顧"
+      ]
+    },
+    {
+      "start": "03:51",
+      "title": "捷徑：讓 agent 帶你一步步設定",
+      "note": "作者提供一段一次貼上的提示詞，請 agent 逐步建立 brain/ 資料夾、AGENTS.md、訪談填檔、做第一個技能與評測、寫 taste.md、設定排程；並建議把整份指南貼在提示詞前面，讓 agent 知道每步的理由。",
+      "keywords": [
+        "一鍵設定"
+      ]
+    },
+    {
+      "start": "04:04",
+      "title": "結語：把腦中的東西寫下來",
+      "note": "作者總結：每一部分都是同一個動作——把只存在腦中的想法、知識、做事方式與好的標準寫下來給 agent 讀；越做越容易、檔案比工具活得久。只做一件事就先建立記憶資料夾。文末是作者與其公司的導流資訊（見 supplement.md）。",
+      "keywords": [
+        "結語",
+        "記憶資料夾"
+      ]
+    }
+  ],
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-05",
+    "fixes": 0,
+    "note": "X Article 全文照原文擷取；中譯逐段對照原文撰寫，無語音辨識錯字"
+  },
+  "share_ids": [
+    "2129307447638811008"
+  ]
+}

@@ -7,6 +7,8 @@
 - 更新日期：2026-10-20
 - **關鍵字：** #拖延 #動力 #行動 #5 分鐘起飛 #5 秒法則 #Mel Robbins #Tal Ben-Shahar #自律 #Big Think
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿中譯)
+
 ## 摘要與名詞說明
 
 **一句話重點：** 影片轉述正向心理學家 Tal Ben-Shahar 的說法（Big Think 畫面，2026/9/25）：愛拖延的人以為「先有動力才能行動」，不拖延的人則是「先行動，動力隨後而來」，並介紹「5 分鐘起飛」與「5 秒法則」兩個起步方法（**講者主張，未查證**）。
@@ -81,7 +83,3 @@ Mel Robbins takes this idea a step further with what she calls the five-second r
 | 時間 | 聽成 | 應為 |
 |---|---|---|
 | 01:32 | Jim Lohr | Jim Loehr（畫面字幕 01:33 為 Jim Loehr；已在 transcript.md 修正） |
-
-## 補充資料連結
-
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）

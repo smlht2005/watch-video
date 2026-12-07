@@ -286,14 +286,20 @@ DEFAULT_FLAG = "講者／作者主張，未查證"  # CLAUDE.md hard rule: claim
 IMG_MAX = 1024
 
 
+PAGE_RE = re.compile(r"第\s*(\d+)\s*[頁章]")  # 出處 of an image post (第 N 頁) or an article (第 N 章)
+POST_TYPES = ("carousel", "article")  # no real timeline: 出處 is a page / chapter number
+
+
 def source_image(dest: Path, meta: dict, source: str):
     """The picture a knowledge point's 出處 refers to: '第 N 頁' -> that page of a carousel; 'MM:SS' -> the frame
     closest in time. None when it cannot be resolved (the note is then exported without a picture)."""
-    page = re.search(r"第\s*(\d+)\s*頁", source)
+    page = PAGE_RE.search(source)
     if page and meta.get("slides"):
         slides = sorted(meta["slides"], key=lambda sl: to_sec(sl["start"]))
         n = int(page.group(1))
         if 1 <= n <= len(slides):
+            if not slides[n - 1].get("frame"):
+                return None  # an article chapter without a picture
             f = dest / "frames" / slides[n - 1]["frame"]
             return f if f.exists() else None
     tm = re.search(r"\b(\d{1,2}:\d{2}(?::\d{2})?)\b", source)
@@ -337,6 +343,10 @@ def section_anchors(meta: dict, segs: list, frames: list) -> list:
     """(start seconds, heading text) of every 〈圖文對照〉 section, taken from the same gallery() that writes the video
     note, so a knowledge point's link always matches the heading actually written (whatever its label)."""
     lines, _ = gallery(meta, segs, frames)
+    if meta.get("media_type") in POST_TYPES and meta.get("slides"):  # one heading per page / chapter, picture or not
+        heads = [line[4:].strip() for line in lines if line.startswith("### ")]
+        slides = sorted(meta["slides"], key=lambda sl: to_sec(sl["start"]))
+        return [(to_sec(sl["start"]), h) for sl, h in zip(slides, heads)]
     out = []
     for i, line in enumerate(lines):
         if not line.startswith("### "):
@@ -353,7 +363,7 @@ def source_section(source: str, anchors: list, carousel: bool):
     is the latest one at or before that time, or the first section), or None when the 出處 has neither."""
     if not anchors:
         return None
-    page = re.search(r"第\s*(\d+)\s*頁", source)
+    page = PAGE_RE.search(source)
     if page:
         n = int(page.group(1))
         return n - 1 if 1 <= n <= len(anchors) else None
@@ -383,7 +393,7 @@ def context_lines(source: str, quote: str, segs: list, anchors: list, carousel: 
             return None
         lo, hi = anchors[i][0], (anchors[i + 1][0] if i + 1 < len(anchors) else 10 ** 9)
         win = [(ts, t) for ts, t in segs if lo <= to_sec(ts) < hi]
-        label = re.search(r"第\s*\d+\s*頁", source).group(0)
+        label = PAGE_RE.search(source).group(0)
     else:
         tm = re.search(r"\b(\d{1,2}:\d{2}(?::\d{2})?)\b", source)
         if not tm:
@@ -411,7 +421,7 @@ def context_lines(source: str, quote: str, segs: list, anchors: list, carousel: 
 def point_context(dest: Path, meta: dict, pt: dict, note_stem: str, anchors: list, segs: list, zh: list) -> dict:
     """Where a knowledge point's 出處 leads: the [[video note#section]] link target, a YouTube URL at that time, and
     the 前後文 callout (translation when transcript.zh.md exists; none when the quote only comes from supplement.md)."""
-    carousel = meta.get("media_type") == "carousel"
+    carousel = meta.get("media_type") in POST_TYPES
     i = source_section(pt["source"], anchors, carousel)
     heading = anchors[i][1] if i is not None else ""
     target = f"{note_stem}#{heading}" if heading and not BAD_ANCHOR.search(heading) else note_stem
@@ -525,8 +535,8 @@ def export(dest: Path, vault: Path, with_pages: bool = False) -> list:
 
     tags = ["watch-archive", tag_of(cat)] + [tag_of(k) for k in meta.get("keywords", [])]
     tags = [t for i, t in enumerate(tags) if t and t not in tags[:i]]
-    carousel = meta.get("media_type") == "carousel"
-    front = ["---", f"title: {q(title)}", f"type: {'carousel-note' if carousel else 'video-note'}",
+    note_type = {"carousel": "carousel-note", "article": "article-note"}.get(meta.get("media_type"), "video-note")
+    front = ["---", f"title: {q(title)}", f"type: {note_type}",
              f"source: {q(meta.get('url', ''))}", f"platform: {q(meta.get('platform', ''))}",
              f"video_id: {q(vid)}", f"uploader: {q(meta.get('uploader', ''))}", f"category: {q(cat)}",
              f"date: {q(meta.get('last_updated', ''))}", f"status: {'reviewed' if (links_conf or points) else 'unreviewed'}",

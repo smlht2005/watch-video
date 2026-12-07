@@ -15,6 +15,7 @@ Usage: python3 scripts/build_report.py watch-output/<folder>
 """
 import json
 import re
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -124,9 +125,17 @@ def carousel_lines(parts):
     return L
 
 
+LENGTH_LABEL = {"carousel": "頁數", "article": "章節數"}  # header row naming meta.duration
+POST_TYPES = ("carousel", "article")  # image post / text article: no real timeline, one line = one paragraph
+
+
 def text_lines(meta, segs, lo, hi):
     """Original text for [lo, hi) seconds, plus its translation from transcript.zh.md if present."""
     L = []
+    if meta.get("media_type") in POST_TYPES:  # one line = one paragraph / bullet, the translation too
+        L += carousel_lines(t for ts, t in segs if lo <= to_sec(ts) < hi)
+        zh = carousel_lines(t for ts, t in meta.get("_zh", []) if lo <= to_sec(ts) < hi)
+        return L + (["**中譯：**", ""] + zh if zh else [])
     if meta.get("media_type") == "carousel":
         L += carousel_lines(t for ts, t in segs if lo <= to_sec(ts) < hi)
     else:
@@ -168,6 +177,8 @@ def section_label(meta, n: int) -> str:
     is meta.section_label (e.g. "投影片" for a slide-deck recording) or 主題."""
     if meta.get("media_type") == "carousel":
         return f"第 {n} 頁"
+    if meta.get("media_type") == "article":
+        return f"章節 {n}"
     label = meta.get("section_label")
     label = label.strip() if isinstance(label, str) and label.strip() else DEFAULT_SECTION_LABEL
     return f"{label} {n}"
@@ -181,7 +192,7 @@ def slide_blocks(meta, segs):
     spoken while it is on screen. A slide with kind intro/outro is headed 開場／結語 and not numbered; the others
     are numbered from 1 (an image post keeps its page numbers)."""
     slides = sorted(meta["slides"], key=lambda x: to_sec(x["start"]))
-    carousel = meta.get("media_type") == "carousel"  # image post: page N sits at 00:0N, no real timeline
+    carousel = meta.get("media_type") in POST_TYPES  # page N at 00:0N / an article's k-th line at k s: no real timeline
     end = "" if carousel else meta.get("duration", "").split(" ")[0]
     L, num = [], 0
     for n, sl in enumerate(slides):
@@ -312,8 +323,11 @@ def include_lines(path: Path, heading: str, frames=None):
     return [f"## {heading}", ""] + out + [""]
 
 
+APPENDIX_HEADING = "附錄：補充資料（影片未呈現的資訊）"  # supplement.md, at the end of the report (after the gallery)
+
+
 def supplement_lines(dest: Path):
-    return include_lines(dest / "supplement.md", "補充資料（影片未呈現的資訊）")
+    return include_lines(dest / "supplement.md", APPENDIX_HEADING)
 
 
 def sop_lines(dest: Path, frames: list):
@@ -323,11 +337,38 @@ def sop_lines(dest: Path, frames: list):
 PLACEHOLDER_TITLE_RE = re.compile(r"^Video by |^videoplayback|\.(mp4|mov|mkv|avi|webm)\s*$", re.I)  # titles that carry no meaning
 
 
+def github_slug(heading: str) -> str:
+    """The anchor GitHub gives a heading: lower-case, punctuation and symbols (ASCII and full-width) dropped except
+    '-' and '_', each space turned into '-' (so ' + ' becomes '--')."""
+    out = []
+    for ch in heading.strip().lower():
+        if ch == " ":
+            out.append("-")
+        elif ch in "-_" or unicodedata.category(ch)[0] not in "PSZC":
+            out.append(ch)
+    return "".join(out)
+
+
+INDEX_LABELS = (("摘要與名詞說明", "摘要"), ("思維導圖", "思維導圖"), ("圖文對照", "圖文對照"), (APPENDIX_HEADING, "附錄：補充資料"))
+
+
+def section_index(lines: list) -> str:
+    """One line linking to the report's main sections that exist (摘要｜思維導圖｜圖文對照｜附錄：補充資料), so a long
+    report on a phone can jump straight to the appendix. In the Word copy it is plain text."""
+    heads = [l[3:].strip() for l in lines if l.startswith("## ")]
+    items = []
+    for prefix, label in INDEX_LABELS:
+        head = next((h for h in heads if h.startswith(prefix)), None)
+        if head:
+            items.append(f"[{label}](#{github_slug(head)})")
+    return "｜".join(items)
+
+
 def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     L = [f"# {meta['title']}", ""]
     L += [f"- 來源：{meta['url']}",
           f"- 平台 / 上傳者：{meta['platform']} / {meta.get('uploader', '')}",
-          f"- {'頁數' if meta.get('media_type') == 'carousel' else '長度'}：{meta.get('duration', '')}",
+          f"- {LENGTH_LABEL.get(meta.get('media_type'), '長度')}：{meta.get('duration', '')}",
           f"- 逐字稿來源：{meta.get('transcript_source', '')}",
           f"- 更新日期：{meta.get('last_updated', '')}"]
     if meta.get("original_title"):
@@ -342,24 +383,21 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     if meta.get("sop_mode") != "off":
         L += sop_lines(dest, frames)
     sup = supplement_lines(dest)
-    L += sup
     has_map = bool(map_png)
     if has_map:
         L += ["## 思維導圖", "", "![思維導圖](mindmap.png)", "",
               "- 原圖：[mindmap.png](mindmap.png)；文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）", ""]
     L += gallery(meta, segs, frames)[0]
+    L += sup  # appendix: what the video does not show (post text, links, cut-off screen text), read after the content
     if meta.get("known_asr_errors"):
         L += ["## 已知轉錄錯誤", "", "| 時間 | 聽成 | 應為 |", "|---|---|---|"]
         for e in meta["known_asr_errors"]:
             L.append(f"| {e['time']} | {e['heard']} | {e['expected']} |")
         L.append("")
-    links = []
-    if sup:
-        links.append("- 補充資料檔：[supplement.md](supplement.md)（與本報告同資料夾；內容已收錄於上方〈補充資料〉）")
-    if has_map:
-        links.append("- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）")
-    if links:
-        L += ["## 補充資料連結", ""] + links + [""]
+    index = section_index(L)
+    if index:
+        at = L.index("", 2)  # the blank line that ends the header list (L[1] is the one after the title)
+        L[at:at] = ["", index]
     return "\n".join(L)
 
 
@@ -474,6 +512,8 @@ def add_inline(par, text, size=10.5, local=frozenset()):
             label, target = lm.groups()
             if URL_RE.fullmatch(target) or target in local:  # a local file opens next to the docx
                 add_hyperlink(par, target, size, label)
+            elif target.startswith("#"):  # an in-page anchor (the section index): plain text in Word
+                set_font(par.add_run(label), size)
             else:
                 set_font(par.add_run(label), size, mono=True)
         elif URL_RE.fullmatch(tok):

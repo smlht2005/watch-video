@@ -1,0 +1,158 @@
+{
+  "url": "https://www.facebook.com/share/v/1ExxGBRSHX/",
+  "platform": "Facebook",
+  "video_id": "1ExxGBRSHX",
+  "title": "馬丁攝影班外拍：杉林溪 iPhone 人像景深教學",
+  "title_raw": "680K views · 8.4K reactions | 🌲 馬丁攝影班外拍趣：杉林溪秘境人像教學！ 🌲 今天「馬丁攝影班 x 邑米社大朴子班」來到仙氣滿滿的杉林溪外拍啦！📸 沿路發現了好多超棒的景點，漂亮的光影灑落在樹林間，簡直是天然的攝影棚✨，絕對是拍攝人像的絕佳好地方！ 覺得出門帶單眼相機太重？沒關係！影片裡有詳細介紹 iPhone 手機人像景深運用技巧，教你如何用手機也能輕鬆拍出媲美相機的「超美景深大片」📱👇 快點開影片，跟著馬丁老師一起把這招學起來吧！🙌 #馬丁攝影班 #邑米社大朴子班 #杉林溪 #手機攝影 #iPhone攝影 #人像攝影 #景深教學 #攝影外拍 | Martin Chen",
+  "title_override": "馬丁攝影班外拍：杉林溪 iPhone 人像景深教學",
+  "original_title": "",
+  "category": "攝影拍照",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "馬丁攝影班",
+    "邑米社大朴子班",
+    "杉林溪",
+    "手機攝影",
+    "iPhone攝影",
+    "人像攝影",
+    "景深教學",
+    "攝影外拍"
+  ],
+  "uploader": "Martin Chen",
+  "duration": "02:19 (138.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-06",
+  "last_updated": "2026-12-06",
+  "known_asr_errors": [
+    {
+      "time": "00:00",
+      "heard": "山林溪",
+      "expected": "杉林溪",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:00「我們目前在杉林溪」與貼文標題"
+    },
+    {
+      "time": "00:58",
+      "heard": "背書",
+      "expected": "倍數",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:59「所以第一個是倍數哦」"
+    },
+    {
+      "time": "02:03",
+      "heard": "謝謝",
+      "expected": "來／後面背景是模糊的／他後面的背景是模糊的",
+      "status": "confirmed",
+      "note": "Whisper 在片尾幻覺成「謝謝」；來源：畫面字幕 02:03–02:09"
+    }
+  ],
+  "keywords": [
+    "iPhone攝影",
+    "手機攝影",
+    "人像模式",
+    "景深",
+    "光圈",
+    "曝光",
+    "杉林溪",
+    "馬丁攝影班"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場：為什麼選杉林溪拍人像",
+      "note": "講者說明選在杉林溪的兩個理由：光線從上方灑下的漂亮光影，以及背後漂亮的樹林；接著帶出「怎麼拍出好看的人像照」。",
+      "keywords": [
+        "杉林溪",
+        "光影",
+        "樹林"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:12",
+      "title": "先判斷：用「拍照」還是「人像」",
+      "note": "iPhone 相機有「拍照」與「人像」兩個功能。主題與背景都要清楚就用拍照；主題清楚、背景要模糊就用人像。拍之前先想好要哪一種，這裡的目標是人清楚、背景模糊，所以切到人像。",
+      "keywords": [
+        "拍照",
+        "人像模式"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:44",
+      "title": "步驟一：選好倍數",
+      "note": "進入人像模式後，左下角有倍數可選，先選好想要的倍數，例如 2 倍或 3 倍。",
+      "keywords": [
+        "倍數"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:59",
+      "title": "步驟二：調光圈（景深）",
+      "note": "點右上角的圖示進入設定，會看到光圈（f 值）。光圈是調整景深：數字越小，主題清楚、背景模糊；數字越大，主題與背景都清楚。想要好看的景深就把數字調小一點，講者說黃金比例大約在 2.2 至 2.5（講者主張，未查證）。",
+      "keywords": [
+        "光圈",
+        "景深",
+        "f值"
+      ],
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "01:26",
+      "title": "步驟三：調曝光值",
+      "note": "曝光值控制在加 0.3 到加 0.7 之間（講者主張，未查證）。",
+      "keywords": [
+        "曝光",
+        "亮度"
+      ],
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "01:39",
+      "title": "三個控制點、對焦與按下快門",
+      "note": "講者總結主要控制三個地方：距離、F 值、亮度。確認沒問題就對焦，對完焦再推一下想要的亮度，控制好就按快門，一張漂亮的景深照就完成了。",
+      "keywords": [
+        "距離",
+        "對焦",
+        "快門"
+      ],
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "02:00",
+      "kind": "outro",
+      "title": "結語：成果示範",
+      "note": "講者請學員站好示範，說明後面的背景是模糊的；片尾放出幾張人像成果照與攝影師署名。",
+      "keywords": [
+        "成果",
+        "背景模糊"
+      ],
+      "frame": "slide_07.jpg"
+    }
+  ],
+  "video_type": "general",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-06",
+    "fixes": 5,
+    "note": ""
+  }
+}

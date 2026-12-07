@@ -8,6 +8,8 @@
 - 更新日期：2026-10-21
 - **關鍵字：** #M3E Canvas #Material 3 Expressive #Vibe Coding #拖拉設計 #UI 轉 prompt #Claude Code #Codex #開源 MIT #GitHub
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿)
+
 ## 摘要與名詞說明
 
 **一句話重點**：講者介紹開源工具 M3E Canvas——在瀏覽器裡用拖拉元件畫出 App 畫面與流程，一鍵轉成 prompt，貼給 Claude Code 或 Codex 生成程式，讓 AI 不必猜設計細節。
@@ -86,7 +88,3 @@
 | 00:16 | 遊覽器 | 瀏覽器 |
 | 00:49 | 浴纜器 | 瀏覽器 |
 | 00:43 | 授權MAT | 授權 MIT（推測，依常見開源授權） |
-
-## 補充資料連結
-
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）
