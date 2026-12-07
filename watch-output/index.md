@@ -25,7 +25,7 @@
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-12-06 | Instagram | Claude Code 專案結構：10 個檔案與資料夾 | 00:08 (8.0s) | whisper (groq) | [開啟](./AI/claude-code/Claude-Code-專案結構-10-個檔案與資料夾_2026-12-06_Instagram__DgPKEnABrFy/) |
+| 2026-12-06 | Instagram | Claude Code 專案結構：10 個檔案與資料夾 | 1 頁（8 秒 Reel，畫面為一張靜態資訊圖，只有背景音樂、無口說） | 畫面文字（人工抄錄自影片畫面；Whisper 只產生無聲幻覺句，已捨棄） | [開啟](./AI/claude-code/Claude-Code-專案結構-10-個檔案與資料夾_2026-12-06_Instagram__DgPKEnABrFy/) |
 | 2026-11-22 | TikTok | 照著別人的爆款店，三步搭出你自己的 Shopify 店。 先說清楚：不是抄人家的 logo 和文案，是學人家怎麼讓客人下單。 Claude... | 01:14 (73.7s) | whisper (groq) | [開啟](./AI/claude-code/照著別人的爆款店-三步搭出你自己的-Shopify-店-先說清楚-不是抄人家的_2026-11-22_TikTok__7710796109655887122/) |
 | 2026-11-11 | TikTok | Claude 推出試算表與白板：Anthropic 六批工具一次看 | 02:13 (133.2s) | whisper (groq) | [開啟](./AI/claude-code/Claude-推出試算表與白板-Anthropic-六批工具一次看_2026-11-11_TikTok__7706784812530568468/) |
 | 2026-11-09 | Instagram | CodeGraph 讓 Claude Code 查程式碼地圖 | 00:53 (53.5s) | whisper (groq) | [開啟](./AI/claude-code/CodeGraph-讓-Claude-Code-查程式碼地圖_2026-11-09_Instagram__DfUMThQE3fc/) |
@@ -247,11 +247,11 @@
 | 2026-11-05 | TikTok | 收藏並試試：發展 2 beat 自由式的新練習 | 00:16 (15.9s) | whisper (groq) | [開啟](./游泳/自由式/收藏並試試-發展-2-beat-自由式的新練習_2026-11-05_TikTok__7695091310620871969/) |
 | 2026-11-05 | TikTok | 像走路一樣輕鬆的 2 beat 自由式 | 00:13 (12.5s) | whisper (groq) | [開啟](./游泳/自由式/像走路一樣輕鬆的-2-beat-自由式_2026-11-05_TikTok__7702446650920488210/) |
 
-## 攝影（1）
+## 攝影拍照（1）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-12-06 | Facebook | 馬丁攝影班外拍：杉林溪 iPhone 人像景深教學 | 02:19 (138.7s) | whisper (groq) | [開啟](./攝影/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX/) |
+| 2026-12-06 | Facebook | 馬丁攝影班外拍：杉林溪 iPhone 人像景深教學 | 02:19 (138.7s) | whisper (groq) | [開啟](./攝影拍照/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX/) |
 
 ## 電子（1）
 

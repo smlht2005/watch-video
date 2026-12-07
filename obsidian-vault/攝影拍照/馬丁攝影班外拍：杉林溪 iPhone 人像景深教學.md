@@ -5,16 +5,16 @@ source: "https://www.facebook.com/share/v/1ExxGBRSHX/"
 platform: "Facebook"
 video_id: "1ExxGBRSHX"
 uploader: "Martin Chen"
-category: "攝影"
+category: "攝影拍照"
 date: "2026-12-06"
 status: reviewed
-origin_folder: "watch-output/攝影/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX"
+origin_folder: "watch-output/攝影拍照/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX"
 generated_by: watch-archive
 aliases:
   - "馬丁攝影班外拍：杉林溪 iPhone 人像景深教學"
 tags:
   - "watch-archive"
-  - "攝影"
+  - "攝影拍照"
   - "iPhone攝影"
   - "手機攝影"
   - "人像模式"
@@ -24,11 +24,11 @@ tags:
   - "杉林溪"
   - "馬丁攝影班"
 related:
-  - "[[攝影_拍照與人像模式的選擇依據]]"
-  - "[[攝影_光圈數字越小景深越淺]]"
-  - "[[攝影_人像景深光圈的建議值]]"
-  - "[[攝影_曝光值控制範圍]]"
-  - "[[攝影_控制距離、F 值、亮度三件事]]"
+  - "[[攝影拍照_拍照與人像模式的選擇依據]]"
+  - "[[攝影拍照_光圈數字越小景深越淺]]"
+  - "[[攝影拍照_人像景深光圈的建議值]]"
+  - "[[攝影拍照_曝光值控制範圍]]"
+  - "[[攝影拍照_控制距離、F 值、亮度三件事]]"
 ---
 
 # 馬丁攝影班外拍：杉林溪 iPhone 人像景深教學
@@ -130,11 +130,11 @@ related:
 
 ## 知識點
 
-- [[攝影_拍照與人像模式的選擇依據]]
-- [[攝影_光圈數字越小景深越淺]]
-- [[攝影_人像景深光圈的建議值]]
-- [[攝影_曝光值控制範圍]]
-- [[攝影_控制距離、F 值、亮度三件事]]
+- [[攝影拍照_拍照與人像模式的選擇依據]]
+- [[攝影拍照_光圈數字越小景深越淺]]
+- [[攝影拍照_人像景深光圈的建議值]]
+- [[攝影拍照_曝光值控制範圍]]
+- [[攝影拍照_控制距離、F 值、亮度三件事]]
 
 ## 補充資料
 
@@ -146,5 +146,5 @@ related:
 
 ## 來源
 
-- 原始資料夾：`watch-output/攝影/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX`
+- 原始資料夾：`watch-output/攝影拍照/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX`
 - 逐字稿來源：whisper (groq)
