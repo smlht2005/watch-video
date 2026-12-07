@@ -131,7 +131,7 @@ POST_TYPES = ("carousel", "article")  # image post / text article: no real timel
 def text_lines(meta, segs, lo, hi):
     """Original text for [lo, hi) seconds, plus its translation from transcript.zh.md if present."""
     L = []
-    if meta.get("media_type") == "article":  # paragraphs on both sides: an article's translation is long
+    if meta.get("media_type") in POST_TYPES:  # one line = one paragraph / bullet, the translation too
         L += carousel_lines(t for ts, t in segs if lo <= to_sec(ts) < hi)
         zh = carousel_lines(t for ts, t in meta.get("_zh", []) if lo <= to_sec(ts) < hi)
         return L + (["**中譯：**", ""] + zh if zh else [])

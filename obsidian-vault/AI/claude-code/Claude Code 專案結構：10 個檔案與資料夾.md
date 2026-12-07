@@ -134,7 +134,72 @@ hooks/
 - Automates validation, linting, formatting
 - Blocks unsafe operations
 
-**中譯：** Claude Code 專案結構my-project/（專案資料夾）• CLAUDE.md• CLAUDE.local.md• .mcp.json• .claude/○ settings.json○ settings.local.json○ rules/：code-style.md、testing.md、api-conventions.md○ commands/：review.md、fix-issue.md○ skills/：deploy/（SKILL.md、deploy-config.md）○ agents/：code-reviewer.md、security-auditor.md○ hooks/：validate-bash.shCLAUDE.md• 工作階段開始時載入• 說明專案概觀、技術棧• 寫入程式碼慣例與架構• 可用 CLAUDE.local.md 覆寫.mcp.json• 存放 MCP 整合設定• 連接 GitHub、Jira、Slack、資料庫• 透過 git 在團隊間共用settings.json• 控制權限與工具存取• 設定模型選擇與 hooks• 可用 settings.local.json 覆寫rules/• 依主題分開的模組化 .md 檔• 涵蓋程式風格、測試、API 設計• 可只套用到特定檔案／路徑commands/• 自訂斜線指令，例如 /review• 用於重複的工作流程• 支援執行 shell 指令skills/• 依任務情境自動觸發• 需要時才載入• 讓 context 保持精簡agents/• 有各自角色的專門子代理（sub-agent）• 各自獨立的 context 視窗• 可自訂工具與偏好的模型hooks/• 事件驅動的腳本（工具使用前／後）• 自動做驗證、lint、格式化• 擋下不安全的操作
+**中譯：**
+
+Claude Code 專案結構
+
+my-project/（專案資料夾）
+
+- CLAUDE.md
+- CLAUDE.local.md
+- .mcp.json
+- .claude/
+  - settings.json
+  - settings.local.json
+  - rules/：code-style.md、testing.md、api-conventions.md
+  - commands/：review.md、fix-issue.md
+  - skills/：deploy/（SKILL.md、deploy-config.md）
+  - agents/：code-reviewer.md、security-auditor.md
+  - hooks/：validate-bash.sh
+
+CLAUDE.md
+
+- 工作階段開始時載入
+- 說明專案概觀、技術棧
+- 寫入程式碼慣例與架構
+- 可用 CLAUDE.local.md 覆寫
+
+.mcp.json
+
+- 存放 MCP 整合設定
+- 連接 GitHub、Jira、Slack、資料庫
+- 透過 git 在團隊間共用
+
+settings.json
+
+- 控制權限與工具存取
+- 設定模型選擇與 hooks
+- 可用 settings.local.json 覆寫
+
+rules/
+
+- 依主題分開的模組化 .md 檔
+- 涵蓋程式風格、測試、API 設計
+- 可只套用到特定檔案／路徑
+
+commands/
+
+- 自訂斜線指令，例如 /review
+- 用於重複的工作流程
+- 支援執行 shell 指令
+
+skills/
+
+- 依任務情境自動觸發
+- 需要時才載入
+- 讓 context 保持精簡
+
+agents/
+
+- 有各自角色的專門子代理（sub-agent）
+- 各自獨立的 context 視窗
+- 可自訂工具與偏好的模型
+
+hooks/
+
+- 事件驅動的腳本（工具使用前／後）
+- 自動做驗證、lint、格式化
+- 擋下不安全的操作
 
 
 ## 補充資料
