@@ -16,4 +16,4 @@ Blocked by: 02
 
 - [ ] 使用者提供 IG 多圖輪播貼文網址（`instagram.com/p/…`）。
 - [ ] 收到後只用公開頁／yt-dlp 實測能否不登入取得本文與全部頁面圖（不讀 cookies、不冒充其他身分）；取得得到才寫 `instagram_fetch.py`，否則比照 FB 維持手動流程。
-- [ ] 另議：影片無口說且畫面幾乎不變（如 DgPKEnABrFy）時，歸檔結尾提示改用 1 頁 carousel。
+- [x] 影片無口說且畫面幾乎不變（如 DgPKEnABrFy）時，歸檔結尾印 HINT 建議改用 1 頁 carousel（2026-12-07，`watch_archive.static_post_hint`）。

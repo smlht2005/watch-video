@@ -827,6 +827,48 @@ def main():
         print("language: other（混雜或無法判斷）：已跳過簡轉繁；請讀逐字稿確認，中文請手動轉繁體，非中文請依 .claude/skills/watch-archive/references/content.md 的 4b 寫 transcript.zh.md")
     else:
         print(f"language: {detected_language} [{language_source}] -> 非中文影片：請依 .claude/skills/watch-archive/references/content.md 的 4b 寫 transcript.zh.md（繁體中文中譯，時間戳沿用原文）")
+    hint = static_post_hint(dest)
+    if hint:
+        print(hint)
+
+
+# Whisper's usual output on music or silence (no speech): YouTube outros and subtitle credits it was trained on
+SILENCE_HALLUCINATIONS = re.compile(
+    r"thank(?:s| you)(?: so much)? for watching|please subscribe|subtitles? by|amara\.org|"
+    r"請不吝點贊|訂閱|轉發|打賞|明鏡|點點欄目|字幕由|謝謝(?:大家)?(?:收看|觀看)|感謝(?:收看|觀看)|ご視聴ありがとうございました",
+    re.I)
+NO_SPEECH_CHARS = 10   # fewer real characters than this (after dropping hallucinations) = no speech
+STILL_DIFF = 6.0       # mean absolute grey-level difference (0-255, 64 px thumbnails) below which two frames are the same picture
+
+
+def static_post_hint(dest: Path) -> str:
+    """A hint when the video has no speech (empty transcript, or only silence hallucinations) and its frames are one
+    still picture (e.g. an infographic Reel with background music): archive it as a 1-page carousel instead. '' else."""
+    tpath, fpath = dest / "transcript.md", dest / "frames.json"
+    if not tpath.exists() or not fpath.exists():
+        return ""
+    lines = [t.strip() for _, t in build_report.read_segs(tpath)]
+    heard = [t for t in lines if t and SILENCE_HALLUCINATIONS.search(t)]
+    real = "".join(re.sub(r"\W", "", t) for t in lines if t and not SILENCE_HALLUCINATIONS.search(t))
+    if len(real) >= NO_SPEECH_CHARS:
+        return ""
+    try:
+        files = [dest / "frames" / f["file"] for f in json.loads(fpath.read_text(encoding="utf-8"))]
+    except (ValueError, KeyError):
+        return ""
+    files = [f for f in files if f.exists()]
+    if not files:
+        return ""
+    from PIL import Image, ImageChops, ImageStat
+    thumb = lambda f: Image.open(f).convert("L").resize((64, 64))  # noqa: E731
+    first = thumb(files[0])
+    if any(ImageStat.Stat(ImageChops.difference(first, thumb(f))).mean[0] >= STILL_DIFF for f in files[1:]):
+        return ""
+    said = "、".join(f"「{t}」" for t in dict.fromkeys(heard)) or "（空白）"
+    return (f"HINT: 影片沒有口說（逐字稿只有 {said}）且 {len(files)} 張截圖是同一個畫面：建議改成 1 頁圖文格式"
+            "（media_type carousel）——看原始解析度畫面逐行抄錄文字到 transcript.md（外語另寫 transcript.zh.md），"
+            "Whisper 幻覺句記進 known_asr_errors 後刪除；見 .claude/skills/watch-archive/references/obsidian-4e.md「圖文貼文」"
+            "的「影片其實是一張圖」。注意：之後重跑 watch_archive.py 會改回影片格式並覆蓋這些手寫內容。")
 
 
 def remap_slide_frames(slides: list, old_frames: list, new_frames: list) -> list:
