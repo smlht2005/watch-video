@@ -8,6 +8,8 @@
 - 更新日期：2026-10-11
 - **關鍵字：** #KIND #Kubernetes in Docker #Kubernetes #Docker #kubectl #多節點叢集 #連接埠對應 #kube context #CI #本地開發
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿中譯)｜[附錄：補充資料](#附錄補充資料影片未呈現的資訊)
+
 ## 摘要與名詞說明
 
 **一句話重點：** KIND（Kubernetes in Docker）以 Docker 容器當節點，在本機快速建立單節點或多節點 Kubernetes 叢集，適合開發、CI 測試、學習與 PoC。
@@ -41,15 +43,6 @@
 - 來源為 YouTube 自動英文字幕（滾動重複格式），已去重並合併成句。
 - 字幕誤聽已校正：Cubectal/cubectal→kubectl、cubic config→kubeconfig、Chocolaty→Chocolatey、YL/yiml→YAML、「Version 20.10 10」→Docker 20.10、dash-name/d-name→`--name`、dash-config→`--config`、`kubectl config get/use/current context`→帶連字號的子指令。
 - **無畫面**：YouTube 對本環境要求登入驗證（bot 偵測，HTTP 403/429），無法下載影片，故報告沒有截圖，也未做投影片分段。
-
-## 補充資料（影片未呈現的資訊）
-
-
-### S1｜畫面截圖來源（Drive 副本）
-- 來源：同一支 KIND 教學影片的 Google Drive 副本（原標題 `videoplayback (2).mp4`，長度 07:55，與 YouTube 版相同）；併入日期：2026-12-05
-- 為何需要補充：YouTube 版歸檔時被擋（bot detection），沒有取得截圖；本報告的截圖與 11 段投影片分段來自這份 Drive 副本，逐字稿（`transcript.md`）與中譯（`transcript.zh.md`）也取自 Drive 副本的 Whisper（Groq）轉錄，時間戳較細（75 行）、與投影片分段對得上。
-- 兩份時間軸相同（07:55 對 07:55），分段時間點可直接對應；YouTube 版逐字稿與畫面若有出入，以畫面為準。
-- YouTube 自動字幕版（23 行）原樣留在 `transcript.captions.md`，只當對照；它的誤聽記錄（已不套用在目前逐字稿）：01:13「Cubectal」→ kubectl、02:16「Chocolaty」→ Chocolatey、03:22「YL format」→ YAML format、01:13「Version 20.10 10」→ Docker 20.10（推測）、05:08「cubic config」→ kubeconfig。
 
 ## 思維導圖
 
@@ -185,6 +178,15 @@ Kind is incredibly versatile and serves multiple important use cases in the Kube
 
 **重點：** 片尾為按讚動畫，無旁白（先前中文逐字稿的宣傳語是 Whisper 在 --lang zh 下的幻聽，已移除）。
 
+## 附錄：補充資料（影片未呈現的資訊）
+
+
+### S1｜畫面截圖來源（Drive 副本）
+- 來源：同一支 KIND 教學影片的 Google Drive 副本（原標題 `videoplayback (2).mp4`，長度 07:55，與 YouTube 版相同）；併入日期：2026-12-05
+- 為何需要補充：YouTube 版歸檔時被擋（bot detection），沒有取得截圖；本報告的截圖與 11 段投影片分段來自這份 Drive 副本，逐字稿（`transcript.md`）與中譯（`transcript.zh.md`）也取自 Drive 副本的 Whisper（Groq）轉錄，時間戳較細（75 行）、與投影片分段對得上。
+- 兩份時間軸相同（07:55 對 07:55），分段時間點可直接對應；YouTube 版逐字稿與畫面若有出入，以畫面為準。
+- YouTube 自動字幕版（23 行）原樣留在 `transcript.captions.md`，只當對照；它的誤聽記錄（已不套用在目前逐字稿）：01:13「Cubectal」→ kubectl、02:16「Chocolaty」→ Chocolatey、03:22「YL format」→ YAML format、01:13「Version 20.10 10」→ Docker 20.10（推測）、05:08「cubic config」→ kubeconfig。
+
 ## 已知轉錄錯誤
 
 | 時間 | 聽成 | 應為 |
@@ -192,8 +194,3 @@ Kind is incredibly versatile and serves multiple important use cases in the Kube
 | 02:40 | kindcreatecluster / kindversion / KindGetClusters / kubectlGetNodes | kind create cluster / kind version / kind get clusters / kubectl get nodes（指令空格被吞，已由詞典修正） |
 | 06:20 | kubectl config use context / current context | use-context / current-context（連字號，已由詞典修正） |
 | 05:47 | …building and testing container images Understanding kubectl contexts… | 兩句被合併、缺標點，內容無誤 |
-
-## 補充資料連結
-
-- 補充資料檔：[supplement.md](supplement.md)（與本報告同資料夾；內容已收錄於上方〈補充資料〉）
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）

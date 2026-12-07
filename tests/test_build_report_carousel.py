@@ -21,6 +21,11 @@ class CarouselLines(unittest.TestCase):
         self.assertEqual(build_report.text_lines({"media_type": "carousel"}, segs, 1, 2), ["甲", "", "乙", ""])
         self.assertEqual(build_report.text_lines({}, segs, 1, 2), ["甲，乙。", ""])
 
+    def test_translation_keeps_lines_and_bullets(self):
+        meta = {"media_type": "carousel", "_zh": [("00:01", "標題"), ("00:01", "• 項目一"), ("00:01", "○ 子項")]}
+        out = build_report.text_lines(meta, [("00:01", "Title")], 1, 2)
+        self.assertEqual(out, ["Title", "", "**中譯：**", "", "標題", "", "- 項目一", "  - 子項", ""])
+
 
 if __name__ == "__main__":
     unittest.main()
