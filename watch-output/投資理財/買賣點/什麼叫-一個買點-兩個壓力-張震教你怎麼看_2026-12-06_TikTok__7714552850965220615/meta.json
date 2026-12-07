@@ -78,9 +78,9 @@
     {
       "time": "01:54",
       "heard": "月線little",
-      "expected": "啊按月線力度",
-      "status": "suspected",
-      "note": "推測；畫面字幕為「啊按月線力度」，語意不明，待你確認"
+      "expected": "月線在那裡",
+      "status": "confirmed",
+      "note": "來源：使用者確認（little 為台語「在那裡」）；畫面字幕「啊按月線力度」亦為誤聽"
     },
     {
       "time": "00:00",
