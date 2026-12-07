@@ -15,6 +15,7 @@ Usage: python3 scripts/build_report.py watch-output/<folder>
 """
 import json
 import re
+import unicodedata
 import sys
 from pathlib import Path
 
@@ -336,6 +337,33 @@ def sop_lines(dest: Path, frames: list):
 PLACEHOLDER_TITLE_RE = re.compile(r"^Video by |^videoplayback|\.(mp4|mov|mkv|avi|webm)\s*$", re.I)  # titles that carry no meaning
 
 
+def github_slug(heading: str) -> str:
+    """The anchor GitHub gives a heading: lower-case, punctuation and symbols (ASCII and full-width) dropped except
+    '-' and '_', each space turned into '-' (so ' + ' becomes '--')."""
+    out = []
+    for ch in heading.strip().lower():
+        if ch == " ":
+            out.append("-")
+        elif ch in "-_" or unicodedata.category(ch)[0] not in "PSZC":
+            out.append(ch)
+    return "".join(out)
+
+
+INDEX_LABELS = (("摘要與名詞說明", "摘要"), ("思維導圖", "思維導圖"), ("圖文對照", "圖文對照"), (APPENDIX_HEADING, "附錄：補充資料"))
+
+
+def section_index(lines: list) -> str:
+    """One line linking to the report's main sections that exist (摘要｜思維導圖｜圖文對照｜附錄：補充資料), so a long
+    report on a phone can jump straight to the appendix. In the Word copy it is plain text."""
+    heads = [l[3:].strip() for l in lines if l.startswith("## ")]
+    items = []
+    for prefix, label in INDEX_LABELS:
+        head = next((h for h in heads if h.startswith(prefix)), None)
+        if head:
+            items.append(f"[{label}](#{github_slug(head)})")
+    return "｜".join(items)
+
+
 def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     L = [f"# {meta['title']}", ""]
     L += [f"- 來源：{meta['url']}",
@@ -366,6 +394,10 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
         for e in meta["known_asr_errors"]:
             L.append(f"| {e['time']} | {e['heard']} | {e['expected']} |")
         L.append("")
+    index = section_index(L)
+    if index:
+        at = L.index("", 2)  # the blank line that ends the header list (L[1] is the one after the title)
+        L[at:at] = ["", index]
     return "\n".join(L)
 
 
@@ -480,6 +512,8 @@ def add_inline(par, text, size=10.5, local=frozenset()):
             label, target = lm.groups()
             if URL_RE.fullmatch(target) or target in local:  # a local file opens next to the docx
                 add_hyperlink(par, target, size, label)
+            elif target.startswith("#"):  # an in-page anchor (the section index): plain text in Word
+                set_font(par.add_run(label), size)
             else:
                 set_font(par.add_run(label), size, mono=True)
         elif URL_RE.fullmatch(tok):

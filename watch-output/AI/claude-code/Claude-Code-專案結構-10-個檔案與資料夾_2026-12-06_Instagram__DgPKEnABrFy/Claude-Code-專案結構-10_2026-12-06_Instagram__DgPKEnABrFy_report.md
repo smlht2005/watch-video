@@ -8,6 +8,8 @@
 - 更新日期：2026-12-06
 - **關鍵字：** #Claude Code #專案結構 #CLAUDE.md #.mcp.json #settings.json #rules #commands #skills #agents #hooks
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿中譯)｜[附錄：補充資料](#附錄補充資料影片未呈現的資訊)
+
 ## 摘要與名詞說明
 
 QA_Map 的 8 秒 Instagram Reel，內容是一張靜態資訊圖（只有背景音樂、沒有口說），整理 Claude Code 專案資料夾裡常見的設定檔與資料夾，左邊是目錄樹，右邊逐項說明用途。以下說明都是作者主張，未查證。
@@ -24,44 +26,6 @@ QA_Map 的 8 秒 Instagram Reel，內容是一張靜態資訊圖（只有背景�
 ## 備註
 - 逐字稿是畫面文字的人工抄錄；Whisper 只產生無聲幻覺句「Thank you for watching.」，已捨棄。
 - 圖說寫「10 個」，圖上實際列 11 項（見補充資料）。
-
-## 補充資料（影片未呈現的資訊）
-
-
-### S1｜貼文說明（Instagram 貼文文字，逐字；作者主張，未查證）
-- 來源：https://www.instagram.com/reel/DgPKEnABrFy/（@qa_map，2026-11-27 發布）；取得日期：2026-12-06；取得方式：yt-dlp 讀公開貼文資料，未登入。
-- 為何需要補充：影片只有畫面與背景音樂，貼文說明不在影片裡。
-
-```
-Building projects with Claude Code? Understand its folder structure first! 
-
-This visual breaks down 10 important files and folders that help organize your AI-powered development workflow:
-
-📁 CLAUDE.md & CLAUDE.local.md
-⚙️ .mcp.json & settings files
-📋 rules/
-⌨️ commands/
-🧠 skills/
-🤖 agents/
-🔗 hooks/
-
-From project instructions and MCP integrations to custom commands, specialized agents, and automation hooks.
-
-Save this reference for your next Claude Code project!
-
-Follow for more AI and developer tutorials.
-
-@qa_map | @QAMap
-
-#ClaudeCode #AIDevelopment #Coding #AITools #QAMap
-```
-
-### S2｜貼文數據（取得當日，平台顯示，未查證）
-- 喜歡 5222、留言 159
-
-### 備註
-- 圖說稱「10 important files and folders」；圖上實際列出 CLAUDE.md、CLAUDE.local.md、.mcp.json、.claude/、settings.json、settings.local.json、rules/、commands/、skills/、agents/、hooks/ 共 11 項（是否把 .claude/ 本身算在內，作者未說明）。
-- 圖上的子檔名（code-style.md、review.md、deploy/、code-reviewer.md、validate-bash.sh 等）是範例，不是 Claude Code 規定的檔名。
 
 ## 思維導圖
 
@@ -211,13 +175,46 @@ hooks/
 - 自動做驗證、lint、格式化
 - 擋下不安全的操作
 
+## 附錄：補充資料（影片未呈現的資訊）
+
+
+### S1｜貼文說明（Instagram 貼文文字，逐字；作者主張，未查證）
+- 來源：https://www.instagram.com/reel/DgPKEnABrFy/（@qa_map，2026-11-27 發布）；取得日期：2026-12-06；取得方式：yt-dlp 讀公開貼文資料，未登入。
+- 為何需要補充：影片只有畫面與背景音樂，貼文說明不在影片裡。
+
+```
+Building projects with Claude Code? Understand its folder structure first! 
+
+This visual breaks down 10 important files and folders that help organize your AI-powered development workflow:
+
+📁 CLAUDE.md & CLAUDE.local.md
+⚙️ .mcp.json & settings files
+📋 rules/
+⌨️ commands/
+🧠 skills/
+🤖 agents/
+🔗 hooks/
+
+From project instructions and MCP integrations to custom commands, specialized agents, and automation hooks.
+
+Save this reference for your next Claude Code project!
+
+Follow for more AI and developer tutorials.
+
+@qa_map | @QAMap
+
+#ClaudeCode #AIDevelopment #Coding #AITools #QAMap
+```
+
+### S2｜貼文數據（取得當日，平台顯示，未查證）
+- 喜歡 5222、留言 159
+
+### 備註
+- 圖說稱「10 important files and folders」；圖上實際列出 CLAUDE.md、CLAUDE.local.md、.mcp.json、.claude/、settings.json、settings.local.json、rules/、commands/、skills/、agents/、hooks/ 共 11 項（是否把 .claude/ 本身算在內，作者未說明）。
+- 圖上的子檔名（code-style.md、review.md、deploy/、code-reviewer.md、validate-bash.sh 等）是範例，不是 Claude Code 規定的檔名。
+
 ## 已知轉錄錯誤
 
 | 時間 | 聽成 | 應為 |
 |---|---|---|
 | 00:00 | Thank you for watching. | （刪除：影片無口說） |
-
-## 補充資料連結
-
-- 補充資料檔：[supplement.md](supplement.md)（與本報告同資料夾；內容已收錄於上方〈補充資料〉）
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）

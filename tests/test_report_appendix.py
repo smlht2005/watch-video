@@ -93,5 +93,54 @@ class Appendix(unittest.TestCase):
         self.assertFalse(any(h == "補充資料連結" for h in heads))
 
 
+class Index(unittest.TestCase):
+    """One line under the header linking to 摘要｜思維導圖｜圖文對照｜附錄：補充資料 (GitHub heading anchors)."""
+
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.root = Path(tmp.name)
+
+    def index_line(self, md):
+        return next(l for l in md.splitlines() if l.startswith("[摘要]("))
+
+    def test_slug_follows_github_rules(self):
+        self.assertEqual(br.github_slug("摘要與名詞說明"), "摘要與名詞說明")
+        self.assertEqual(br.github_slug("附錄：補充資料（影片未呈現的資訊）"), "附錄補充資料影片未呈現的資訊")
+        self.assertEqual(br.github_slug("圖文對照（畫面 + 逐字稿＋中譯）"), "圖文對照畫面--逐字稿中譯")
+        self.assertEqual(br.github_slug("Claude Code 專案結構：10 個檔案"), "claude-code-專案結構10-個檔案")
+
+    def test_index_links_every_section_by_its_heading(self):
+        md = br.build(make(self.root))[0].read_text(encoding="utf-8")
+        line = self.index_line(md)
+        labels = re.findall(r"\[([^\]]+)\]\(#([^)]+)\)", line)
+        self.assertEqual([l for l, _ in labels], ["摘要", "思維導圖", "圖文對照", "附錄：補充資料"])
+        heads = [h[3:] for h in re.findall(r"^## .*$", md, re.M)]
+        slugs = {br.github_slug(h) for h in heads}
+        for _, anchor in labels:
+            self.assertIn(anchor, slugs)
+        self.assertLess(md.index(line), md.index("## 摘要與名詞說明"))
+        self.assertLess(md.index("- 更新日期"), md.index(line))
+
+    def test_index_lists_only_existing_sections(self):
+        md = br.build(make(self.root, supplement=False))[0].read_text(encoding="utf-8")
+        self.assertNotIn("附錄", self.index_line(md))
+
+    def test_index_without_mind_map(self):
+        md = br.build_md(make(self.root), {"url": "u", "platform": "p", "title": "t", "slides": []},
+                         "# 摘要\n\n內容\n", [], [], map_png=None)
+        line = self.index_line(md)
+        self.assertNotIn("思維導圖", line)
+        self.assertIn("附錄：補充資料", line)
+
+    def test_docx_index_is_plain_text(self):
+        from docx import Document
+        outs = br.build(make(self.root), docx=True)
+        doc = Document(next(p for p in outs if p.suffix == ".docx"))
+        par = next(p for p in doc.paragraphs if p.text.startswith("摘要｜"))
+        self.assertEqual(par._p.xpath(".//w:hyperlink"), [])
+        self.assertIn("附錄：補充資料", par.text)
+
+
 if __name__ == "__main__":
     unittest.main()
