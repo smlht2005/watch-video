@@ -4,7 +4,7 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] 有 supplement.md 時，附錄段落位在圖文對照之後、已知轉錄錯誤之前；摘要之後不再有補充資料
 - [ ] 報告沒有〈補充資料連結〉，也沒有「內容已收錄於上方」字樣

@@ -322,8 +322,11 @@ def include_lines(path: Path, heading: str, frames=None):
     return [f"## {heading}", ""] + out + [""]
 
 
+APPENDIX_HEADING = "附錄：補充資料（影片未呈現的資訊）"  # supplement.md, at the end of the report (after the gallery)
+
+
 def supplement_lines(dest: Path):
-    return include_lines(dest / "supplement.md", "補充資料（影片未呈現的資訊）")
+    return include_lines(dest / "supplement.md", APPENDIX_HEADING)
 
 
 def sop_lines(dest: Path, frames: list):
@@ -352,24 +355,17 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     if meta.get("sop_mode") != "off":
         L += sop_lines(dest, frames)
     sup = supplement_lines(dest)
-    L += sup
     has_map = bool(map_png)
     if has_map:
         L += ["## 思維導圖", "", "![思維導圖](mindmap.png)", "",
               "- 原圖：[mindmap.png](mindmap.png)；文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）", ""]
     L += gallery(meta, segs, frames)[0]
+    L += sup  # appendix: what the video does not show (post text, links, cut-off screen text), read after the content
     if meta.get("known_asr_errors"):
         L += ["## 已知轉錄錯誤", "", "| 時間 | 聽成 | 應為 |", "|---|---|---|"]
         for e in meta["known_asr_errors"]:
             L.append(f"| {e['time']} | {e['heard']} | {e['expected']} |")
         L.append("")
-    links = []
-    if sup:
-        links.append("- 補充資料檔：[supplement.md](supplement.md)（與本報告同資料夾；內容已收錄於上方〈補充資料〉）")
-    if has_map:
-        links.append("- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）")
-    if links:
-        L += ["## 補充資料連結", ""] + links + [""]
     return "\n".join(L)
 
 
