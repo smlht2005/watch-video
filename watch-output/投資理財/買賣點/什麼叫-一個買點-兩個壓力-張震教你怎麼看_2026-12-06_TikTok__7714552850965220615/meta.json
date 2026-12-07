@@ -85,9 +85,9 @@
     {
       "time": "00:00",
       "heard": "想賣股票的一個口訣",
-      "expected": "（字幕同，可能是「想買賣股票」）",
-      "status": "suspected",
-      "note": "推測；畫面字幕亦為「想賣股票的一個口訣」，保留原文"
+      "expected": "想賣股票的一個口訣（保留原文）",
+      "status": "confirmed",
+      "note": "使用者確認保留；畫面字幕亦同"
     }
   ],
   "keywords": [
