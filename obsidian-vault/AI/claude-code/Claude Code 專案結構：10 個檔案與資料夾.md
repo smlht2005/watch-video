@@ -7,7 +7,7 @@ video_id: "DgPKEnABrFy"
 uploader: "QA_Map"
 category: "AI/claude-code"
 date: "2026-12-06"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/claude-code/Claude-Code-專案結構-10-個檔案與資料夾_2026-12-06_Instagram__DgPKEnABrFy"
 generated_by: watch-archive
 aliases:
@@ -26,6 +26,13 @@ tags:
   - "skills"
   - "agents"
   - "hooks"
+related:
+  - "[[claude-code_CLAUDE.md 在工作階段開始時載入]]"
+  - "[[claude-code_規則依主題拆成多個 .md 檔]]"
+  - "[[claude-code_技能依任務情境自動觸發、用到才載入]]"
+  - "[[claude-code_子代理各自有獨立的 context 視窗]]"
+  - "[[claude-code_hooks 是工具使用前後觸發的事件腳本]]"
+  - "[[claude-code_MCP 設定放 .mcp.json，透過 git 與團隊共用]]"
 ---
 
 # Claude Code 專案結構：10 個檔案與資料夾
@@ -201,6 +208,15 @@ hooks/
 - 自動做驗證、lint、格式化
 - 擋下不安全的操作
 
+
+## 知識點
+
+- [[claude-code_CLAUDE.md 在工作階段開始時載入]]
+- [[claude-code_規則依主題拆成多個 .md 檔]]
+- [[claude-code_技能依任務情境自動觸發、用到才載入]]
+- [[claude-code_子代理各自有獨立的 context 視窗]]
+- [[claude-code_hooks 是工具使用前後觸發的事件腳本]]
+- [[claude-code_MCP 設定放 .mcp.json，透過 git 與團隊共用]]
 
 ## 補充資料
 

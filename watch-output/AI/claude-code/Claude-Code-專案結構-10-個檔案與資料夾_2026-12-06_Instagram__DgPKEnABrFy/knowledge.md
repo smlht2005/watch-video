@@ -1,9 +1,6 @@
 # 知識點
 
 ## 已確認
-
-## 候選
-
 ### CLAUDE.md 在工作階段開始時載入
 - 出處：第 1 頁
 - 引文：「Loaded at session start」
@@ -33,3 +30,5 @@
 - 出處：第 1 頁
 - 引文：「Shared across team via git」
 - 說明：作者說專案根目錄的 .mcp.json 存放 MCP 整合設定（連 GitHub、Jira、Slack、資料庫），因為放在專案裡、進 git，所以整個團隊共用同一份設定。
+
+## 候選
