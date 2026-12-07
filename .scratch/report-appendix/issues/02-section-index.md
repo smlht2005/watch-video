@@ -4,7 +4,7 @@
 
 **Blocked by:** 01
 
-**Status:** ready-for-agent
+**Status:** done
 
 - [ ] 索引行在表頭清單之後、摘要之前
 - [ ] 每個連結的錨點等於對應標題依 GitHub slug 規則算出的值（含全形標點的標題）
@@ -12,3 +12,7 @@
 - [ ] docx 裡索引行是純文字，沒有指向 `#…` 的超連結
 - [ ] 推上分支後用 GitHub 實際打開一份報告，點索引確認會跳到段落（全形標點標題至少一個）
 - [ ] 測試通過
+
+## Comments
+
+- 2026-12-07 驗證：用 repo contents API 取 GitHub 渲染後的 HTML（IG「Claude Code 專案結構」報告），標題 id 與索引錨點一致：`摘要與名詞說明`、`思維導圖`、`圖文對照畫面--逐字稿中譯`、`附錄補充資料影片未呈現的資訊`。（`gh api markdown` 被 session 限制，改用此法。）

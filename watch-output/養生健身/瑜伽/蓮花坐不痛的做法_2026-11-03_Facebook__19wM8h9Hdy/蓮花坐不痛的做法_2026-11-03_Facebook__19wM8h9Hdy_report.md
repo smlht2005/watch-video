@@ -8,6 +8,8 @@
 - 更新日期：2026-11-03
 - **關鍵字：** #蓮花坐 #Padmasana #瑜伽 #髖關節 #膝蓋保護 #蝴蝶式 #髖內旋 #運動傷害預防
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿中譯)
+
 > ⚠️ 動作與效果為講者主張，未查證；有傷病或疼痛者請先諮詢醫師或物理治療師。
 
 ## 摘要與名詞說明
@@ -129,7 +131,3 @@ In step come the other leg because now you need to take this foot on top of the 
 |---|---|---|
 | 00:26 | the here joint | 推測為 hip joint（髖關節） |
 | 02:13 | In step come the other leg | 推測為「Next step, come to the other leg」；02:13 後逐字稿片段化，中譯依上下文整理（推測） |
-
-## 補充資料連結
-
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）
