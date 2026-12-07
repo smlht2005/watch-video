@@ -16,5 +16,4 @@ Blocked by: 02
 
 - [ ] 使用者上傳「影攝」貼文（`facebook.com/share/1CYP7Dhii1` → `/100077419175063/posts/1225168726740422/`，〈6種超實用拍照公式〉）的全部圖片與完整本文。
 - [ ] 收到後照 obsidian-4e.md 手動流程歸檔：`platform: Facebook`、`media_type: carousel`，`url` 填原分享連結。
-- [ ] 領域：使用者要「攝影拍照」。白名單已有「攝影」（1 支：馬丁攝影班外拍杉林溪），使用者說「原攝影改成攝影拍照」＝領域改名；
-      `move_category.py --from 攝影 --to 攝影拍照` dry-run：1 支影片、5 則知識點改前綴，另需手改 CLAUDE.md／params.md 清單。等使用者說「搬」才 `--apply`。
+- [x] 領域：2026-12-07 已把「攝影」改名為「攝影拍照」（move_category.py，1 支影片、5 則知識點）；這篇歸檔時用 `--category 攝影拍照`。
