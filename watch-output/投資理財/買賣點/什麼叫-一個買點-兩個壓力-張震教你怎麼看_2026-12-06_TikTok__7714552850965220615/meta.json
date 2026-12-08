@@ -1,0 +1,169 @@
+{
+  "url": "https://vt.tiktok.com/ZSscHhhrT/",
+  "platform": "TikTok",
+  "video_id": "7714552850965220615",
+  "title": "什麼叫「一個買點、兩個壓力」？張震教你怎麼看",
+  "title_raw": "什麼叫「一個買點、兩個壓力」？張震教你怎麽看#台股 #月線 #季線 #買點 #張震 #股市小白 #投資新手 #台股分析",
+  "title_override": "",
+  "original_title": "",
+  "category": "投資理財/買賣點",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "股市、本益比、殖利率、ETF、台積電、加權指數、融資、融券、停損、停利、當沖、外資、投信、財報、EPS、技術分析、K線、均線、選擇權、做空、籌碼峰、籌碼真空、錨定效應、抄底、量柱、縮量柱、梯量柱、高量柱、低量柱、倍量柱、平量柱、主升浪、洗盤、吸籌、放量上攻、連板、開盤溢價率、封死漲停"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "stock-investing"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "台股",
+    "月線",
+    "季線",
+    "買點",
+    "張震",
+    "股市小白",
+    "投資新手",
+    "台股分析"
+  ],
+  "uploader": "laurenkuang21",
+  "duration": "03:10 (190.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-06",
+  "last_updated": "2026-12-06",
+  "known_asr_errors": [
+    {
+      "time": "00:42",
+      "heard": "最初",
+      "expected": "最粗",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:44「我畫面最粗的這一條一定是季線」"
+    },
+    {
+      "time": "02:27",
+      "heard": "G線",
+      "expected": "季線",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:26「最第一個一定是季線」"
+    },
+    {
+      "time": "01:58",
+      "heard": "向下線頭",
+      "expected": "向下箭頭",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:01"
+    },
+    {
+      "time": "02:39",
+      "heard": "我覺得我跟你講",
+      "expected": "我絕對不會跟你講",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:40"
+    },
+    {
+      "time": "00:05",
+      "heard": "右邊",
+      "expected": "啊又變了",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:04–00:06「一個買點啊又變了」"
+    },
+    {
+      "time": "01:54",
+      "heard": "月線little",
+      "expected": "月線在那裡",
+      "status": "confirmed",
+      "note": "來源：使用者確認（little 為台語「在那裡」）；畫面字幕「啊按月線力度」亦為誤聽"
+    },
+    {
+      "time": "00:00",
+      "heard": "想賣股票的一個口訣",
+      "expected": "想賣股票的一個口訣（保留原文）",
+      "status": "confirmed",
+      "note": "使用者確認保留；畫面字幕亦同"
+    }
+  ],
+  "keywords": [
+    "買點",
+    "壓力區",
+    "月線",
+    "季線",
+    "大量",
+    "20天均線",
+    "張震",
+    "股市MBA"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場：一個買點、兩個壓力的口訣",
+      "note": "講者提出口訣「一個買點、兩個壓力」：想買股票的人記買點，想賣股票的人記壓力區。並以此檢查今天買點、賣點到了沒有。",
+      "keywords": [
+        "口訣",
+        "買點",
+        "壓力區"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:34",
+      "title": "一個買點：測月線的時候買",
+      "note": "講者說明畫面上最粗的一條是季線，另一條是月線（月均線）；他的買點是「測月線的時候買」。",
+      "keywords": [
+        "月線",
+        "季線",
+        "買點"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "01:18",
+      "title": "兩個壓力區：季線與大量",
+      "note": "兩個壓力區：一個是季線，一個是大量區。想買的人看買點，手上股票已多、不想再買的人看壓力區。",
+      "keywords": [
+        "壓力區",
+        "季線",
+        "大量"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "01:44",
+      "title": "看圖示範：月線向下時怎麼看",
+      "note": "講者在大盤圖上畫出月線（20 天均線），指出月線仍向下；第一個壓力區在季線，第二個在那根大量K線。",
+      "keywords": [
+        "20天均線",
+        "月線向下",
+        "K線"
+      ],
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "02:23",
+      "title": "總結：最低壓力是季線，最大壓力是大量",
+      "note": "講者說最低的壓力是季線，最大的是那根大量，這根以後再說；他不預測未來，只用這個方法判斷目前有沒有危險，並說大家只看漲跌卻不看這種簡單的東西（講者主張，未查證）。",
+      "keywords": [
+        "危險",
+        "漲跌"
+      ],
+      "frame": "slide_05.jpg"
+    }
+  ],
+  "video_type": "general",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-06",
+    "fixes": 11,
+    "note": ""
+  }
+}
