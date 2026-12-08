@@ -1,0 +1,162 @@
+{
+  "url": "https://www.facebook.com/share/r/1HDbFtLZA6/",
+  "platform": "Facebook",
+  "video_id": "1HDbFtLZA6",
+  "title": "最偉大的伸展：細節練對才有用",
+  "title_raw": "208K views · 1.8K reactions | 最偉大的伸展，細節練對才有用🔥 The World's Greatest Stretch—It Only Works If You Get the Details Right🔥 一個動作搞定全身，打開髖部 One move to work the whole body and open the hips 靈活僵硬胸椎，舒展臀腿肩背 Mobilizes a stiff thoracic spine and stretches the hips, legs, shoulders, and back 久坐、運動前後都可以做，釋放身體緊繃感。 Great for prolonged sitting and before or after exercise—releases body tension. #拉伸動作 #StretchingMoves | 一起動起來",
+  "title_override": "最偉大的伸展：細節練對才有用",
+  "original_title": "",
+  "category": "養生健身/瑜伽",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "拉伸動作",
+    "StretchingMoves"
+  ],
+  "uploader": "一起動起來",
+  "duration": "00:42 (42.4s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-08",
+  "last_updated": "2026-12-08",
+  "known_asr_errors": [
+    {
+      "time": "00:10",
+      "heard": "指脈到腹部下方",
+      "expected": "只邁到腹部下方",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:10「一側腳不是只邁到腹部下方」"
+    },
+    {
+      "time": "00:15",
+      "heard": "順時溫區放鬆",
+      "expected": "順勢彎曲放鬆",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:16「另一側腿不是順勢彎曲放鬆」"
+    }
+  ],
+  "keywords": [
+    "最偉大的伸展",
+    "World's Greatest Stretch",
+    "高位平板",
+    "弓步",
+    "胸椎旋轉",
+    "髖部"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "最偉大的伸展：一個動作搞定全身",
+      "note": "（自擬）講者介紹「最偉大拉伸」，從高位平板開始。",
+      "keywords": [],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:05",
+      "title": "高位平板：收緊核心",
+      "note": "臀部不下塌，收緊核心把臀抬到軀幹與地面平行。",
+      "keywords": [],
+      "cues": {
+        "起始姿勢": "高位平板（手撐地、身體一直線）",
+        "動作要領": "臀部不向下塌陷，收緊核心，把臀抬到軀幹與地面平行",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "錯誤：臀部向下塌陷",
+        "目標部位": "核心（動作基礎）"
+      },
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:10",
+      "title": "前腳跨到同側手旁",
+      "note": "一側腳向前邁到同側手旁邊，不是塞到腹部下方。",
+      "keywords": [],
+      "cues": {
+        "起始姿勢": "高位平板",
+        "動作要領": "一側腳向前邁到同側手旁邊",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "錯誤：腳只邁到腹部下方，沒有到手旁",
+        "目標部位": "髖部（弓步，講者主張，未查證）"
+      },
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:15",
+      "title": "後腿伸直、腳尖點地",
+      "note": "另一側腿向後充分伸直，不是放鬆跪下。",
+      "keywords": [],
+      "cues": {
+        "起始姿勢": "前腳已在同側手旁",
+        "動作要領": "另一側腿向後充分伸直，腳尖點地",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "錯誤：後腿順勢彎曲放鬆（膝蓋落地）",
+        "目標部位": "後腿、髖前側（講者主張，未查證）"
+      },
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "00:20",
+      "title": "向下旋轉胸椎",
+      "note": "呼氣，前腳同側手臂伸向對側手臂方向，帶動胸椎向下旋轉。",
+      "keywords": [],
+      "cues": {
+        "起始姿勢": "弓步姿勢（前腳在手旁、後腿伸直）",
+        "動作要領": "前腳同側的手臂伸向對側手臂方向，帶動胸椎向下旋轉",
+        "呼吸": "呼氣",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "胸椎（講者主張，未查證）"
+      },
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "00:26",
+      "title": "向上旋轉胸椎",
+      "note": "吸氣，手臂向天花板展開，帶動胸椎向上旋轉。",
+      "keywords": [],
+      "cues": {
+        "起始姿勢": "手臂在身體下方、胸椎已向下旋轉",
+        "動作要領": "手臂向天花板方向展開，帶動胸椎向上旋轉",
+        "呼吸": "吸氣",
+        "次數・秒數・組數": "影片未說明；左右換邊（影片只示範一側，換邊為推測）",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "胸椎、胸肩（講者主張，未查證）"
+      },
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "00:30",
+      "kind": "outro",
+      "title": "結語：弓步加扭轉，伸展全身",
+      "note": "下肢弓步與上肢扭轉結合，背部、胸肩、臀肌與腿部都得到伸展（講者主張，未查證）。",
+      "keywords": [],
+      "frame": "slide_07.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-08",
+    "fixes": 2,
+    "note": ""
+  }
+}
