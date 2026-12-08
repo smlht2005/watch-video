@@ -189,7 +189,10 @@ except ImportError:  # pip install opencc-python-reimplemented
 
 def to_traditional(text: str) -> str:
     """Convert Simplified Chinese to Traditional (zh-TW). No-op for other languages."""
-    return _S2T.convert(text) if _S2T else text
+    if not _S2T:
+        return text
+    # s2twp turns 参数/參數 into 引數 (programming-term mapping); Taiwan speech and subtitles say 參數
+    return "參數".join(_S2T.convert(part) for part in re.split("参数|參數", text))
 
 
 def detect_language(text: str) -> str:
