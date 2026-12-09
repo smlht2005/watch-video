@@ -15,6 +15,9 @@ class Param(unittest.TestCase):
     def test_other_text_still_converted(self):
         self.assertEqual(wa.to_traditional("软件 参数 内存"), "軟體 參數 記憶體")
 
+    def test_type_and_object_stay_everyday_words(self):
+        self.assertEqual(wa.to_traditional("另一种类型的对象"), "另一種類型的對象")
+
 
 if __name__ == "__main__":
     unittest.main()
