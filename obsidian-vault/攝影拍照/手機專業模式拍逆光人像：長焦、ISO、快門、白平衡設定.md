@@ -7,7 +7,7 @@ video_id: "19ntwtBkpP"
 uploader: "Phonephotoeasy"
 category: "攝影拍照"
 date: "2026-12-07"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/攝影拍照/手機專業模式拍逆光人像-長焦-ISO-快門-白平衡設定_2026-12-07_Facebook__19ntwtBkpP"
 generated_by: watch-archive
 aliases:
@@ -23,6 +23,11 @@ tags:
   - "快門速度"
   - "白平衡"
   - "Phonephotoeasy"
+related:
+  - "[[攝影拍照_逆光人像常見問題：臉黑沒氛圍]]"
+  - "[[攝影拍照_開啟專業模式並用長焦三倍]]"
+  - "[[攝影拍照_示範參數：ISO 50、快門 1200]]"
+  - "[[攝影拍照_白平衡調到 8000K]]"
 ---
 
 # 手機專業模式拍逆光人像：長焦、ISO、快門、白平衡設定
@@ -85,6 +90,13 @@ tags:
 
 來看看效果吧。
 
+
+## 知識點
+
+- [[攝影拍照_逆光人像常見問題：臉黑沒氛圍]]
+- [[攝影拍照_開啟專業模式並用長焦三倍]]
+- [[攝影拍照_示範參數：ISO 50、快門 1200]]
+- [[攝影拍照_白平衡調到 8000K]]
 
 ## 補充資料
 
