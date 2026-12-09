@@ -1,0 +1,129 @@
+{
+  "url": "https://www.facebook.com/share/r/19ntwtBkpP/",
+  "platform": "Facebook",
+  "video_id": "19ntwtBkpP",
+  "title": "手機專業模式拍逆光人像：長焦、ISO、快門、白平衡設定",
+  "title_raw": "209K views · 2.6K reactions | 分享實用的拍攝小技巧，讓你的每張照片都充滿藝術感。無論是風景、人物還是美食，我們都有專業建議幫助你提升拍攝水平！跟隨我們，讓你的手機成為攝影利器，捕捉生活中的每個美好瞬間！🌟 #手機攝影 #攝影愛好者 #攝影挑戰 #創意攝影 #人像攝影 | Phonephotoeasy",
+  "title_override": "手機專業模式拍逆光人像：長焦、ISO、快門、白平衡設定",
+  "original_title": "",
+  "category": "攝影拍照",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "手機攝影",
+    "攝影愛好者",
+    "攝影挑戰",
+    "創意攝影",
+    "人像攝影"
+  ],
+  "uploader": "Phonephotoeasy",
+  "duration": "00:31 (30.6s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-07",
+  "last_updated": "2026-12-07",
+  "known_asr_errors": [
+    {
+      "time": "00:15",
+      "heard": "1%",
+      "expected": "1/200",
+      "status": "confirmed",
+      "note": "來源：畫面字幕與手機畫面 00:14–00:17「快門速度扒拉到1/200」、S 1/200"
+    },
+    {
+      "time": "00:01",
+      "heard": "曲黑",
+      "expected": "黢黑",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:02「臉部黢黑」"
+    },
+    {
+      "time": "00:12",
+      "heard": "巴拉",
+      "expected": "扒拉",
+      "status": "confirmed",
+      "note": "來源：畫面字幕「扒拉到」（口語，意為調到）"
+    },
+    {
+      "time": "00:30",
+      "heard": "by bwd6",
+      "expected": "（刪除）",
+      "status": "confirmed",
+      "note": "片尾幻覺，非講者內容"
+    }
+  ],
+  "keywords": [
+    "手機攝影",
+    "逆光人像",
+    "專業模式",
+    "長焦",
+    "ISO",
+    "快門速度",
+    "白平衡",
+    "Phonephotoeasy"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場：逆光人像臉黑沒氛圍",
+      "note": "講者以問句開場：逆光拍的人像常常臉部死黑、毫無氛圍，會點攝影的人不是這樣拍的。",
+      "keywords": [
+        "逆光",
+        "人像"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:05",
+      "title": "開啟專業模式並選長焦三倍",
+      "note": "先在相機裡找到更多並開啟專業模式，再開啟長焦鏡頭、放大三倍。",
+      "keywords": [
+        "專業模式",
+        "長焦"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:09",
+      "title": "調 ISO 50、快門 1/200、白平衡 8000K",
+      "note": "依序設定：ISO 感光度調到 50、快門速度（S）調到 1/200、白平衡（WB）調到 8000K，然後點選開拍（講者主張，未查證）。手機畫面顯示專業模式下方的參數列為 ISO 50、F2、S 1/200。",
+      "keywords": [
+        "ISO",
+        "快門",
+        "白平衡"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:21",
+      "title": "成果展示",
+      "note": "講者請觀眾看效果，後段為成果照片。",
+      "keywords": [
+        "成果"
+      ],
+      "frame": "slide_04.jpg"
+    }
+  ],
+  "video_type": "general",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-07",
+    "fixes": 5,
+    "note": ""
+  }
+}
