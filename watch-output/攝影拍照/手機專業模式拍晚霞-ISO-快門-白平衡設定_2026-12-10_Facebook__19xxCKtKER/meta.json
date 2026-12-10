@@ -1,0 +1,129 @@
+{
+  "url": "https://www.facebook.com/share/r/19xxCKtKER/",
+  "platform": "Facebook",
+  "video_id": "19xxCKtKER",
+  "title": "手機專業模式拍晚霞：ISO、快門、白平衡設定",
+  "title_raw": "301K views · 5.3K reactions | 分享實用的拍攝小技巧，讓你的每張照片都充滿藝術感。無論是風景、人物還是美食，我們都有專業建議幫助你提升拍攝水平！跟隨我們，讓你的手機成為攝影利器，捕捉生活中的每個美好瞬間！🌟 #手機攝影 #攝影愛好者 #攝影挑戰 #創意攝影 #人像攝影 | Phonephotoeasy",
+  "title_override": "手機專業模式拍晚霞：ISO、快門、白平衡設定",
+  "original_title": "",
+  "category": "攝影拍照",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "手機攝影",
+    "攝影愛好者",
+    "攝影挑戰",
+    "創意攝影",
+    "人像攝影"
+  ],
+  "uploader": "Phonephotoeasy",
+  "duration": "00:25 (25.1s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-10",
+  "last_updated": "2026-12-10",
+  "known_asr_errors": [
+    {
+      "time": "00:11",
+      "heard": "8%",
+      "expected": "1/800",
+      "status": "confirmed",
+      "note": "來源：畫面字幕與參數列 00:12–00:14「S快门划拉到1/800」"
+    },
+    {
+      "time": "00:09",
+      "heard": "滑拉",
+      "expected": "劃拉",
+      "status": "confirmed",
+      "note": "來源：畫面字幕用字「划拉」（口語，意為調到）；語意相同，逐字稿保留「滑拉」"
+    }
+  ],
+  "keywords": [
+    "手機攝影",
+    "晚霞",
+    "專業模式",
+    "ISO",
+    "快門速度",
+    "白平衡",
+    "Phonephotoeasy"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場：晚霞用普通模式直接拍毫無美感",
+      "note": "講者以「遇到晚霞怎麼拍」開場：用普通模式直接拍毫無美感，會點技巧的人不是這樣拍的。",
+      "keywords": [
+        "晚霞",
+        "普通模式"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:07",
+      "title": "進入手機專業模式",
+      "note": "在相機的「更多」選單裡進入專業模式（PRO）。",
+      "keywords": [
+        "專業模式"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:09",
+      "title": "ISO 感光度調到 50",
+      "note": "將 ISO 感光度滑到 50（講者主張，未查證）。",
+      "keywords": [
+        "ISO"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:11",
+      "title": "快門速度調到 1/800",
+      "note": "將 S 快門速度滑到 1/800（逐字稿聽成「8%」，以畫面字幕與參數列為準）（講者主張，未查證）。",
+      "keywords": [
+        "快門速度"
+      ],
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "00:13",
+      "title": "白平衡調到 7000K",
+      "note": "將 WB 白平衡滑到 7000K，畫面隨之偏橙紅（講者主張，未查證）。",
+      "keywords": [
+        "白平衡"
+      ],
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "00:16",
+      "title": "點選開拍與成果",
+      "note": "點選開拍並展示成果；片尾提醒關注再走。",
+      "keywords": [
+        "成果"
+      ],
+      "frame": "slide_06.jpg"
+    }
+  ],
+  "video_type": "general",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-10",
+    "fixes": 1,
+    "note": ""
+  }
+}
