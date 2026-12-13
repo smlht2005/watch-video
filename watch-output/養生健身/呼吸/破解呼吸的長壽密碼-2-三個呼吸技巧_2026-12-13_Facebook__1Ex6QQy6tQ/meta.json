@@ -1,0 +1,166 @@
+{
+  "url": "https://www.facebook.com/share/v/1Ex6QQy6tQ/",
+  "platform": "Facebook",
+  "video_id": "1Ex6QQy6tQ",
+  "title": "破解呼吸的長壽密碼 2：三個呼吸技巧",
+  "title_raw": "Defy Aging Through Breath (破解呼吸的長壽密碼 [2])",
+  "title_override": "破解呼吸的長壽密碼 2：三個呼吸技巧",
+  "original_title": "",
+  "category": "養生健身/呼吸",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "Tzu Chi Culture & Communication Foundation",
+  "duration": "04:19 (258.6s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-13",
+  "last_updated": "2026-12-13",
+  "known_asr_errors": [
+    {
+      "time": "01:25",
+      "heard": "複式呼吸",
+      "expected": "腹式呼吸",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:28 為「轉為腹式呼吸」"
+    },
+    {
+      "time": "02:00–03:25",
+      "heard": "鼓盆／鼓盆腔",
+      "expected": "骨盆／骨盆腔",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:20「骨盆腔呼吸」"
+    },
+    {
+      "time": "02:45",
+      "heard": "腰間椎",
+      "expected": "腰薦椎",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:45「腰薦椎的地方」；同理 03:28 起「間椎」→「薦椎」"
+    },
+    {
+      "time": "03:08",
+      "heard": "同仁寫所以各位",
+      "expected": "謝謝同仁／所以各位",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 03:12–03:13；原行多句黏在一起，已拆行"
+    },
+    {
+      "time": "00:16",
+      "heard": "我撥出去我沒有再吸了",
+      "expected": "我吐出去（推測）",
+      "status": "suspected",
+      "note": "推測：英文字幕為 last exhale；畫面中文字幕未對到該秒，待確認"
+    }
+  ],
+  "keywords": [
+    "呼吸",
+    "胸式呼吸",
+    "腹式呼吸",
+    "骨盆腔呼吸",
+    "丹田",
+    "氣行則血行",
+    "養生",
+    "防衰老",
+    "久坐"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "一口氣與氣行則血行",
+      "note": "講者以嬰兒第一聲啼哭與生命最後一口氣開場，說明一呼一吸是生命的歷程，呼吸順暢身體的氣才運轉得好（講者主張，未查證），並預告三式呼吸。",
+      "keywords": [
+        "呼吸",
+        "氣行則血行"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:33",
+      "title": "胸式呼吸",
+      "note": "第一式：呼吸時動作集中在胸口。",
+      "cues": {
+        "起始姿勢": "影片未說明",
+        "動作要領": "呼吸時氣在胸口",
+        "呼吸": "以胸口為主",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "胸口悶、心跳不舒服時，建議改做腹式呼吸",
+        "目標部位": "胸口"
+      },
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:46",
+      "title": "腹式呼吸",
+      "note": "第二式：呼吸時動作在肚臍上下的腹部。吸不起來時，用手輔助感受腹部起伏。",
+      "cues": {
+        "起始姿勢": "手搭在腹部",
+        "動作要領": "手稍微往下壓；吸氣時把肚子往前頂，吐氣時肚子往下壓",
+        "呼吸": "吸氣肚子前頂、吐氣肚子下壓",
+        "次數・秒數・組數": "影片未說明（講者說多練就會變好）",
+        "注意事項・常見錯誤": "有些人腹式呼吸吸不起來，可用手輔助",
+        "目標部位": "腹部；胸悶、心臟不適或確診／打疫苗後胸口長期悶時，改腹式讓心肺休息（講者主張，未查證）"
+      },
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "01:46",
+      "title": "骨盆腔呼吸：吸氣骨盆往前",
+      "note": "第三式：讓呼吸下到丹田與骨盆腔，骨盆像一個碗。先示範吸氣時骨盆往前、腹肌略往上提。",
+      "cues": {
+        "起始姿勢": "雙手放在骨盆前後",
+        "動作要領": "吸氣時骨盆往前、腹肌略往上提；吐氣時氣往下沉，轉到後方腰薦椎處",
+        "呼吸": "吸氣骨盆往前、吐氣氣往下沉",
+        "次數・秒數・組數": "可練八次左右",
+        "注意事項・常見錯誤": "剛開始練不起來沒關係，久了骨盆會開始搖擺",
+        "目標部位": "骨盆前方的卵巢、子宮、腸道等（講者主張，未查證）"
+      },
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "02:55",
+      "title": "骨盆腔呼吸：吸氣骨盆往後",
+      "note": "換另一種方向：吸氣時骨盆往後、吐氣時骨盆往前。",
+      "cues": {
+        "起始姿勢": "雙手放在骨盆前後",
+        "動作要領": "吸氣時骨盆往後，吐氣時骨盆往前",
+        "呼吸": "吸氣骨盆往後、吐氣骨盆往前",
+        "次數・秒數・組數": "可練八次左右",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "薦椎（講者主張，未查證）"
+      },
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "03:21",
+      "kind": "outro",
+      "title": "為什麼分兩種、練習頻率",
+      "note": "骨盆前方有許多器官、後方是薦椎，前後兩種各練八次左右，每天早上練。久坐讓骨盆不動，這樣練能讓骨盆鬆緩、脊椎一節節拉開（講者主張，未查證）。",
+      "frame": "slide_06.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-13",
+    "fixes": 8,
+    "note": ""
+  }
+}
