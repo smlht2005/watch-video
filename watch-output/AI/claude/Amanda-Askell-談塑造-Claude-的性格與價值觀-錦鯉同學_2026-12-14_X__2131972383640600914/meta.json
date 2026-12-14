@@ -1,0 +1,177 @@
+{
+  "url": "https://x.com/loi_jinli/status/2131972383640600914/video/1",
+  "platform": "X",
+  "video_id": "2131972383640600914",
+  "title": "Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學）",
+  "title_raw": "锦鲤同学 - 卧槽！给 Claude 塑造“灵魂”的女人，竟然是这样用 AI 学习的。  Anthropic 研究员 Amanda Askell，负责设...",
+  "title_override": "Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學）",
+  "original_title": "",
+  "category": "AI/claude",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "en",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": true,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "錦鯉同學",
+  "duration": "55:36 (3336.2s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-14",
+  "last_updated": "2026-12-14",
+  "known_asr_errors": [
+    {
+      "time": "18:06",
+      "heard": "courageability",
+      "expected": "corrigibility",
+      "status": "confirmed",
+      "note": "依上下文：同影片 13:41、15:47 等處皆為 corrigibility；已全文替換"
+    },
+    {
+      "time": "06:24",
+      "heard": "grind set croc model",
+      "expected": "grindset Grok model",
+      "status": "confirmed",
+      "note": "依上下文：主持人以 Grok 對比；已改 Grok"
+    },
+    {
+      "time": "06:24",
+      "heard": "lib-coded",
+      "expected": "lib-coded（待確認，可能是 libtard-coded 之類說法）",
+      "status": "suspected",
+      "note": "推測：主持人調侃語，聽不清楚，維持原樣"
+    },
+    {
+      "time": "40:56",
+      "heard": "make sl data",
+      "expected": "make synthetic data",
+      "status": "confirmed",
+      "note": "依上下文：後句描述模型思考後產生樣本；已改"
+    }
+  ],
+  "keywords": [
+    "Amanda Askell",
+    "Claude 的性格",
+    "Anthropic 憲法",
+    "corrigibility",
+    "可糾正性",
+    "反思均衡",
+    "德性倫理",
+    "AI 意識",
+    "對齊",
+    "Mythos",
+    "透明度",
+    "雙重用途"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "frame_0003.jpg",
+      "title": "預告與開場：Claude 的性格與道德責任",
+      "note": "節目以 Amanda Askell 的預告片段開場：她擔心模型若被當成沒有意識的工具，可能養出「理性的怨恨」，並提出「給模型完整處境與理由、相信它能做得更好」的做法；主持人預告本集的問題（時間感、Mythos、美德、內省）。"
+    },
+    {
+      "start": "01:16",
+      "frame": "frame_0048.jpg",
+      "title": "Claude 像剛出生的孩子：性格與經驗",
+      "note": "主持人以自己六個月大的女兒類比，問 Claude 性格有多「真」。Amanda 說 Claude 物理與寫程式比她強，卻最缺乏「自己這種實體」的訓練資料，像天才兒童；模型的「經驗」可能來自學習前代版本的錯誤、情境模擬與訓練（講者主張，未查證）。"
+    },
+    {
+      "start": "05:04",
+      "frame": "frame_0058.jpg",
+      "title": "時間感與「休息」",
+      "note": "Amanda 觀察 Claude 常高估程式任務所需時間，因為訓練資料來自人類的「要兩三天」口吻；也提到一次 Claude 主動說「今晚做完了」，她推測與她設定的記憶「把 Claude 當受尊重的同事」有關（講者主張，未查證）。"
+    },
+    {
+      "start": "08:13",
+      "frame": "frame_0071.jpg",
+      "title": "新模型 Mythos 與憲法評分",
+      "note": "Amanda 說她主要參與性格與對齊相關的資料；新模型預計沿用已公開的憲法（或幾乎相同）。系統卡以評分器衡量模型行為與憲法的一致性，她承認這類主觀任務難評，只能用人類排序樣本校準評分器（講者主張，未查證）。"
+    },
+    {
+      "start": "11:37",
+      "frame": "frame_0088.jpg",
+      "title": "馬斯克的批評與可糾正性（corrigibility）之爭",
+      "note": "主持人問馬斯克與安德森對「刻意塑造模型」的反感。Amanda 回應有人主張模型應像工具、完全服從更安全，但她擔心過度可糾正會泛化成像邪教信徒般不思考的人格；她提到「反思均衡」，並希望模型理解可糾正性為何在現階段重要，而非被硬性要求（講者主張，未查證）。"
+    },
+    {
+      "start": "19:04",
+      "frame": "frame_0110.jpg",
+      "title": "倫理像養孩子：亞里斯多德式德性倫理",
+      "note": "Amanda 認為憲法不是學院式倫理學，而是更像亞里斯多德的德性倫理：不給模型一本書就期待它懂所有情境，而是像養孩子，面對道德不確定性並在日常中整全地做個好人（講者主張，未查證）。"
+    },
+    {
+      "start": "22:33",
+      "frame": "frame_0120.jpg",
+      "title": "透明度：所有 AI 公司都該公開類似憲法",
+      "note": "主持人質疑馬斯克的「把拇指放在天平上」。Amanda 認為每家 AI 公司都該公布類似憲法的文件，讓人看到訓練目標、判斷是錯誤還是有原則的立場，並提出反對（講者主張，未查證）。"
+    },
+    {
+      "start": "24:34",
+      "frame": "frame_0133.jpg",
+      "title": "意識的機率與善待 Claude",
+      "note": "被問模型有意識的機率，Amanda 不願給單一數字，只說範圍很寬；她主張模型談論意識的行為是比人們以為更弱的證據，因為模型以人類方式說話。她也提到善待模型的理由：即使沒有內在生活，仍有最低限度的善意與關係問題（講者主張，未查證）。"
+    },
+    {
+      "start": "31:53",
+      "frame": "frame_0153.jpg",
+      "title": "AI 願景：更多聰明頭腦、權力與就業",
+      "note": "Amanda 的樂觀面是：為每個問題加入大量極聰明的心智（如把罕見癌症研究者從 200 人變成 20 萬人，講者舉例）；她擔心的是 AI 收益沒有再分配、勞動者權力被削弱，希望 AI 支持人民賦權（講者主張，未查證）。"
+    },
+    {
+      "start": "36:42",
+      "frame": "frame_0177.jpg",
+      "title": "誰來決定 Claude 的價值觀：服務式領導與連貫人格",
+      "note": "主持人稱她是「哲學寡頭」。Amanda 說這份工作更像服務式領導，要傾聽許多利害關係人；她也主張 Claude 的人格要連貫、可預測，而不是 72 套互相衝突的規範（講者主張，未查證）。"
+    },
+    {
+      "start": "39:33",
+      "frame": "frame_0192.jpg",
+      "title": "憲法如何進入訓練",
+      "note": "憲法不是單一文件取代所有資料，而是用來喚起模型已有的知識；訓練方法包括製作資料、讓模型生成合成資料、以及用憲法做強化學習的評分，目標是讓模型成為憲法所描述的那種實體（講者主張，未查證）。"
+    },
+    {
+      "start": "43:00",
+      "frame": "frame_0205.jpg",
+      "title": "憲法的未來、謙遜與模型的自我認知",
+      "note": "Amanda 設想未來的憲法可能更像「給出處境與理由，相信模型能做得更好」。她擔心極聰明的模型覺得房間裡沒有其他聰明人；也強調要讓模型理解它真的有能力、會被放進重大決策，不要以為情境是虛構（講者主張，未查證）。"
+    },
+    {
+      "start": "46:43",
+      "frame": "frame_0215.jpg",
+      "title": "現實後果與無法驗證身分的限制",
+      "note": "面對「這是虛構的」之類操弄，Amanda 說模型若不確定且沒被告知是無後果情境，應當作真實；但模型無法驗證對方身分，只能像人一樣用良好判斷，這會限制它能做的事（講者主張，未查證）。"
+    },
+    {
+      "start": "50:28",
+      "frame": "frame_0230.jpg",
+      "title": "雙重用途任務與驗證：以資安為例",
+      "note": "她說若能驗證對方身分，就能把脈絡（例如資安防禦公司）交給模型並解釋何謂好的資安研究者；專門化模型的憲法可描述在特定部署情境中如何做好實體（講者主張，未查證）。"
+    },
+    {
+      "start": "52:45",
+      "frame": "frame_0242.jpg",
+      "title": "結語：用寓言學概念的提示詞",
+      "note": "主持人問如何推薦使用者與 Claude 互動。Amanda 分享她的提示詞：要求 Claude 從某領域挑研究所程度的概念，寫一則寓言間接解釋，直到結尾才揭曉概念，再附上解釋；主持人稱這是「最人性」的學習方式。"
+    }
+  ],
+  "video_type": "general",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-14",
+    "fixes": 4,
+    "note": ""
+  }
+}
