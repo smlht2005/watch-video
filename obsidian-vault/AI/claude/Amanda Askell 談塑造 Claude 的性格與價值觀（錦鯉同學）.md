@@ -5,16 +5,16 @@ source: "https://x.com/loi_jinli/status/2131972383640600914/video/1"
 platform: "X"
 video_id: "2131972383640600914"
 uploader: "錦鯉同學"
-category: "AI/claude-code"
+category: "AI/claude"
 date: "2026-12-14"
 status: unreviewed
-origin_folder: "watch-output/AI/claude-code/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914"
+origin_folder: "watch-output/AI/claude/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914"
 generated_by: watch-archive
 aliases:
   - "Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學）"
 tags:
   - "watch-archive"
-  - "AI/claude-code"
+  - "AI/claude"
   - "Amanda-Askell"
   - "Claude-的性格"
   - "Anthropic-憲法"
@@ -215,5 +215,5 @@ person like what are their intent i wanted to just as a last question you know y
 
 ## 來源
 
-- 原始資料夾：`watch-output/AI/claude-code/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914`
+- 原始資料夾：`watch-output/AI/claude/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914`
 - 逐字稿來源：whisper (groq)

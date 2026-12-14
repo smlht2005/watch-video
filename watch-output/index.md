@@ -21,11 +21,10 @@
 | 2026-10-11 | X | AYi - Scale 創始人，現在在 Meta 帶超級智慧實驗室的 Alexandr Wang，說了句很顛覆的話，他說現在是人類歷史上建十億美元公司... | 02:40 (160.2s) | captions (en, manual, unknown) | [開啟](./AI/AYi---Scale-創始人-現在在-Meta-帶超級智慧實驗室的-Alexa_2026-10-11_X__2109141804620619953/) |
 | 2026-10-11 | Facebook | AI逐字稿怎麼驗收不偷工_2小時免費體驗課 | 01:26 (86.4s) | whisper (groq) | [開啟](./AI/AI逐字稿怎麼驗收不偷工_2小時免費體驗課_2026-10-11_Facebook__1Er8dLDmTU/) |
 
-## AI／claude-code（9）
+## AI／claude-code（8）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-12-14 | X | Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學） | 55:36 (3336.2s) | whisper (groq) | [開啟](./AI/claude-code/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914/) |
 | 2026-12-06 | Instagram | Claude Code 專案結構：10 個檔案與資料夾 | 1 頁（8 秒 Reel，畫面為一張靜態資訊圖，只有背景音樂、無口說） | 畫面文字（人工抄錄自影片畫面；Whisper 只產生無聲幻覺句，已捨棄） | [開啟](./AI/claude-code/Claude-Code-專案結構-10-個檔案與資料夾_2026-12-06_Instagram__DgPKEnABrFy/) |
 | 2026-11-22 | TikTok | 照著別人的爆款店，三步搭出你自己的 Shopify 店。 先說清楚：不是抄人家的 logo 和文案，是學人家怎麼讓客人下單。 Claude... | 01:14 (73.7s) | whisper (groq) | [開啟](./AI/claude-code/照著別人的爆款店-三步搭出你自己的-Shopify-店-先說清楚-不是抄人家的_2026-11-22_TikTok__7710796109655887122/) |
 | 2026-11-11 | TikTok | Claude 推出試算表與白板：Anthropic 六批工具一次看 | 02:13 (133.2s) | whisper (groq) | [開啟](./AI/claude-code/Claude-推出試算表與白板-Anthropic-六批工具一次看_2026-11-11_TikTok__7706784812530568468/) |
@@ -34,6 +33,12 @@
 | 2026-10-21 | Instagram | GitHub 爆紅 4 個 AI Agent 工具 | 00:47 (47.4s) | whisper (groq) | [開啟](./AI/claude-code/GitHub-爆紅-4-個-AI-Agent-工具_2026-10-21_Instagram__DehA7RfTkaN/) |
 | 2026-10-11 | X | Ryan Carter：Claude Code 的 token 與提示快取省錢術 | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter-Claude-Code-的-token-與提示快取省錢術_2026-10-11_X__2109089199014220129/) |
 | 2026-10-11 | Instagram | Claude 額度省用法：CLAUDE.md 模型分工 | 00:42 (42.1s) | whisper (groq) | [開啟](./AI/claude-code/Claude-額度省用法-CLAUDE-md-模型分工_2026-10-11_Instagram__DeUPXT1s44U/) |
+
+## AI／claude（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-14 | X | Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學） | 55:36 (3336.2s) | whisper (groq) | [開啟](./AI/claude/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914/) |
 
 ## AI／提示詞（1）
 
