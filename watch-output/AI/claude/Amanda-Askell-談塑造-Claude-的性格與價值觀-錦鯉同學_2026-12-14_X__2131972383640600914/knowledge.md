@@ -1,6 +1,5 @@
 # 知識點
 ## 已確認
-## 候選
 ### 時間感偏差：Claude 常高估程式任務所需時間
 - 出處：05:32
 - 引文：「its sense of time is kind of off」
