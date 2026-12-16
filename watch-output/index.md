@@ -59,10 +59,11 @@
 |---|---|---|---|---|---|
 | 2026-11-19 | Facebook | 什麼是Harness | 07:57 (476.7s) | whisper (groq) | [開啟](./AI/harness-engineering/什麼是Harness_2026-11-19_Facebook__26612799381718386/) |
 
-## AI／Agent（2）
+## AI／Agent（3）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-14 | TikTok | 在家指揮16個AI員工，我的工作臺長這樣。基本不用鍵盤，動動嘴就幹活了。 | 07:19 (439.0s) | whisper (groq) | [開啟](./AI/Agent/在家指揮16個AI員工-我的工作臺長這樣-基本不用鍵盤-動動嘴就幹活了_2026-12-14_TikTok__7717928902324129031/) |
 | 2026-12-05 | X | 如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg） | 11 章（X Article 全文，約 6,100 字英文、4 張圖） | X Article 全文（fxtwitter 公開介面擷取，非語音轉錄） | [開啟](./AI/Agent/如何把-AI-Agent-用到極致-七部分實戰指南-Greg-Isenberg_2026-12-05_X__2128546860163879229/) |
 | 2026-12-01 | Facebook | Paperclip：把 AI 代理當公司管的開源工具 | 01:21 (81.1s) | whisper (groq) | [開啟](./AI/Agent/Paperclip-把-AI-代理當公司管的開源工具_2026-12-01_Facebook__1b7HrnuEWC/) |
 

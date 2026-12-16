@@ -1,0 +1,207 @@
+{
+  "url": "https://vm.tiktok.com/ZSGDYMYf9/",
+  "platform": "TikTok",
+  "video_id": "7717928902324129031",
+  "title": "在家指揮16個AI員工，我的工作臺長這樣。基本不用鍵盤，動動嘴就幹活了。",
+  "title_raw": "在家指挥16个AI员工，我的工作台长这样。基本不用键盘，动动嘴就干活了。 #AI #AIagents #Claude #一人公司",
+  "title_override": "",
+  "original_title": "",
+  "category": "AI/Agent",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "AI",
+    "AIagents",
+    "Claude",
+    "一人公司"
+  ],
+  "uploader": "yoko.ch",
+  "duration": "07:19 (439.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-14",
+  "last_updated": "2026-12-14",
+  "known_asr_errors": [
+    {
+      "time": "01:26",
+      "heard": "Cloud",
+      "expected": "Claude",
+      "status": "confirmed",
+      "note": "標題標籤 #Claude；全篇共 5 處已替換"
+    },
+    {
+      "time": "01:27",
+      "heard": "現在程序",
+      "expected": "現在進度",
+      "status": "confirmed",
+      "note": "同段 01:33『最新進度』，已改"
+    },
+    {
+      "time": "01:40",
+      "heard": "肖和／銷盒 辦公 包整 避生",
+      "expected": "蕭何／蕭何 班固 包拯 畢昇",
+      "status": "suspected",
+      "note": "推測：以歷史人物命名員工（司馬遷、包拯同例）；未見畫面字幕確認"
+    },
+    {
+      "time": "00:14",
+      "heard": "Burkeboard／Glockboard／GlockBot",
+      "expected": "GrokBot",
+      "status": "suspected",
+      "note": "推測：同聲母，且本庫有 GrokBot 領域；未確認"
+    },
+    {
+      "time": "02:57",
+      "heard": "T3／Grakobold／Parser",
+      "expected": "未知",
+      "status": "suspected",
+      "note": "推測為其他同類軟體名，無法判定，維持原樣"
+    },
+    {
+      "time": "02:36",
+      "heard": "HERDR",
+      "expected": "herdr",
+      "status": "suspected",
+      "note": "推測：軟體名，畫面截圖 02:54 可再核對"
+    },
+    {
+      "time": "01:12",
+      "heard": "馬斯克的",
+      "expected": "（X 帳號）",
+      "status": "suspected",
+      "note": "句子被截斷，原意應是申請 X（馬斯克的平台）帳號"
+    }
+  ],
+  "keywords": [
+    "AI員工",
+    "Claude",
+    "Codex",
+    "HERDR",
+    "工作台",
+    "課程開發",
+    "口說指揮",
+    "一人公司"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：兩台電腦的全景與剪輯進度",
+      "note": "作者帶看家中工作區：一台主機加一台六年前的舊筆電（現在主要跑 GrokBot），多個大螢幕連到主機。她用口說請 AI 回報影片剪輯進度，AI 答出第一遍已完成、第二遍還要 15–20 分鐘，示範「動嘴指揮」。",
+      "keywords": [
+        "工作區",
+        "口說指揮",
+        "剪輯進度"
+      ]
+    },
+    {
+      "start": "00:56",
+      "frame": "slide_02.jpg",
+      "title": "一個螢幕看 X，掌握全球 AI 資訊",
+      "note": "一個螢幕專門看 X（前 Twitter）：講者主張國內公眾號、影片號的 AI 內容多半源自 X，建議做 IT 的人申請帳號並發專業內容，收入可能比許多網站好（講者主張，未查證）。",
+      "keywords": [
+        "X",
+        "AI資訊"
+      ]
+    },
+    {
+      "start": "01:24",
+      "frame": "slide_03.jpg",
+      "title": "Claude 工作台：16 個 AI 員工與分工",
+      "note": "主螢幕用 Claude 當總指揮，問它進度就會查。她自製工作台：Claude 帶六人、Codex 六人，各有角色——司馬遷寫講稿與錄音稿、李安導演做影片、諾蘭做單張、新海誠畫封面、魯班寫工具與程式；今天 12 人上班、10 人在幹活、1 人休息。卡片由 Claude 派工。",
+      "keywords": [
+        "Claude",
+        "Codex",
+        "AI員工",
+        "工作台"
+      ]
+    },
+    {
+      "start": "02:33",
+      "frame": "slide_04.jpg",
+      "title": "HERDR：統一看每個 AI 員工的進度",
+      "note": "對面螢幕的軟體叫 HERDR（免費，音譯，推測），顯示每個任務是 working 還是閒置；透過 Claude 控制員工，不必逐一下令，也能單獨指揮。講者說同類還有 T3 等，另外也接 DeepSeek 等模型（講者主張，未查證）。",
+      "keywords": [
+        "HERDR",
+        "working",
+        "多代理"
+      ]
+    },
+    {
+      "start": "03:07",
+      "frame": "slide_05.jpg",
+      "title": "課程開發：教老師用 AI 開發整門課",
+      "note": "目前專案是替老師開發課程：每門課有影片講解、提示詞用法，圖文影片並備，十頁教老師怎麼用指揮 AI 把自己的課開發出來。",
+      "keywords": [
+        "課程開發",
+        "提示詞"
+      ]
+    },
+    {
+      "start": "03:52",
+      "frame": "slide_06.jpg",
+      "title": "賣課賣課工作台：發佈到各平台與覆盤",
+      "note": "另開發「做課賣課工作台」：選抖音、小紅書、視頻號、YouTube、TikTok 發佈；文案可重寫或模仿對標帳號並收進選題庫，聯動影片製作與封面設計；發佈後有覆盤看觀看與訂單。",
+      "keywords": [
+        "賣課",
+        "對標帳號",
+        "選題庫"
+      ]
+    },
+    {
+      "start": "04:56",
+      "frame": "slide_07.jpg",
+      "title": "老師只做四步，其餘十步交給 AI",
+      "note": "課程開發中老師只做四步：定課、錄音、審片、上架商品頁；其餘約十步由 AI 做，包括寫大綱、寫稿、切段、數字人、剪輯、網頁講義、多語言版本，可選用哪個 AI 助手。",
+      "keywords": [
+        "四步",
+        "十步",
+        "數字人"
+      ]
+    },
+    {
+      "start": "05:35",
+      "frame": "slide_08.jpg",
+      "title": "管理表：多門課的進度一覽",
+      "note": "課程不是一兩天做完，所以做了管理表：主網頁版給老師用，另一頁看每門課每章做到哪、哪些做了。目前兩堂課完成、第三堂開始；黃色代表網頁上線後仍有問題。",
+      "keywords": [
+        "管理表",
+        "專案進度"
+      ]
+    },
+    {
+      "start": "06:08",
+      "frame": "slide_09.jpg",
+      "title": "手機遠端、不用鍵盤與日常配備",
+      "note": "大部分用 Claude，出門在外手機也看得到進度；GrokBot 剪輯近日影片。基本不用鍵盤、大多對話；累了用按摩器、陪狗、喝茶，另有直播燈與綠幕。三段式結語：不大的面積就能指揮 16 個員工。",
+      "keywords": [
+        "手機",
+        "不用鍵盤",
+        "綠幕直播"
+      ]
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "投影片",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-14",
+    "fixes": 14,
+    "note": ""
+  }
+}
