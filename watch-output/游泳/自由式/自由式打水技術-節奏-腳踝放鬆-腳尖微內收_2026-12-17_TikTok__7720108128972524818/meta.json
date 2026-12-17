@@ -1,0 +1,201 @@
+{
+  "url": "https://vt.tiktok.com/ZSGH4H3U7/",
+  "platform": "TikTok",
+  "video_id": "7720108128972524818",
+  "title": "自由式打水技術：節奏、腳踝放鬆、腳尖微內收",
+  "title_raw": "Kỹ thuật chân sải 🏊‍♂️ Đạp chân đúng nhịp, giữ cổ chân linh hoạt, tạo...",
+  "title_override": "自由式打水技術：節奏、腳踝放鬆、腳尖微內收",
+  "original_title": "Kỹ thuật chân sải 🏊‍♂️ Đạp chân đúng nhịp, giữ cổ chân linh hoạt, tạo...",
+  "category": "游泳/自由式",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "vi",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": true,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "boichuan07",
+  "duration": "00:18 (17.9s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-17",
+  "last_updated": "2026-12-17",
+  "known_asr_errors": [
+    {
+      "time": "00:02",
+      "heard": "Rũi thẳng",
+      "expected": "Duỗi thẳng",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:03「Duỗi thẳng chân khi nâng lên」"
+    },
+    {
+      "time": "00:10",
+      "heard": "đầy nước",
+      "expected": "đẩy nước",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:10"
+    },
+    {
+      "time": "00:13",
+      "heard": "như trước rồi",
+      "expected": "như chiếc roi",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:14"
+    },
+    {
+      "time": "00:14",
+      "heard": "đùa",
+      "expected": "đùi",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:16「Dùng đùi dẫn động cẳng chân」"
+    }
+  ],
+  "keywords": [
+    "自由式",
+    "打水",
+    "腳踝放鬆",
+    "腳尖內收",
+    "大腿帶動小腿",
+    "泳姿技術"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場：記住順暢打水的口訣",
+      "note": "字幕「記住讓自由式打水順暢的口訣」：影片共 18 秒，無旁白，用泳池俯拍與紅色箭頭、圓圈標示五個要點。",
+      "keywords": [
+        "自由式",
+        "打水"
+      ],
+      "frame": "slide_01.jpg",
+      "kind": "intro"
+    },
+    {
+      "start": "00:02",
+      "title": "動作 1：腿向上抬時伸直",
+      "note": "字幕與旁白：腿向上抬時要伸直；畫面以紅線與向上箭頭標示伸直的腿。",
+      "keywords": [
+        "伸直",
+        "上抬"
+      ],
+      "frame": "slide_02.jpg",
+      "cues": {
+        "起始姿勢": "俯臥水中、身體拉長、雙腿在身後",
+        "動作要領": "腿向上抬起時保持伸直（畫面紅線標示）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "整條腿（依畫面）"
+      }
+    },
+    {
+      "start": "00:06",
+      "title": "動作 2：向下打水時略彎膝",
+      "note": "向下打水的瞬間膝蓋略微彎曲；畫面以紅色折線標出膝蓋角度、向下箭頭標示打水方向。",
+      "keywords": [
+        "彎膝",
+        "下踢"
+      ],
+      "frame": "slide_03.jpg",
+      "cues": {
+        "起始姿勢": "承接上抬後的腿",
+        "動作要領": "向下打水時膝蓋略微彎曲（畫面折線標示）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "大腿、膝蓋（依畫面）"
+      }
+    },
+    {
+      "start": "00:08",
+      "title": "動作 3：放鬆腳踝、腳尖輕輕朝內",
+      "note": "放鬆腳踝，腳尖輕輕朝內；畫面以虛線圓圈圈出腳踝與腳掌，黃色箭頭標示朝內的方向。",
+      "keywords": [
+        "腳踝放鬆",
+        "腳尖內收"
+      ],
+      "frame": "slide_04.jpg",
+      "cues": {
+        "起始姿勢": "承接下踢",
+        "動作要領": "放鬆腳踝，腳尖輕輕朝內（內收）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "腳踝要放鬆，不是繃緊或用力內扣（依字幕『thả lòng』推測）",
+        "目標部位": "腳踝、腳掌"
+      }
+    },
+    {
+      "start": "00:10",
+      "title": "動作 4：兩腳尖貼近滑過，增加推水",
+      "note": "兩個腳尖貼近滑過，字幕說可增加推水效果；畫面圈出腳掌向下推水的瞬間，紅色向下箭頭標示推水。",
+      "keywords": [
+        "腳尖貼近",
+        "推水"
+      ],
+      "frame": "slide_05.jpg",
+      "cues": {
+        "起始姿勢": "承接腳尖微內收",
+        "動作要領": "兩腳尖互相貼近滑過，用腳背推水",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "腳背、腳掌"
+      }
+    },
+    {
+      "start": "00:13",
+      "title": "動作 5：兩腿交替打水，像鞭子",
+      "note": "兩腿輪流交替打水，字幕比喻像鞭子（như chiếc roi）；畫面圈出向下打水的腳。",
+      "keywords": [
+        "交替打水",
+        "鞭子"
+      ],
+      "frame": "slide_06.jpg",
+      "cues": {
+        "起始姿勢": "承接前一動作",
+        "動作要領": "兩腿交替打水，動作如鞭子般放鬆甩出",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "雙腿"
+      }
+    },
+    {
+      "start": "00:14",
+      "title": "動作 6：大腿帶動小腿，維持軸向轉動",
+      "note": "用大腿帶動小腿，維持繞身體縱軸的轉動；畫面下半是整體游進，泳者手臂回收入水。",
+      "keywords": [
+        "大腿",
+        "軸向轉動"
+      ],
+      "frame": "slide_07.jpg",
+      "cues": {
+        "起始姿勢": "承接整體打水",
+        "動作要領": "用大腿發力帶動小腿；身體保持繞縱軸轉動（依字幕）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "大腿、核心（依字幕『縱軸轉動』推測）"
+      }
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-17",
+    "fixes": 4,
+    "note": ""
+  }
+}
