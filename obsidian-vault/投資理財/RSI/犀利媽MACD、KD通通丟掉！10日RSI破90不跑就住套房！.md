@@ -7,7 +7,7 @@ video_id: "7714323609979751732"
 uploader: "julianawu52"
 category: "投資理財/RSI"
 date: "2026-12-17"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/投資理財/RSI/犀利媽MACD-KD通通丟掉-10日RSI破90不跑就住套房_2026-12-17_TikTok__7714323609979751732"
 generated_by: watch-archive
 aliases:
@@ -22,6 +22,12 @@ tags:
   - "賣出時機"
   - "台股"
   - "技術指標"
+related:
+  - "[[RSI_只看 5 日與 10 日 RSI，不看 MACD、KD、布林]]"
+  - "[[RSI_RSI 設 5 日線，因為一週營業 5 天]]"
+  - "[[RSI_5 日 RSI 到 90 幾很正常、很快]]"
+  - "[[RSI_10 日 RSI 90 以上停留多日才準備賣]]"
+  - "[[RSI_RSI 是過熱指標，過熱一定要賣]]"
 ---
 
 # 犀利媽:MACD、KD通通丟掉！10日RSI破90不跑就住套房！
@@ -85,6 +91,14 @@ tags:
 
 然後你心裡看到癢癢的，我昨天沒買我前天沒買，好啦不管他啦就衝進去，好你就住在套房，這個RSI真的非常好用，就是說在過熱指標，這叫做過熱一定要賣。
 
+
+## 知識點
+
+- [[RSI_只看 5 日與 10 日 RSI，不看 MACD、KD、布林]]
+- [[RSI_RSI 設 5 日線，因為一週營業 5 天]]
+- [[RSI_5 日 RSI 到 90 幾很正常、很快]]
+- [[RSI_10 日 RSI 90 以上停留多日才準備賣]]
+- [[RSI_RSI 是過熱指標，過熱一定要賣]]
 
 ## 補充資料
 
