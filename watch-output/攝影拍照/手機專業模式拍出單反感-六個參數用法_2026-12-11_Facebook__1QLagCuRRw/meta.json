@@ -1,0 +1,194 @@
+{
+  "url": "https://www.facebook.com/share/v/1QLagCuRRw/",
+  "platform": "Facebook",
+  "video_id": "1QLagCuRRw",
+  "title": "手機專業模式拍出單反感：六個參數用法",
+  "title_raw": "95K views · 1.9K reactions | 分享實用的拍攝小技巧，讓你的每張照片都充滿藝術感。無論是風景、人物還是美食，我們都有專業建議幫助你提升拍攝水平！跟隨我們，讓你的手機成為攝影利器，捕捉生活中的每個美好瞬間！🌟 📩 留言「指南」或 PM，免費拎新手 PDF。 #手機攝影 #攝影愛好者 #攝影挑戰 #創意攝影 #人像攝影 | Phonephotoeasy",
+  "title_override": "手機專業模式拍出單反感：六個參數用法",
+  "original_title": "",
+  "category": "攝影拍照",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "手機攝影",
+    "攝影愛好者",
+    "攝影挑戰",
+    "創意攝影",
+    "人像攝影"
+  ],
+  "uploader": "Phonephotoeasy",
+  "duration": "02:34 (153.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-11",
+  "last_updated": "2026-12-11",
+  "known_asr_errors": [
+    {
+      "time": "00:34",
+      "heard": "指向機對光的敏感度",
+      "expected": "指相機對光的敏感度",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:33「指相机对光的敏感度」"
+    },
+    {
+      "time": "00:56",
+      "heard": "超過1%（低速慢門）",
+      "expected": "超過1/10",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:02「超过1/10为低速慢门」"
+    },
+    {
+      "time": "01:04",
+      "heard": "超過1%（高速快門）",
+      "expected": "超過1/1000",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:14「超过1/1000为高速快门」"
+    },
+    {
+      "time": "00:56",
+      "heard": "又滑",
+      "expected": "右滑",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:58「右滑数值越高」"
+    },
+    {
+      "time": "01:04",
+      "heard": "適合合拍雨滴飛鳥定格瞬間亦為叫做曝光補償",
+      "expected": "適合拍雨滴飛鳥定格瞬間，EV叫做曝光補償",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:14、01:19；原行把兩句黏在一起"
+    },
+    {
+      "time": "01:42",
+      "heard": "適合拍近物攝影",
+      "expected": "適合拍靜物攝影",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:42「适合拍静物摄影」"
+    },
+    {
+      "time": "01:52",
+      "heard": "無線鏡／無線遠",
+      "expected": "無限近／無限遠",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:53、01:56"
+    },
+    {
+      "time": "02:10",
+      "heard": "熒光燈／白赤燈",
+      "expected": "螢光燈／白熾燈",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:11、02:12"
+    },
+    {
+      "time": "02:28",
+      "heard": "適合拍藍天綠夜",
+      "expected": "適合拍藍天綠葉",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:28「适合拍蓝天、绿叶」"
+    }
+  ],
+  "keywords": [
+    "手機專業模式",
+    "測光",
+    "ISO",
+    "快門",
+    "曝光補償",
+    "對焦",
+    "白平衡"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "開場：手機專業模式",
+      "note": "講者問你知道專業模式怎麼用嗎，說學會參數用法能拍出堪比單反的照片（講者主張，未查證）。",
+      "keywords": [],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:09",
+      "title": "M：測光",
+      "keywords": [
+        "測光"
+      ],
+      "note": "三種測光：矩陣（大面積均勻，適合風光）、中央重點（適合人像風景）、點測光（小面積精準，適合舞台藝術照）。（講者主張，未查證）",
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:32",
+      "title": "ISO：感光度",
+      "keywords": [
+        "ISO"
+      ],
+      "note": "相機對光的敏感度，用來保證畫質。右滑越大越亮、畫質越差、噪點越多；左滑越小越暗、畫質越好、噪點越少。（講者主張，未查證）",
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:50",
+      "title": "S：快門",
+      "keywords": [
+        "快門"
+      ],
+      "note": "控制進光量。右滑數值越高進光越多，超過 1/10 為低速慢門（煙花拉絲、星空、車流光軌、瀑布拉絲）；左滑越小進光越少，超過 1/1000 為高速快門（雨滴、飛鳥定格瞬間）。（講者主張，未查證）",
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "01:19",
+      "title": "EV：曝光補償",
+      "keywords": [
+        "曝光補償"
+      ],
+      "note": "控制畫面整體明暗。右滑越大越亮（小清新）；左滑越小越暗（逆光剪影）。（講者主張，未查證）",
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "01:33",
+      "title": "AF：對焦",
+      "keywords": [
+        "對焦"
+      ],
+      "note": "AF-S 單次（靜物）、AF-C 連續（運動跟拍）、MF 手動（左滑無限近適合特寫，右滑無限遠適合遠景）。（講者主張，未查證）",
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "02:00",
+      "title": "WB：白平衡",
+      "keywords": [
+        "白平衡"
+      ],
+      "note": "調節色溫，從左到右：自動、陰天、螢光燈、白熾燈、晴天、手動；手動左冷右暖，右滑越暖（晚霞夕陽），左滑越冷（藍天綠葉）。（講者主張，未查證）",
+      "frame": "slide_07.jpg"
+    },
+    {
+      "start": "02:29",
+      "kind": "outro",
+      "title": "結語",
+      "note": "記得關注，學習更多手機攝影技巧。",
+      "keywords": [],
+      "frame": "slide_08.jpg"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "參數",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-11",
+    "fixes": 12,
+    "note": ""
+  }
+}

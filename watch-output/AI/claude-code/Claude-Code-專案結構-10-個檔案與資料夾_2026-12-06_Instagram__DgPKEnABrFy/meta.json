@@ -1,0 +1,80 @@
+{
+  "url": "https://www.instagram.com/reel/DgPKEnABrFy/?dmpr=N295NDcybWF4Ym0x",
+  "platform": "Instagram",
+  "video_id": "DgPKEnABrFy",
+  "title": "Claude Code 專案結構：10 個檔案與資料夾",
+  "title_raw": "Video by qa_map",
+  "title_override": "Claude Code 專案結構：10 個檔案與資料夾",
+  "original_title": "Video by qa_map",
+  "category": "AI/claude-code",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "Claude、Claude Code、CLAUDE.md、Opus 5.5、Sub Agent、額度、prompt cache、sub-agent、compact、managed settings、Fable 5.1"
+  },
+  "whisper_choice": "",
+  "detected_language": "en",
+  "language_source": "manual",
+  "forced_lang": "",
+  "needs_zh_translation": true,
+  "glossaries": [
+    "claude-code"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "QA_Map",
+  "duration": "1 頁（8 秒 Reel，畫面為一張靜態資訊圖，只有背景音樂、無口說）",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "畫面文字（人工抄錄自影片畫面；Whisper 只產生無聲幻覺句，已捨棄）",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-06",
+  "last_updated": "2026-12-06",
+  "known_asr_errors": [
+    {
+      "time": "00:00",
+      "heard": "Thank you for watching.",
+      "expected": "（刪除：影片無口說）",
+      "status": "confirmed",
+      "note": "只有背景音樂，Whisper 在無語音片段產生的常見幻覺句；逐字稿改為畫面文字抄錄（來源：畫面 00:01）"
+    }
+  ],
+  "keywords": [
+    "Claude Code",
+    "專案結構",
+    "CLAUDE.md",
+    ".mcp.json",
+    "settings.json",
+    "rules",
+    "commands",
+    "skills",
+    "agents",
+    "hooks"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:01",
+      "frame": "slide_01.jpg",
+      "title": "Claude Code 專案結構：10 個檔案與資料夾",
+      "note": "一張資訊圖：專案根目錄放 CLAUDE.md（工作階段開始載入的專案說明，可用 CLAUDE.local.md 覆寫）與 .mcp.json（MCP 整合設定，隨 git 共用）；.claude/ 底下有 settings.json（權限、模型、hooks）、rules/（依主題的規則檔）、commands/（自訂斜線指令）、skills/（依情境自動載入）、agents/（獨立 context 的子代理）、hooks/（工具使用前後的事件腳本）。各項功能說明為作者主張，未查證。",
+      "keywords": [
+        "CLAUDE.md",
+        ".claude/",
+        "skills",
+        "agents",
+        "hooks"
+      ]
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "media_type": "carousel",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-06",
+    "fixes": 1,
+    "note": ""
+  }
+}

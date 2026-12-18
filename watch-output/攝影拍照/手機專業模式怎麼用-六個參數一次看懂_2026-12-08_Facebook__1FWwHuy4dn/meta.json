@@ -1,0 +1,172 @@
+{
+  "url": "https://www.facebook.com/share/v/1FWwHuy4dn/",
+  "platform": "Facebook",
+  "video_id": "1FWwHuy4dn",
+  "title": "手機專業模式怎麼用：六個參數一次看懂",
+  "title_raw": "930K views · 11K reactions | 手机专业模式具体怎么用 #手机摄影 #拍摄技巧#手机专业模式#摄影教学 诚意邀约，共创成功 👇🏼👇🏼 https://wa.me/601128378756 您的首选 一起开黑👇🏼👇🏼 https://wa.me/601128378756 | 拍技术照",
+  "title_override": "手機專業模式怎麼用：六個參數一次看懂",
+  "original_title": "手機專業模式怎麼用：六個參數一次看懂",
+  "category": "攝影拍照",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "手机摄影",
+    "拍摄技巧",
+    "手机专业模式",
+    "摄影教学"
+  ],
+  "uploader": "拍技術照",
+  "duration": "02:24 (144.3s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-08",
+  "last_updated": "2026-12-08",
+  "known_asr_errors": [
+    {
+      "time": "00:32",
+      "heard": "指向機對光的敏感度",
+      "expected": "指相機對光的敏感度",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:33「指相机对光的敏感度」"
+    },
+    {
+      "time": "00:47",
+      "heard": "一位叫做曝光補償",
+      "expected": "EV叫做曝光補償",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:48「EV叫做曝光補償」"
+    },
+    {
+      "time": "00:57",
+      "heard": "豎直（右滑／左滑）",
+      "expected": "數值",
+      "status": "confirmed",
+      "note": "來源：畫面字幕「右滑数值越大」；全片共 6 處"
+    },
+    {
+      "time": "01:27",
+      "heard": "適合拍近五",
+      "expected": "適合拍靜物",
+      "status": "suspected",
+      "note": "推測：畫面字幕 01:35「适合拍静…」，後半被浮水印遮住，「物」為推測"
+    },
+    {
+      "time": "02:01",
+      "heard": "熒光燈／白赤燈",
+      "expected": "螢光燈／白熾燈",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 02:02「三是荧光灯」、02:04「四是白炽灯」"
+    },
+    {
+      "time": "00:05",
+      "heard": "引數",
+      "expected": "參數",
+      "status": "confirmed",
+      "note": "簡轉繁（OpenCC s2twp）把「参数」轉成「引數」；已修 to_traditional，字幕為「参数」"
+    }
+  ],
+  "keywords": [
+    "手機專業模式",
+    "測光",
+    "ISO",
+    "曝光補償",
+    "快門",
+    "對焦",
+    "白平衡"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "開場：手機專業模式",
+      "note": "很多人不會用手機相機的專業模式，講者逐一說明每個參數。",
+      "keywords": [],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:07",
+      "title": "M：測光",
+      "note": "M＝測光，三種方式：矩陣（大面積平均，適合風光）、中央重點（適合人像風景）、點測光（小面積精準，適合舞台藝術照）。（講者主張，未查證）",
+      "keywords": [
+        "測光"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:30",
+      "title": "ISO：感光度",
+      "note": "感光度，指相機對光的敏感度。快門不變時，ISO 越高畫面越亮、畫質越差、噪點越多；越低越暗、畫質越好、噪點越少。（講者主張，未查證）",
+      "keywords": [
+        "ISO"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:47",
+      "title": "EV：曝光補償",
+      "note": "控制畫面整體明暗。左滑數值越小越暗（適合逆光剪影），右滑越大越亮（適合小清新）。（講者主張，未查證）",
+      "keywords": [
+        "曝光補償"
+      ],
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "01:01",
+      "title": "S：快門",
+      "note": "控制進光量。右滑數值越高進光越多，超過 1/10 稱慢門（車流光軌、星空、煙花、瀑布拉絲）；左滑越低進光越少，超過 1/1000 為高速快門（抓拍定格瞬間）。（講者主張，未查證）",
+      "keywords": [
+        "快門"
+      ],
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "01:27",
+      "title": "AF：對焦",
+      "note": "三種方式：AF-S 單次（適合靜物，推測）、AF-C 連續（適合運動跟拍）、MF 手動（左滑到底無限近適合特寫，右滑到底無限遠適合拍月亮）。（講者主張，未查證）",
+      "keywords": [
+        "對焦"
+      ],
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "01:51",
+      "title": "WB：白平衡",
+      "note": "即色溫，從左到右六種：自動、陰天、螢光燈、白熾燈、晴天、手動；手動模式左冷右暖，右滑越暖（燭光晚霞），左滑越冷（藍天大海）。（講者主張，未查證）",
+      "keywords": [
+        "白平衡"
+      ],
+      "frame": "slide_07.jpg"
+    },
+    {
+      "start": "02:21",
+      "kind": "outro",
+      "title": "結語",
+      "note": "記得關注，學習更多攝影知識。",
+      "keywords": [],
+      "frame": "slide_08.jpg"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "參數",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-08",
+    "fixes": 10,
+    "note": ""
+  }
+}

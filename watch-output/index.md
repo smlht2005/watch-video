@@ -5,15 +5,15 @@
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
 | 2026-11-07 | TikTok | 上週我讓 AI 連續跑了整整 27 個小時不間斷。Claude Code、Codex、Hermes Agent 三家公司同時推出了 /go... | 15:55 (955.0s) | whisper (groq) | [開啟](./AI/上週我讓-AI-連續跑了整整-27-個小時不間斷-Claude-Code-Cod_2026-11-07_TikTok__7673187275961912597/) |
-| 2026-10-28 | TikTok | A super simple Codex setup guide, no sign-up needed. Get it installed... | 03:29 (208.9s) | whisper (groq) | [開啟](./AI/A-super-simple-Codex-setup-guide-no-sign_2026-10-28_TikTok__7701528602084494610/) |
+| 2026-10-28 | TikTok | Codex 超簡單安裝教學：換成 DeepSeek 更省錢 | 03:29 (208.9s) | whisper (groq) | [開啟](./AI/Codex-超簡單安裝教學-換成-DeepSeek-更省錢_2026-10-28_TikTok__7701528602084494610/) |
 | 2026-10-28 | TikTok | 5個神級Skill，裝完Codex直接開掛！ | 02:01 (121.1s) | whisper (groq) | [開啟](./AI/5個神級Skill-裝完Codex直接開掛_2026-10-28_TikTok__7700787825901325575/) |
 | 2026-10-27 | Threads | AI 時代為什麼 Obsidian 反而更重要？ | 10 頁（完整） | 圖片文字（逐頁人工抄錄，非語音轉錄） | [開啟](./AI/AI時代為什麼Obsidian反而更重要_2026-10-27_Threads__De9qij5FKBy/) |
 | 2026-10-26 | TikTok | 分享一段Claude的技術主管的ai指令，讓AI進行深度思考 | 02:44 (164.4s) | whisper (groq) | [開啟](./AI/分享一段Claude的技術主管的ai指令-讓AI進行深度思考_2026-10-26_TikTok__7700971611037404430/) |
 | 2026-10-21 | Instagram | 新模型來了，你的提示詞有一半該刪了：7 個改法 | 02:52 (171.6s) | whisper (groq) | [開啟](./AI/新模型來了-你的提示詞有一半該刪了-7-個改法_2026-10-21_Instagram__DejZRx-gtMG/) |
 | 2026-10-19 | Facebook | 學了10遍還不會？ 可能從第1步就錯了 | 00:51 (50.6s) | whisper (groq) | [開啟](./AI/學了10遍還不會-可能從第1步就錯了_2026-10-19_Facebook__1461324902567196/) |
 | 2026-10-14 | YouTube | 為什麼整個 GitHub 都在瘋傳 REA？別人的程式碼，現在是你的了? | 08:27 (506.6s) | captions (zh, manual, original) | [開啟](./AI/為什麼整個-GitHub-都在瘋傳-REA-別人的程式碼-現在是你的了_2026-10-14_YouTube__nmzKH9t4Zos/) |
+| 2026-10-13 | Instagram | 本週 GitHub 熱門 AI 開源專案 Top 7 | 00:56 (56.4s) | whisper (groq) | [開啟](./AI/本週-GitHub-熱門-AI-開源專案-Top-7_2026-10-13_Instagram__DeJhY7PAMrR/) |
 | 2026-10-13 | YouTube | 免費製作 AI 影片：ComfyUI 接上 Claude（MCP） | 15:03 (903.3s) | whisper (groq) | [開啟](./AI/免費製作-AI-影片-ComfyUI-接上-Claude-MCP_2026-10-13_YouTube__fAWliYuOiuc/) |
-| 2026-10-13 | Instagram | Video by good_job_ai | 00:56 (56.4s) | whisper (groq) | [開啟](./AI/Video-by-good_job_ai_2026-10-13_Instagram__DeJhY7PAMrR/) |
 | 2026-10-12 | GoogleDrive | MiniMax H3 最開放模型！本地無限制，越獄解鎖更多玩法！想生成什麼就生成 | 09:17 (557.4s) | whisper (groq) | [開啟](./AI/MiniMax-H3-最開放模型-本地無限制-越獄解鎖更多玩法-想生成什麼就生成_2026-10-12_GoogleDrive__1EIhyh60imHgwatjkElA-8di38oYtiv0T/) |
 | 2026-10-12 | X | DeepLearning.AI × Neo4j：Agentic Knowledge Graph Construction（知識圖譜與 Google ADK 多代理） | 1:04:46 (3885.8s) | captions (en, manual, unknown) | [開啟](./AI/DeepLearning-AI-×-Neo4j-Agentic-Knowledg_2026-10-12_X__2108904705854411211/) |
 | 2026-10-11 | TikTok | 中國芯 黃仁勳最怕中國AI的事 DeepSeek剛剛做到了 | 05:29 (329.3s) | whisper (groq) | [開啟](./AI/中國芯-黃仁勳最怕中國AI的事-DeepSeek剛剛做到了_2026-10-11_TikTok__7686440557509545237/) |
@@ -21,17 +21,24 @@
 | 2026-10-11 | X | AYi - Scale 創始人，現在在 Meta 帶超級智慧實驗室的 Alexandr Wang，說了句很顛覆的話，他說現在是人類歷史上建十億美元公司... | 02:40 (160.2s) | captions (en, manual, unknown) | [開啟](./AI/AYi---Scale-創始人-現在在-Meta-帶超級智慧實驗室的-Alexa_2026-10-11_X__2109141804620619953/) |
 | 2026-10-11 | Facebook | AI逐字稿怎麼驗收不偷工_2小時免費體驗課 | 01:26 (86.4s) | whisper (groq) | [開啟](./AI/AI逐字稿怎麼驗收不偷工_2小時免費體驗課_2026-10-11_Facebook__1Er8dLDmTU/) |
 
-## AI／claude-code（7）
+## AI／claude-code（8）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-06 | Instagram | Claude Code 專案結構：10 個檔案與資料夾 | 1 頁（8 秒 Reel，畫面為一張靜態資訊圖，只有背景音樂、無口說） | 畫面文字（人工抄錄自影片畫面；Whisper 只產生無聲幻覺句，已捨棄） | [開啟](./AI/claude-code/Claude-Code-專案結構-10-個檔案與資料夾_2026-12-06_Instagram__DgPKEnABrFy/) |
 | 2026-11-22 | TikTok | 照著別人的爆款店，三步搭出你自己的 Shopify 店。 先說清楚：不是抄人家的 logo 和文案，是學人家怎麼讓客人下單。 Claude... | 01:14 (73.7s) | whisper (groq) | [開啟](./AI/claude-code/照著別人的爆款店-三步搭出你自己的-Shopify-店-先說清楚-不是抄人家的_2026-11-22_TikTok__7710796109655887122/) |
 | 2026-11-11 | TikTok | Claude 推出試算表與白板：Anthropic 六批工具一次看 | 02:13 (133.2s) | whisper (groq) | [開啟](./AI/claude-code/Claude-推出試算表與白板-Anthropic-六批工具一次看_2026-11-11_TikTok__7706784812530568468/) |
 | 2026-11-09 | Instagram | CodeGraph 讓 Claude Code 查程式碼地圖 | 00:53 (53.5s) | whisper (groq) | [開啟](./AI/claude-code/CodeGraph-讓-Claude-Code-查程式碼地圖_2026-11-09_Instagram__DfUMThQE3fc/) |
-| 2026-10-21 | Instagram | Video by jarrenpoh | 01:02 (62.1s) | whisper (groq) | [開啟](./AI/claude-code/Video-by-jarrenpoh_2026-10-21_Instagram__DddPhkuxDUo/) |
+| 2026-10-21 | Instagram | M3E Canvas：拖拉畫 App 畫面、一鍵轉成 prompt | 01:02 (62.1s) | whisper (groq) | [開啟](./AI/claude-code/M3E-Canvas-拖拉畫-App-畫面-一鍵轉成-prompt_2026-10-21_Instagram__DddPhkuxDUo/) |
 | 2026-10-21 | Instagram | GitHub 爆紅 4 個 AI Agent 工具 | 00:47 (47.4s) | whisper (groq) | [開啟](./AI/claude-code/GitHub-爆紅-4-個-AI-Agent-工具_2026-10-21_Instagram__DehA7RfTkaN/) |
-| 2026-10-11 | X | Ryan Carter - An Anthropic Engineer Just Revealed How Advanced Users Are Unlocking ... | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter---An-Anthropic-Engineer-Just_2026-10-11_X__2109089199014220129/) |
+| 2026-10-11 | X | Ryan Carter：Claude Code 的 token 與提示快取省錢術 | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter-Claude-Code-的-token-與提示快取省錢術_2026-10-11_X__2109089199014220129/) |
 | 2026-10-11 | Instagram | Claude 額度省用法：CLAUDE.md 模型分工 | 00:42 (42.1s) | whisper (groq) | [開啟](./AI/claude-code/Claude-額度省用法-CLAUDE-md-模型分工_2026-10-11_Instagram__DeUPXT1s44U/) |
+
+## AI／claude（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-14 | X | Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學） | 55:36 (3336.2s) | whisper (groq) | [開啟](./AI/claude/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914/) |
 
 ## AI／提示詞（1）
 
@@ -52,10 +59,12 @@
 |---|---|---|---|---|---|
 | 2026-11-19 | Facebook | 什麼是Harness | 07:57 (476.7s) | whisper (groq) | [開啟](./AI/harness-engineering/什麼是Harness_2026-11-19_Facebook__26612799381718386/) |
 
-## AI／Agent（1）
+## AI／Agent（3）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-14 | TikTok | 在家指揮16個AI員工，我的工作臺長這樣。基本不用鍵盤，動動嘴就幹活了。 | 07:19 (439.0s) | whisper (groq) | [開啟](./AI/Agent/在家指揮16個AI員工-我的工作臺長這樣-基本不用鍵盤-動動嘴就幹活了_2026-12-14_TikTok__7717928902324129031/) |
+| 2026-12-05 | X | 如何把 AI Agent 用到極致：七部分實戰指南（Greg Isenberg） | 11 章（X Article 全文，約 6,100 字英文、4 張圖） | X Article 全文（fxtwitter 公開介面擷取，非語音轉錄） | [開啟](./AI/Agent/如何把-AI-Agent-用到極致-七部分實戰指南-Greg-Isenberg_2026-12-05_X__2128546860163879229/) |
 | 2026-12-01 | Facebook | Paperclip：把 AI 代理當公司管的開源工具 | 01:21 (81.1s) | whisper (groq) | [開啟](./AI/Agent/Paperclip-把-AI-代理當公司管的開源工具_2026-12-01_Facebook__1b7HrnuEWC/) |
 
 ## AI／GrokBot（4）
@@ -98,11 +107,17 @@
 |---|---|---|---|---|---|
 | 2026-11-08 | GoogleDrive | 葉福財老師往生見聞記（師母分享）第二版 | 24:59 (1498.7s) | whisper (groq) | [開啟](./佛學/臨終關懷助念/葉福財老師往生見聞記-第二版_2026-11-08_GoogleDrive__1FCWMcKXHDJ1EYywLsmbhuZqQ5bLRBb1D/) |
 
+## 佛學／布施行善（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-13 | Facebook | 知因知果過幸福人生 on Reels | 01:36 (96.3s) | whisper (groq) | [開啟](./佛學/布施行善/知因知果過幸福人生-on-Reels_2026-12-13_Facebook__1Co8NVEfRc/) |
+
 ## 感應公案／佛水感應（1）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-12-05 | GoogleDrive | 1151205陽明山氣爆佛水感應.m4a | 36:29 (2188.9s) | whisper (groq) | [開啟](./感應公案/佛水感應/1151205陽明山氣爆佛水感應-m4a_2026-12-05_GoogleDrive__1jJJBQLwYltjFWU2rTk7RdTkp6IbGjJmW/) |
+| 2026-12-05 | GoogleDrive | 1151205陽明山氣爆佛水感應.m4a | 36:29 (2188.9s) | whisper (groq)；錄音為台灣口音敘述，誤聽多，人名與部分語句為依語意推測（見校正記錄） | [開啟](./感應公案/佛水感應/1151205陽明山氣爆佛水感應-m4a_2026-12-05_GoogleDrive__1jJJBQLwYltjFWU2rTk7RdTkp6IbGjJmW/) |
 
 ## 商業理財（4）
 
@@ -200,12 +215,35 @@
 |---|---|---|---|---|---|
 | 2026-11-24 | TikTok | 買入的票跌得越狠，反而賺得越多 | 05:26 (325.9s) | whisper (groq) | [開啟](./投資理財/解套/買入的票跌得越狠-反而賺得越多_2026-11-24_TikTok__7698655526284004616/) |
 
-## 身心生活（10）
+## 投資理財／空倉（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-07 | TikTok | 空倉等股災：什麼時候不做，比什麼時候做更值得研究 | 03:26 (206.2s) | whisper (groq) | [開啟](./投資理財/空倉/空倉等股災-什麼時候不做-比什麼時候做更值得研究_2026-12-07_TikTok__7712295080278674694/) |
+
+## 投資理財／買賣點（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-06 | TikTok | 什麼叫「一個買點、兩個壓力」？張震教你怎麼看 | 03:10 (190.0s) | whisper (groq) | [開啟](./投資理財/買賣點/什麼叫-一個買點-兩個壓力-張震教你怎麼看_2026-12-06_TikTok__7714552850965220615/) |
+
+## 投資理財／風險收益（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-14 | X | 投資組合理論：風險、收益與資產配置課程（錦鯉同學轉載） | 1:13:51 (4430.7s) | whisper (groq) | [開啟](./投資理財/風險收益/投資組合理論-風險-收益與資產配置課程-錦鯉同學轉載_2026-12-14_X__2131999559194923075/) |
+
+## 投資理財／週線（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-16 | TikTok | 真正安全的買點不在日線而在周線 | 03:44 (223.9s) | whisper (groq) | [開啟](./投資理財/週線/真正安全的買點不在日線而在周線_2026-12-16_TikTok__7719033564091714822/) |
+
+## 身心生活（9）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
 | 2026-11-11 | Facebook | 每天十分鐘寫下五件事讓自己進步 | 01:30 (89.8s) | whisper (groq) | [開啟](./身心生活/每天十分鐘寫下五件事讓自己進步_2026-11-11_Facebook__1K5oJdZBoZ/) |
-| 2026-11-03 | Facebook | Padmasana is not painful if you do this way | 02:49 (169.4s) | whisper (groq) | [開啟](./身心生活/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy/) |
 | 2026-10-25 | Facebook | 越活越順的人，每天都在用的8個正向暗示！ | 00:15 (15.0s) | whisper (groq) | [開啟](./身心生活/越活越順的人-每天都在用的8個正向暗示_2026-10-25_Facebook__1172561908430922/) |
 | 2026-10-21 | Web | Threads 讀書上癮的秘訣 | 03:10 (189.6s) | whisper (groq) | [開啟](./身心生活/Threads-讀書上癮的秘訣_2026-10-21_Web__Det4Ya3EyqQ/) |
 | 2026-10-20 | Instagram | 目標加期限加計畫加紀律（Jacob Yapping） | 00:31 (31.1s) | whisper (groq) | [開啟](./身心生活/目標加期限加計畫加紀律-Jacob-Yapping_2026-10-20_Instagram__DefvELKztAm/) |
@@ -213,39 +251,56 @@
 | 2026-10-19 | Facebook | 斷捨離2.0：重新定義什麼叫必要 | 08:08 (488.1s) | whisper (groq) | [開啟](./身心生活/斷捨離2-0-重新定義什麼叫必要_2026-10-19_Facebook__1KHcSPuXRR/) |
 | 2026-10-18 | TikTok | 負債兩千萬到心想事成：完成式話術與謝謝 | 05:11 (310.5s) | whisper (groq) | [開啟](./身心生活/負債兩千萬到心想事成-完成式話術與謝謝_2026-10-18_TikTok__7696050866951867655/) |
 | 2026-10-17 | TikTok | 22歲谷愛凌大腦強大的秘密！ 頂級強者都在練的「元認知」思維，教你拿回人生掌控權 | 01:26 (85.5s) | whisper (groq) | [開啟](./身心生活/22歲谷愛凌大腦強大的秘密-頂級強者都在練的-元認知-思維-教你拿回人生掌控權_2026-10-17_TikTok__7697214960836873479/) |
-| 2026-10-13 | Instagram | Video by huanhuantang9 | 03:26 (206.1s) | whisper (groq) | [開啟](./身心生活/Video-by-huanhuantang9_2026-10-13_Instagram__DeEla5bGo_q/) |
+| 2026-10-13 | Instagram | 表達不是天賦是技能：每天三個出聲練習 | 03:26 (206.1s) | whisper (groq) | [開啟](./身心生活/表達不是天賦是技能-每天三個出聲練習_2026-10-13_Instagram__DeEla5bGo_q/) |
 
-## 養生健身／伸展肌力（2）
+## 養生健身／伸展肌力（5）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-09 | Instagram | 抵抗歲月的瑜伽雙角式：6 個倒置變化（自擬） | 00:29 (28.9s) | whisper (groq) | [開啟](./養生健身/伸展肌力/抵抗歲月的瑜伽雙角式-6-個倒置變化-自擬_2026-12-09_Instagram__DgJ2M1PS0m0/) |
+| 2026-12-08 | Facebook | 最偉大的伸展：細節練對才有用 | 00:42 (42.4s) | whisper (groq) | [開啟](./養生健身/伸展肌力/最偉大的伸展-細節練對才有用_2026-12-08_Facebook__1HDbFtLZA6/) |
+| 2026-12-05 | Facebook | 樓梯單腳剎車訓練：下山腿不抖（東卯山） | 01:41 (101.4s) | whisper (groq) | [開啟](./養生健身/伸展肌力/樓梯單腳剎車訓練-下山腿不抖-東卯山_2026-12-05_Facebook__1A35KhRvns/) |
 | 2026-12-02 | Facebook | 椅子深蹲：往後坐、肚子出力站起來 | 00:29 (29.1s) | whisper (groq) | [開啟](./養生健身/伸展肌力/椅子深蹲-往後坐-肚子出力站起來_2026-12-02_Facebook__1AGZ3ajXbi/) |
 | 2026-12-02 | Facebook | 三個動作鍛鍊腰臀腿 | 00:19 (18.7s) | whisper (groq) | [開啟](./養生健身/伸展肌力/三個動作鍛鍊腰臀腿_2026-12-02_Facebook__1FCJzeevL1/) |
 
-## 養生健身／瑜伽（1）
+## 養生健身／瑜伽（3）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-11-03 | Facebook | Padmasana is not painful if you do this way | 02:49 (169.4s) | whisper (groq) | [開啟](./養生健身/瑜伽/Padmasana-is-not-painful-if-you-do-this_2026-11-03_Facebook__19wM8h9Hdy/) |
+| 2026-12-05 | Facebook | 蓮花坐的正確進入方式：保護膝蓋（自擬） | 01:11 (70.7s) | whisper (groq) | [開啟](./養生健身/瑜伽/蓮花坐的正確進入方式-保護膝蓋-自擬_2026-12-05_Facebook__19zerrVc4Z/) |
+| 2026-12-05 | Facebook | 不傷膝蓋的盤蓮花，秘訣原來是這個 | 01:46 (105.8s) | whisper (groq) | [開啟](./養生健身/瑜伽/不傷膝蓋的盤蓮花-秘訣原來是這個_2026-12-05_Facebook__1AHhRH1bvX/) |
+| 2026-11-03 | Facebook | 蓮花坐不痛的做法 | 02:49 (169.4s) | whisper (groq) | [開啟](./養生健身/瑜伽/蓮花坐不痛的做法_2026-11-03_Facebook__19wM8h9Hdy/) |
 
-## 養生健身／呼吸（1）
+## 養生健身／呼吸（2）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-13 | Facebook | 破解呼吸的長壽密碼 2：三個呼吸技巧 | 04:19 (258.6s) | whisper (groq) | [開啟](./養生健身/呼吸/破解呼吸的長壽密碼-2-三個呼吸技巧_2026-12-13_Facebook__1Ex6QQy6tQ/) |
 | 2026-10-19 | Facebook | 養生功法 呼吸五步法 | 07:56 (475.7s) | whisper (groq) | [開啟](./養生健身/呼吸/養生功法-呼吸五步法_2026-10-19_Facebook__1DDHANhGtp/) |
 
-## 養生健身／登山（1）
+## 養生健身／登山（3）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-05 | Facebook | 登山杖上臺階五步技巧：握法、落點、節奏 | 01:51 (111.0s) | whisper (groq) | [開啟](./養生健身/登山/登山杖上臺階五步技巧-握法-落點-節奏_2026-12-05_Facebook__19ac8FRPJT/) |
+| 2026-12-05 | Facebook | 登山不粗腿：全腳掌踩穩，臀腿發力 | 00:34 (34.2s) | whisper (groq) | [開啟](./養生健身/登山/登山不粗腿-全腳掌踩穩-臀腿發力_2026-12-05_Facebook__1CR5tS8Fof/) |
 | 2026-12-02 | Facebook | 爬坡省力4招：發力、休息步、登山杖、呼吸 | 01:29 (89.1s) | whisper (groq) | [開啟](./養生健身/登山/爬坡省力4招-發力-休息步-登山杖-呼吸_2026-12-02_Facebook__1JtpsLU7b4/) |
 
 ## 游泳／自由式（2）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-11-05 | TikTok | Сохраняйте и пробуйте новое упражнение для развития 2х ударного кроля... | 00:16 (15.9s) | whisper (groq) | [開啟](./游泳/自由式/Сохраняйте-и-пробуйте-новое-упражнение-д_2026-11-05_TikTok__7695091310620871969/) |
-| 2026-11-05 | TikTok | Kĩ thuật bơi sải nhẹ nhàng như đi bộ | 00:13 (12.5s) | whisper (groq) | [開啟](./游泳/自由式/Kĩ-thuật-bơi-sải-nhẹ-nhàng-như-đi-bộ_2026-11-05_TikTok__7702446650920488210/) |
+| 2026-11-05 | TikTok | 收藏並試試：發展 2 beat 自由式的新練習 | 00:16 (15.9s) | whisper (groq) | [開啟](./游泳/自由式/收藏並試試-發展-2-beat-自由式的新練習_2026-11-05_TikTok__7695091310620871969/) |
+| 2026-11-05 | TikTok | 像走路一樣輕鬆的 2 beat 自由式 | 00:13 (12.5s) | whisper (groq) | [開啟](./游泳/自由式/像走路一樣輕鬆的-2-beat-自由式_2026-11-05_TikTok__7702446650920488210/) |
+
+## 攝影拍照（4）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-11 | Facebook | 手機專業模式拍出單反感：六個參數用法 | 02:34 (153.7s) | whisper (groq) | [開啟](./攝影拍照/手機專業模式拍出單反感-六個參數用法_2026-12-11_Facebook__1QLagCuRRw/) |
+| 2026-12-08 | Facebook | 手機專業模式怎麼用：六個參數一次看懂 | 02:24 (144.3s) | whisper (groq) | [開啟](./攝影拍照/手機專業模式怎麼用-六個參數一次看懂_2026-12-08_Facebook__1FWwHuy4dn/) |
+| 2026-12-07 | Facebook | 手機專業模式拍逆光人像：長焦、ISO、快門、白平衡設定 | 00:31 (30.6s) | whisper (groq) | [開啟](./攝影拍照/手機專業模式拍逆光人像-長焦-ISO-快門-白平衡設定_2026-12-07_Facebook__19ntwtBkpP/) |
+| 2026-12-06 | Facebook | 馬丁攝影班外拍：杉林溪 iPhone 人像景深教學 | 02:19 (138.7s) | whisper (groq) | [開啟](./攝影拍照/馬丁攝影班外拍-杉林溪-iPhone-人像景深教學_2026-12-06_Facebook__1ExxGBRSHX/) |
 
 ## 電子（1）
 
@@ -253,9 +308,8 @@
 |---|---|---|---|---|---|
 | 2026-10-11 | Facebook | 想要學好電路板一定搞透電流電壓電阻 | 05:29 (329.2s) | whisper (groq) | [開啟](./電子/想要學好電路板一定搞透電流電壓電阻_2026-10-11_Facebook__1DsGxovjKk/) |
 
-## 雲端（2）
+## 雲端（1）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
-| 2026-10-11 | Drive | videoplayback (2).mp4 | 07:55 (475.2s) | whisper (groq) | [開啟](./雲端/videoplayback-2-mp4_2026-10-11_Drive__view/) |
-| 2026-10-11 | YouTube | Kind Tutorial: Kubernetes in Docker - Complete Beginner's Guide to Local K8s Clusters | 07:55 (475.0s) | captions (en, automatic, original) | [開啟](./雲端/Kind-Tutorial-Kubernetes-in-Docker---Com_2026-10-11_YouTube__N4kwKtdcDWA/) |
+| 2026-10-11 | YouTube | KIND 教學：在 Docker 建立本機 Kubernetes 叢集 | 07:55 (475.0s) | whisper (groq)（Drive 副本）；YouTube 自動字幕另存 transcript.captions.md | [開啟](./雲端/KIND-教學-在-Docker-建立本機-Kubernetes-叢集_2026-10-11_YouTube__N4kwKtdcDWA/) |

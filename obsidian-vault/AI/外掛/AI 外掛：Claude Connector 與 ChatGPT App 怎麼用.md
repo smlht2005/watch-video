@@ -76,7 +76,7 @@ related:
 
 **標籤：** #Settings #Customize #Discover
 
-要怎麼設定呢？Claude這邊你可以點這個左下角的Settings，找到Customize，點進去找到Connectors，它會顯示出來的是你已經有連的Connectors，你要再點選Discover就可以看到一個外掛目錄，右邊還有Filter可以篩選外掛的型別，想要連哪一個直接點進去就好，跳出來的畫面按授權就OK啦。
+要怎麼設定呢？Claude這邊你可以點這個左下角的Settings，找到Customize，點進去找到Connectors，它會顯示出來的是你已經有連的Connectors，你要再點選Discover就可以看到一個外掛目錄，右邊還有Filter可以篩選外掛的類型，想要連哪一個直接點進去就好，跳出來的畫面按授權就OK啦。
 
 ### 主題 3：ChatGPT 怎麼設定外掛（00:42–01:00）
 

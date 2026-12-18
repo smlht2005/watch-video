@@ -81,8 +81,14 @@ python3 scripts/obsidian_export.py <資料夾> --vault <你的 vault>       # �
 - 傳輸：匯出的 `obsidian-vault/` 會 commit；使用者在本機 `git pull`，用 Obsidian「Open folder as vault」開啟。雲端 session 碰不到本機 vault，所以 `--vault` 只在本機執行時用。
 - 回覆使用者時列出匯出警告（候選未匯出、引文找不到、連結缺關係）。
 
-## 圖文貼文（輪播圖，非影片）
+## 圖文貼文與文章（非影片）
 
+- **共用流程（2026-12 起）**：`watch_archive.py` 先判斷網址是不是圖文貼文；是就由平台抓取器（`scripts/x_fetch.py`、`scripts/threads_fetch.py`）回傳共用的 PostInfo，交給 `scripts/post_fetch.py` 的 `scaffold` 建好骨架（`meta.json`、`frames/slide_NN.jpg`、`frames.json`、`transcript.md`、`summary.md`、`supplement.md`）並建報告；貼文有影片時回到 yt-dlp 影片流程。骨架只產 `slides` 的標題；note、中譯、摘要、導圖、知識點仍由 Claude 寫（不用 OCR、不用翻譯 API）。
+- **兩種 `media_type`**：`article`（X Article、純文字推文）一個章節＝一段，`header-two` 開新章，第一個標題前的文字是「前言」；原文每段一行進 `transcript.md`，時間碼＝段落順序（第 k 段在第 k 秒），引言（blockquote）與清單每行加「• 」，`---` 寫「（檔頭分隔線）」；章節第一張圖當該章截圖，第一章沒圖才用封面；報告標題「章節 N：…」、表頭「章節數」，知識點出處寫「第 N 章」。`carousel`（帶圖推文、Threads）一頁＝一段，推文文字放第 1 頁，出處寫「第 N 頁」。
+- **X**：用 fxtwitter 公開介面（`api.fxtwitter.com/<帳號>/status/<ID>`），不登入、不讀 cookies。你貼的推文只是引用別則（導流推文）而內容在被引用那則時，改歸檔被引用那則：資料夾 ID 用內容所在的推文，導流推文 ID 存 `meta.json.share_ids`、本文存 `supplement.md`；同一篇再被別的推文引用時 `share_ids` 累加、不重建。錯誤分三種：`network`（稍後再試）、`gone`（刪文／私人／404）、`changed`（介面改版或不是推文網址）；失敗時請使用者貼原文或上傳圖片，走下方手動流程。
+- **重跑**：只更新來源欄位（網址、作者、章節數、`post_stats`、`share_ids`），手寫檔與 `slides` 不動；原文跟上次不同（`source_hash`）會印 WARNING，請比對後手動更新。
+- 外語文章照常寫 `transcript.zh.md`，每行對照原文時間碼；報告的中譯也逐段排版。標題外語時歸檔加 `--title "中文標題"`，原標題自動存 `original_title`。
+- **影片其實是一張圖**（2026-12 起）：沒有口說（逐字稿空白或只有 Whisper 無聲幻覺句，如「Thank you for watching.」「請不吝點贊訂閱…」）且截圖都是同一個畫面的影片（例：配背景音樂的資訊圖 Reel），`watch_archive.py` 結尾會印 `HINT:`。照著改成 1 頁 `carousel`：從影片取原始解析度畫面存成 `frames/slide_01.jpg`、改寫 `frames.json`，畫面文字逐行抄進 `transcript.md`（外語另寫 `transcript.zh.md`），幻覺句記進 `known_asr_errors` 後刪除，`duration` 寫「1 頁（N 秒影片，畫面靜態…）」，貼文說明放 `supplement.md`。改完不要再重跑 `watch_archive.py`（會改回影片格式並覆蓋手寫內容）。範例：`AI/claude-code` 的 Claude Code 專案結構（IG DgPKEnABrFy）。
 - **Threads 貼文自動歸檔**：`/watch-archive <Threads 貼文或分享連結>` 會自動取得貼文本文（存進 `supplement.md`）與全部頁面圖（`frames/slide_NN.jpg`），建好 `carousel` 骨架（`scripts/threads_fetch.py`）。貼文是影片時自動走原本的影片流程；抓取失敗（網路／頁面改版或需登入／沒有圖片）會印警告，此時請使用者上傳圖片，照下方手動流程。
 - 取圖原理：主頁 HTML 只有 `og:image`（第 1 張）與 `og:description`（本文）；`<貼文網址>/embed` 含全部頁面圖（只收 Meta CDN 的 https 圖，第一個 `t51.2885-19` 是頭像會略過）。不要只看主頁就說缺頁（2026-10-27 教訓：曾因此誤報第 9–10 頁無法取得）。只讀公開頁，不用 cookies。
 - **之後仍由 Claude 做**：看圖逐頁抄錄到 `transcript.md`（每行 `[00:0N] 文字`，圖上筆誤照抄並在摘要註明）、寫 `meta.json` 的 `slides`（title／note／keywords）、`summary.md`、`mindmap.md`，再 `build_report.py`、4e／4f、5b。

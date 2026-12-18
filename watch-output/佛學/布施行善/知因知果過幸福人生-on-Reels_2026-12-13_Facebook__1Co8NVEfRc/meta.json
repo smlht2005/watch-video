@@ -1,0 +1,146 @@
+{
+  "url": "https://www.facebook.com/share/v/1Co8NVEfRc/",
+  "platform": "Facebook",
+  "video_id": "1Co8NVEfRc",
+  "title": "知因知果過幸福人生 on Reels",
+  "title_raw": "21K views · 821 reactions | 知因知果過幸福人生 on Reels",
+  "title_override": "",
+  "original_title": "",
+  "category": "佛學/布施行善",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "雪公、李炳南、台中蓮社、淨土安心法門、梵行、十迴向、觀無量壽佛經、韋提希、阿闍世王、目連尊者、善導大師、觀經四帖疏、知禮大師、妙宗鈔、印光大師、至誠心、迴向發願心、欣厭、阿賴耶識、散善義、敦倫盡分、蕅益大師、斌宗法師、葛繁、依正二報、輕慢厭捨、輕賤厭捨、雜毒善、事同蛇蠍"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "pure-land"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "知因知果過幸福人生",
+  "duration": "01:36 (96.3s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-13",
+  "last_updated": "2026-12-13",
+  "known_asr_errors": [
+    {
+      "time": "全片",
+      "heard": "Whisper 逐字稿多處聽錯或漏字（如「建出來」「演就很殊勝」「隻要五趴」「每隔夜」「五位師」「周嘉英」）",
+      "expected": "依畫面燒入字幕逐句重寫（簡轉繁）：捐出來／緣就很殊勝／只要5%／每個月／財施、法施、無畏施／公司員工300人",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:02–01:35；時間沿用 Whisper"
+    },
+    {
+      "time": "00:45",
+      "heard": "（Whisper 漏）",
+      "expected": "袁了凡先生是",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:45；後半句字幕被截斷，未呈現"
+    },
+    {
+      "time": "00:30",
+      "heard": "阿你財富從不失來的",
+      "expected": "你財富從布施來的嗎",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:30"
+    },
+    {
+      "time": "01:11",
+      "heard": "郭博士",
+      "expected": "郭博士",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 01:11；人物身分影片未說明"
+    },
+    {
+      "time": "01:33",
+      "heard": "前世修德",
+      "expected": "前世修德",
+      "status": "suspected",
+      "note": "推測：Whisper 在結尾聽到，畫面字幕只到「就不羨慕別人做官發財」，待確認"
+    }
+  ],
+  "keywords": [
+    "布施",
+    "行善",
+    "因果",
+    "福德",
+    "袁了凡",
+    "三千善",
+    "財施法施無畏施",
+    "5%捐善"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "frame_0005.jpg",
+      "title": "薪水的5%捐出來做善事",
+      "note": "講者說他告訴已就業的孩子，薪水的5%一定要捐出來做善事，才可以享受這份薪水；孩子事業順利，他認為是善念牽動、智慧引導，因在前、緣就殊勝（講者主張，未查證）。",
+      "keywords": [
+        "布施",
+        "5%",
+        "因緣"
+      ]
+    },
+    {
+      "start": "00:27",
+      "frame": "frame_0023.jpg",
+      "title": "教子女懂得布施：每月5%",
+      "note": "講者說財富是從布施來的，要教子女布施。他舉例月入1萬台幣，5%是500塊，不多，但要每個月都布施、行善，不是一年一次（講者主張，未查證）。",
+      "keywords": [
+        "布施",
+        "每月",
+        "500元"
+      ]
+    },
+    {
+      "start": "00:45",
+      "frame": "frame_0036.jpg",
+      "title": "袁了凡：每天行善，一天至少十善",
+      "note": "講者提到袁了凡先生的三千善、一萬善，說一個月才行一善力道太弱；每天行一善，說好話、幫助人、把擋路的東西推開都算一善，一天最少可以十善（講者主張，未查證）。",
+      "keywords": [
+        "袁了凡",
+        "三千善",
+        "每天行善"
+      ]
+    },
+    {
+      "start": "01:03",
+      "frame": "frame_0047.jpg",
+      "title": "把善法帶給員工與客戶",
+      "note": "講者說公司有300名員工，一句話大家都做，就是300善；郭博士對客戶講一個善法，10個客戶就是十善，積累很快（講者主張，未查證）。",
+      "keywords": [
+        "員工",
+        "客戶",
+        "善法"
+      ]
+    },
+    {
+      "start": "01:19",
+      "frame": "frame_0059.jpg",
+      "title": "結語：財施法施無畏施，不羨慕做官發財",
+      "note": "財施、法施、無畏施每天有機會就做；不必擺面孔、對人不客氣；明白道理就不羨慕別人做官發財，結尾提到前世修德（最後一句待確認）。",
+      "keywords": [
+        "三施",
+        "前世修德"
+      ]
+    }
+  ],
+  "video_type": "lecture",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-13",
+    "fixes": 40,
+    "note": ""
+  }
+}

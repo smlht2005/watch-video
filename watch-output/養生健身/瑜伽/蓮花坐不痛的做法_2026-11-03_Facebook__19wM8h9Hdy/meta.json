@@ -1,0 +1,145 @@
+{
+  "url": "https://www.facebook.com/share/v/19wM8h9Hdy/",
+  "platform": "Facebook",
+  "video_id": "19wM8h9Hdy",
+  "title": "蓮花坐不痛的做法",
+  "title_raw": "164K views · 2.5K reactions | Padmasana is not painful if you do this way | Prashant Jakhmola",
+  "title_override": "蓮花坐不痛的做法",
+  "category": "養生健身/瑜伽",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "en",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": true,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "Prashant Jakhmola",
+  "duration": "02:49 (169.4s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-11-03",
+  "last_updated": "2026-11-03",
+  "known_asr_errors": [
+    {
+      "time": "00:26",
+      "heard": "the here joint",
+      "expected": "推測為 hip joint（髖關節）",
+      "status": "suspected"
+    },
+    {
+      "time": "02:13",
+      "heard": "In step come the other leg",
+      "expected": "推測為「Next step, come to the other leg」；02:13 後逐字稿片段化，中譯依上下文整理（推測）",
+      "status": "suspected"
+    }
+  ],
+  "keywords": [
+    "蓮花坐",
+    "Padmasana",
+    "瑜伽",
+    "髖關節",
+    "膝蓋保護",
+    "蝴蝶式",
+    "髖內旋",
+    "運動傷害預防"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "蓮花坐不痛：膝蓋是屈戌關節，動作來自髖",
+      "note": "講者說明如何做到蓮花坐而不痛、避免受傷：膝蓋是屈戌（鉸鏈）關節，只能彎曲與伸直；蓮花坐看起來像扭轉、把腿抬起來，其實那不是膝蓋的動作，而是直接來自髖關節（講者主張，未查證）。",
+      "keywords": [
+        "蓮花坐",
+        "屈戌關節",
+        "髖關節"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:39",
+      "title": "單側抱腿推伸：先確認膝蓋不扭轉",
+      "note": "先把腿彎起來、確認膝蓋沒有扭轉，整條腿連同彎曲處用力抓住，往前推，讓髖部伸展更多，為蓮花坐做準備。",
+      "cues": {
+        "起始姿勢": "坐姿，一腿彎曲、雙手抓住該腿（依畫面）",
+        "動作要領": "先彎曲並確認膝蓋沒有扭轉；整條腿連同彎曲處用力抓住這一側；往前推，讓髖部伸展更多",
+        "呼吸": "停留時輕柔地呼吸，感受伸展（影片所述）",
+        "次數・秒數・組數": "至少停留 5～10 次呼吸；組數影片未說明",
+        "注意事項・常見錯誤": "膝蓋不可扭轉（講者：先確認）；蓮花坐會對下背、特別是薦骨造成很大壓力，這個扭轉讓髖與臀肌先做好準備（講者主張，未查證）",
+        "目標部位": "髖部、臀肌（講者主張，未查證）"
+      },
+      "keywords": [
+        "抱腿",
+        "髖伸展"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "01:11",
+      "title": "換邊：抱腿放到另一側，髖放下再扭轉",
+      "note": "換另一側，同樣先彎曲、確認沒有扭轉，把整條腿抱起放到另一側、抓住再扭轉；扭轉時不要只是把髖部抬起來，要先讓髖部放下。能放得下去，代表鼠蹊要有不錯的柔軟度。",
+      "cues": {
+        "起始姿勢": "換另一側，坐姿，一腿彎曲（依畫面）",
+        "動作要領": "先彎曲、確認沒有扭轉 → 把整條腿抱起放到另一側、抓住 → 單純扭轉；扭轉時髖部放下，不要只把髖抬起來；第一步先單純旋轉、放下",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "錯誤：只把髖部抬起來；要能放下去需要鼠蹊（腹股溝）有不錯的柔軟度",
+        "目標部位": "後側臀肌（講者主張，未查證）；鼠蹊柔軟度"
+      },
+      "keywords": [
+        "換邊",
+        "扭轉"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "01:47",
+      "title": "蝴蝶式準備與兩種進入蓮花坐的方式",
+      "note": "講者說做蓮花坐之前，蝴蝶式非常、非常重要；進入蓮花坐有兩種方式：第一種旋轉、彎曲，第二種完全彎曲放下，再稍微把腳拉近，看中間的空隙。",
+      "cues": {
+        "起始姿勢": "坐姿雙腳腳掌相對（蝴蝶式，依畫面）",
+        "動作要領": "蝴蝶式作為準備；進入蓮花坐的兩種方式：① 旋轉、彎曲 ② 完全彎曲放下，再稍微把腳拉近，看中間的空隙",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "畫面標籤疑為「Butterfly pose - 50 movements」（被裁切，推測）；口述未說明",
+        "注意事項・常見錯誤": "蓮花坐前蝴蝶式非常重要（講者主張，未查證）",
+        "目標部位": "鼠蹊（腹股溝）、髖（講者主張，未查證）"
+      },
+      "keywords": [
+        "蝴蝶式"
+      ],
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "02:13",
+      "title": "安全抬腿：換另一條腿、髖內旋",
+      "note": "換另一條腿，要把這隻腳放到另一條腿上面時會產生一點扭轉；講者示範較安全的做法：先壓住，把整條腿從下方抬起，做髖臼（球窩關節）的內旋，來回擺動幾次後放下。此段逐字稿片段化，02:22 起的細節為推測。",
+      "cues": {
+        "起始姿勢": "坐姿，換另一條腿（依畫面）",
+        "動作要領": "先壓住 → 把整條腿從下方抬起 → 做髖關節（髖臼）內旋、來回擺動幾次，帶動整個髖部 → 放下（02:22 起為推測）",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "來回擺動「幾次」，確切次數影片未說明",
+        "注意事項・常見錯誤": "把腳放到另一條腿上會產生一點扭轉，要用內旋的安全做法（講者主張，未查證）",
+        "目標部位": "髖關節（髖臼）"
+      },
+      "keywords": [
+        "髖內旋",
+        "安全"
+      ],
+      "frame": "slide_05.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "original_title": "Padmasana is not painful if you do this way"
+}

@@ -1,0 +1,502 @@
+[
+  {
+    "file": "frame_0001.jpg",
+    "t": "00:00",
+    "reason": "first-frame"
+  },
+  {
+    "file": "frame_0003.jpg",
+    "t": "00:12",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0006.jpg",
+    "t": "00:24",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0008.jpg",
+    "t": "00:31",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0011.jpg",
+    "t": "00:32",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0013.jpg",
+    "t": "00:32",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0016.jpg",
+    "t": "00:39",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0018.jpg",
+    "t": "00:46",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0021.jpg",
+    "t": "00:47",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0023.jpg",
+    "t": "00:48",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0026.jpg",
+    "t": "00:48",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0028.jpg",
+    "t": "00:49",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0031.jpg",
+    "t": "00:53",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0033.jpg",
+    "t": "00:54",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0036.jpg",
+    "t": "00:59",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0038.jpg",
+    "t": "01:03",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0041.jpg",
+    "t": "01:10",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0043.jpg",
+    "t": "01:24",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0046.jpg",
+    "t": "01:47",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0048.jpg",
+    "t": "02:04",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0051.jpg",
+    "t": "03:23",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0053.jpg",
+    "t": "03:55",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0056.jpg",
+    "t": "05:07",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0058.jpg",
+    "t": "05:37",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0061.jpg",
+    "t": "07:54",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0063.jpg",
+    "t": "08:21",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0066.jpg",
+    "t": "09:13",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0068.jpg",
+    "t": "09:23",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0071.jpg",
+    "t": "09:48",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0073.jpg",
+    "t": "10:39",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0076.jpg",
+    "t": "11:48",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0078.jpg",
+    "t": "11:58",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0081.jpg",
+    "t": "12:02",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0083.jpg",
+    "t": "12:07",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0085.jpg",
+    "t": "12:15",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0088.jpg",
+    "t": "14:13",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0090.jpg",
+    "t": "14:37",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0093.jpg",
+    "t": "15:11",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0095.jpg",
+    "t": "16:02",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0098.jpg",
+    "t": "17:14",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0100.jpg",
+    "t": "19:07",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0103.jpg",
+    "t": "19:34",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0105.jpg",
+    "t": "19:42",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0108.jpg",
+    "t": "20:45",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0110.jpg",
+    "t": "21:01",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0113.jpg",
+    "t": "22:38",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0115.jpg",
+    "t": "22:52",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0118.jpg",
+    "t": "23:21",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0120.jpg",
+    "t": "24:23",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0123.jpg",
+    "t": "24:56",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0125.jpg",
+    "t": "26:37",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0128.jpg",
+    "t": "27:00",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0130.jpg",
+    "t": "27:39",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0133.jpg",
+    "t": "28:12",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0135.jpg",
+    "t": "28:17",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0138.jpg",
+    "t": "29:15",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0140.jpg",
+    "t": "30:16",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0143.jpg",
+    "t": "30:56",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0145.jpg",
+    "t": "31:15",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0148.jpg",
+    "t": "31:49",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0150.jpg",
+    "t": "32:48",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0153.jpg",
+    "t": "33:37",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0155.jpg",
+    "t": "33:52",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0158.jpg",
+    "t": "34:14",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0160.jpg",
+    "t": "34:24",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0163.jpg",
+    "t": "36:02",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0165.jpg",
+    "t": "36:40",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0167.jpg",
+    "t": "36:55",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0170.jpg",
+    "t": "37:20",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0172.jpg",
+    "t": "37:40",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0175.jpg",
+    "t": "38:03",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0177.jpg",
+    "t": "38:24",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0180.jpg",
+    "t": "39:00",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0182.jpg",
+    "t": "39:18",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0185.jpg",
+    "t": "39:42",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0187.jpg",
+    "t": "40:04",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0190.jpg",
+    "t": "41:29",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0192.jpg",
+    "t": "41:45",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0195.jpg",
+    "t": "43:25",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0197.jpg",
+    "t": "43:50",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0200.jpg",
+    "t": "44:30",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0202.jpg",
+    "t": "44:46",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0205.jpg",
+    "t": "45:22",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0207.jpg",
+    "t": "45:48",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0210.jpg",
+    "t": "46:11",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0212.jpg",
+    "t": "46:26",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0215.jpg",
+    "t": "47:22",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0217.jpg",
+    "t": "47:38",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0220.jpg",
+    "t": "49:03",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0222.jpg",
+    "t": "49:27",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0225.jpg",
+    "t": "49:52",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0227.jpg",
+    "t": "50:05",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0230.jpg",
+    "t": "51:08",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0232.jpg",
+    "t": "51:20",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0235.jpg",
+    "t": "52:40",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0237.jpg",
+    "t": "52:55",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0240.jpg",
+    "t": "54:30",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0242.jpg",
+    "t": "54:38",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0245.jpg",
+    "t": "55:01",
+    "reason": "scene-change"
+  },
+  {
+    "file": "frame_0247.jpg",
+    "t": "55:09",
+    "reason": "scene-change"
+  }
+]

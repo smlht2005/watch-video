@@ -7,13 +7,12 @@ What Threads exposes without a login (verified 2026-10-27):
 A /share/<code>/ link redirects to the post url. Only public pages are read: no cookies, no login; a private or
 login-walled post fails with a clear message and the caller falls back to "upload the images yourself".
 
-scaffold() writes the skeleton the video pipeline expects (meta.json with media_type "carousel", frames.json, frames/,
+scaffold() (shared: post_fetch.scaffold) writes the skeleton the video pipeline expects (meta.json with media_type "carousel", frames.json, frames/,
 transcript.md / summary.md placeholders, supplement.md holding the caption). The page text is still transcribed by
 Claude from the images (step 4); nothing here reads text out of the pictures.
 
 Usage (normally called by watch_archive.py): python3 scripts/threads_fetch.py <threads url> [--category AI]
 """
-import datetime as dt
 import html
 import json
 import re
@@ -22,10 +21,11 @@ import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
 
+import post_fetch
+
 UA = {"User-Agent": "Mozilla/5.0"}
 CDN_SUFFIXES = ("cdninstagram.com", "fbcdn.net")  # page images only from Meta's CDN, never an arbitrary host in the HTML
 MAX_PAGES = 30
-MAX_BYTES = 15 * 1024 * 1024
 AVATAR = "t51.2885-19"  # Instagram CDN path segment of profile pictures
 POST_RE = re.compile(r"^/@([^/]+)/post/([\w-]+)")
 IMG_RE = re.compile(r"https:[^\"'\s<>]+?\.(?:jpg|webp)[^\"'\s<>]*")
@@ -33,7 +33,7 @@ IMG_RE = re.compile(r"https:[^\"'\s<>]+?\.(?:jpg|webp)[^\"'\s<>]*")
 VIDEO_RE = re.compile(r'property="og:video|property="og:type"[^>]*content="video|video_versions')
 
 
-class ThreadsError(Exception):
+class ThreadsError(post_fetch.PostError):
     """Fetch or parse failure; the message says which kind (network / login wall / page changed / no images)."""
 
 
@@ -103,67 +103,32 @@ def fetch(url: str, get=http_get) -> dict:
             "caption": meta_content(page, "og:description"), "images": images}
 
 
+def to_post(info: dict) -> dict:
+    """fetch() result -> PostInfo for post_fetch.scaffold (caption goes to supplement.md, pages await transcription)."""
+    return {"platform": "Threads", "post_id": info["post_id"], "post_url": info["post_url"], "handle": info["handle"],
+            "author": info["author"], "date": "", "media_type": "carousel", "title": "", "language": "zh",
+            "language_source": "manual", "stats": {}, "share": None, "quoted_text": "",
+            "notes": [("貼文本文（Threads 頁面 og:description，逐字；作者主張，未查證）", info["caption"])],
+            "sections": [{"title": f"第 {n} 頁", "lines": [], "image": u} for n, u in enumerate(info["images"], 1)]}
+
+
 def download(url: str, dest: Path, get_bytes=None):
-    def fetch_bytes(u):
-        with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=40) as r:
-            data = r.read(MAX_BYTES + 1)
-        if len(data) > MAX_BYTES:
-            raise ValueError(f"image larger than {MAX_BYTES // 1024 // 1024} MB")
-        return data
-
     try:
-        dest.write_bytes((get_bytes or fetch_bytes)(url))
-    except Exception as e:  # noqa: BLE001
-        raise ThreadsError(f"network: image download failed ({type(e).__name__}: {e})") from e
+        post_fetch.download(url, dest, get_bytes)
+    except post_fetch.PostError as e:
+        raise ThreadsError(str(e)) from e
 
 
-def slide(n: int) -> str:
-    return f"slide_{n:02d}.jpg"
+slide = post_fetch.slide
 
 
 def scaffold(dest: Path, info: dict, share_url: str, title: str, category: str, get_bytes=None) -> dict:
-    """Create or refresh the archive folder. Hand-written files and hand-curated meta fields of an existing folder
-    are never overwritten; only missing page images are downloaded and the source fields refreshed."""
-    dest.mkdir(parents=True, exist_ok=True)
-    (dest / "frames").mkdir(exist_ok=True)
-    n_pages = len(info["images"])
-    for n, url in enumerate(info["images"], 1):
-        if not (dest / "frames" / slide(n)).exists():
-            download(url, dest / "frames" / slide(n), get_bytes)
-    ts = lambda n: f"00:{n:02d}"  # noqa: E731  page N sits at 00:0N: the pipeline's time axis is the page number
-    frames = [{"file": slide(n), "t": ts(n), "reason": "carousel-page"} for n in range(1, n_pages + 1)]
-    (dest / "frames.json").write_text(json.dumps(frames, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    today = dt.date.today().isoformat()
-    mp = dest / "meta.json"
-    prev = json.loads(mp.read_text(encoding="utf-8")) if mp.exists() else {}
-    defaults = {"detail": "balanced", "transcript_source": "圖片文字（逐頁人工抄錄，非語音轉錄）",
-                "detected_language": "zh", "language_source": "manual", "needs_zh_translation": False,
-                "glossaries": [], "keywords": [], "known_asr_errors": [], "title_override": "", "first_archived": today}
-    meta = {**defaults, **prev}  # every hand-added or hand-edited field survives a rerun
-    meta.update({  # source fields: always refreshed from the post
-        "url": info["post_url"], "share_url": share_url, "platform": "Threads", "video_id": info["post_id"],
-        "category": category, "media_type": "carousel",
-        "uploader": f"{info['author']}（@{info['handle']}）" if info["author"] else f"@{info['handle']}",
-        "duration": f"{n_pages} 頁（完整）", "last_updated": today,
-    })
-    meta["title"] = prev.get("title") or title
-    slides = list(prev.get("slides") or [])
-    have = {sl.get("frame") for sl in slides}
-    slides += [{"start": ts(n), "frame": slide(n), "title": f"第 {n} 頁", "note": "", "keywords": []}
-               for n in range(1, n_pages + 1) if slide(n) not in have]  # pages found on a later fetch
-    meta["slides"] = slides
-    mp.write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    if not (dest / "transcript.md").exists():
-        lines = "\n".join(f"[{ts(n)}] （待抄錄第 {n} 頁圖上文字）" for n in range(1, n_pages + 1))
-        (dest / "transcript.md").write_text(
-            f"# 逐頁抄錄（圖片文字，非語音；時間碼＝頁碼）\n\n```\n{lines}\n```\n", encoding="utf-8")
-    if not (dest / "summary.md").exists():
-        (dest / "summary.md").write_text(f"# 摘要：{meta['title']}\n\n_待補：請看圖逐頁抄錄後撰寫摘要。_\n", encoding="utf-8")
-    if info["caption"] and not (dest / "supplement.md").exists():
-        quoted = info["caption"].strip()
-        (dest / "supplement.md").write_text(
-            f"# 補充資料\n\n## 貼文本文（Threads 頁面 og:description，逐字；作者主張，未查證）\n{quoted}\n", encoding="utf-8")
-    return meta
+    """Create or refresh the archive folder (post_fetch.scaffold). Hand-written files and hand-curated meta fields of
+    an existing folder are never overwritten; only missing page images are downloaded and the source fields refreshed."""
+    try:
+        return post_fetch.scaffold(dest, to_post(info), share_url, title, category, get_bytes)
+    except post_fetch.PostError as e:
+        raise ThreadsError(str(e)) from e
 
 
 def main():

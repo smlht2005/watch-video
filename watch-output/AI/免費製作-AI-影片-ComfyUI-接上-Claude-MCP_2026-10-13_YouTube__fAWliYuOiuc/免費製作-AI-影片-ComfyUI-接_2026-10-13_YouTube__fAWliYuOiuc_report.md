@@ -7,6 +7,8 @@
 - 更新日期：2026-10-13
 - **關鍵字：** #ComfyUI #Comfy Cloud #MCP #Claude #Z-Image Turbo #ACE-Step #MiniMax H3 #GPT Image 2 #工作流程 #節點
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿)
+
 ## 摘要與名詞說明
 
 **一句話重點：** PAPAYA 電腦教室示範在 Mac 上安裝 ComfyUI 桌面版，用內建範本免費在本機生成圖片（Z-Image Turbo）與音樂（ACE-Step），以 Comfy Cloud 點數跑 MiniMax H3 圖生影片，再透過 Comfy MCP 讓 Claude 代為執行、改造工作流程與規劃動畫分鏡。
@@ -286,7 +288,3 @@ OK，對於ComfyUI的使用者來說，這一年來最大的變化，就是Comfy
 | 12:15 | 例如請大家到 | 例如請它到（推測） |
 | 13:30 | 相量插畫 | 向量插畫（依畫面提示詞） |
 | 03:05、06:31 | 引數、型別（OpenCC s2twp 轉換） | 參數、類型 |
-
-## 補充資料連結
-
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）

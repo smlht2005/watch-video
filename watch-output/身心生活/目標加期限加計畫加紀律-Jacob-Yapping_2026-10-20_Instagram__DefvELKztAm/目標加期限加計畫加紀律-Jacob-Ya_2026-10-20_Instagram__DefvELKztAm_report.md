@@ -7,6 +7,8 @@
 - 更新日期：2026-10-20
 - **關鍵字：** #目標 #期限 #計畫 #紀律 #策略 #自我激勵 #講者主張 #自律
 
+[摘要](#摘要與名詞說明)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿中譯)
+
 ## 摘要與名詞說明
 
 **一句話重點**：Jacob Yapping 以四層遞進的公式主張：只有目標是做夢；目標＋期限是 objective；再加計畫是 strategy；再加最重要的紀律，才會成功（講者主張，屬勵志說法，未經查證）。
@@ -51,7 +53,3 @@ If you only have a goal, that means you're living in a dream. If you have a goal
 | 時間 | 聽成 | 應為 |
 |---|---|---|
 | 00:30 | you | 片尾黑底字卡「You will make it」，Whisper 誤轉為「you」（已改為畫面字幕） |
-
-## 補充資料連結
-
-- 思維導圖：[mindmap.png](mindmap.png)、文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）

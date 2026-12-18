@@ -1,0 +1,122 @@
+{
+  "url": "https://www.facebook.com/share/r/1CR5tS8Fof/",
+  "platform": "Facebook",
+  "video_id": "1CR5tS8Fof",
+  "title": "登山不粗腿：全腳掌踩穩，臀腿發力",
+  "title_raw": "53K views · 519 reactions | 登山不粗腿，我這有妙招！ 很多人爬山爬完小腿越來越粗，都是發力錯誤，全部白費力氣！ 上坡時把腳掌往前移、全腳掌踩穩，讓臀大肌跟大腿後側出力，不是靠小腿硬蹬。 這樣爬山不只省力護膝，還能順便練出蜜桃臀！ 愛爬山的朋友趕快學起來！ #登山技巧 #蜜桃臀养成 #户外健身 #徒步干货 #这个山我下次还爬 | 山里匠-戶外登山裝備",
+  "title_override": "登山不粗腿：全腳掌踩穩，臀腿發力",
+  "original_title": "",
+  "category": "養生健身/登山",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "登山技巧",
+    "蜜桃臀养成",
+    "户外健身",
+    "徒步干货",
+    "这个山我下次还爬"
+  ],
+  "uploader": "山裡匠-戶外登山裝備",
+  "duration": "00:34 (34.2s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "known_asr_errors": [
+    {
+      "time": "00:19",
+      "heard": "所以不是隻有下身上膝蓋",
+      "expected": "所以不是只有下山傷膝蓋",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:21『所以不是只有下山伤膝盖』"
+    },
+    {
+      "time": "00:21",
+      "heard": "上身這樣也上膝蓋",
+      "expected": "上山這樣也傷膝蓋",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:23『上山这样也伤膝盖』"
+    }
+  ],
+  "keywords": [
+    "登山",
+    "上坡",
+    "蜜桃臀",
+    "臀大肌",
+    "大腿後側",
+    "小腿",
+    "膝蓋保護",
+    "半腳掌"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "同樣爬山，為什麼你越爬腿越粗",
+      "note": "講者提問：同樣爬山，別人越爬屁股越翹，你卻越爬腿越粗，到底哪裡不對？",
+      "keywords": [
+        "小腿變粗"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:07",
+      "title": "錯誤：半腳掌發力、膝蓋超過腳尖",
+      "note": "講者說上臺階時很多人習慣用半腳掌（前腳掌）發力，小腿壓力會很大，而且膝蓋常超過腳尖；不只下山傷膝蓋，上山這樣也傷膝蓋。",
+      "cues": {
+        "起始姿勢": "上臺階，前腳掌著地",
+        "動作要領": "（錯誤示範）用前腳掌發力，膝蓋超過腳尖",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "小腿壓力大；膝蓋超過腳尖，上山、下山都傷膝蓋（講者主張，未查證）",
+        "目標部位": "小腿（承受過大壓力）"
+      },
+      "keywords": [
+        "半腳掌",
+        "膝蓋超過腳尖"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:23",
+      "title": "正確：腳往前伸，大腿後側與臀大肌出力",
+      "note": "講者說為了省力、不要小腿抽筋，改用大腿發力：把腳往前伸，這樣就是大腿後側和臀大肌發力，能爬出蜜桃臀。貼文說明欄另寫「全腳掌踩穩」（見 supplement.md）。",
+      "cues": {
+        "起始姿勢": "上臺階",
+        "動作要領": "把腳往前伸，讓大腿後側和臀大肌發力",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "大腿後側、臀大肌（講者主張，未查證）"
+      },
+      "keywords": [
+        "臀大肌",
+        "大腿後側"
+      ],
+      "frame": "slide_03.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-05",
+    "fixes": 3,
+    "note": "依畫面字幕校正下山傷膝蓋、上山傷膝蓋；隻有→只有"
+  }
+}

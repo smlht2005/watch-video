@@ -192,7 +192,7 @@ class SupplementLines(unittest.TestCase):
 
     def test_headings_and_fence(self):
         out = self.run_sup("# 補充資料\n\n## S1｜x\n- a\n### 原文\n```\n# in fence\n**b**\n```\n#### deep\ntext\n")
-        self.assertEqual(out[0], "## 補充資料（影片未呈現的資訊）")
+        self.assertEqual(out[0], "## 附錄：補充資料（影片未呈現的資訊）")
         self.assertIn("### S1｜x", out)
         self.assertIn("**原文**", out)
         self.assertIn("**deep**", out)
@@ -258,7 +258,7 @@ class SopLines(unittest.TestCase):
         d = Path(tempfile.mkdtemp())
         (d / "supplement.md").write_text("# 補充資料\n\n## S1｜x\n- a\n", encoding="utf-8")
         out = br.supplement_lines(d)
-        self.assertEqual(out[0], "## 補充資料（影片未呈現的資訊）")
+        self.assertEqual(out[0], "## 附錄：補充資料（影片未呈現的資訊）")
         self.assertIn("### S1｜x", out)
 
 
@@ -322,7 +322,7 @@ class BuildWithSop(unittest.TestCase):
         self.assertEqual(len(outs), 4)
         md = outs[0].read_text(encoding="utf-8")
         self.assertLess(md.index("## 摘要與名詞說明"), md.index("## 操作 SOP"))
-        self.assertLess(md.index("## 操作 SOP"), md.index("## 補充資料"))
+        self.assertLess(md.index("## 操作 SOP"), md.index("## 附錄：補充資料"))
         self.assertIn("![畫面](frames/cue_0001.jpg)", md)
         sop = self.names(d, "_操作SOP.md")[0].read_text(encoding="utf-8")
         self.assertTrue(sop.startswith("# 測試影片：操作 SOP"))
@@ -942,7 +942,8 @@ class MindMap(unittest.TestCase):
         self.assertLess(md.index("## 摘要與名詞說明"), md.index("## 思維導圖"))
         self.assertLess(md.index("## 思維導圖"), md.index("## 圖文對照"))
         self.assertIn("![思維導圖](mindmap.png)", md)
-        self.assertIn("[mindmap.md](mindmap.md)", md.split("## 補充資料連結")[1])
+        self.assertIn("[mindmap.md](mindmap.md)", md.split("## 思維導圖")[1].split("## 圖文對照")[0])
+        self.assertNotIn("## 補充資料連結", md)
 
     def test_docx_links_only_real_local_files_and_shows_map(self):
         from docx import Document

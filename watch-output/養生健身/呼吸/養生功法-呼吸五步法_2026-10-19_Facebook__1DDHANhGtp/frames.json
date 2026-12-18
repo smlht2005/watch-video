@@ -398,5 +398,40 @@
     "file": "frame_0080.jpg",
     "t": "07:50",
     "reason": "uniform"
+  },
+  {
+    "file": "slide_01.jpg",
+    "t": "00:09",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_02.jpg",
+    "t": "01:53",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_03.jpg",
+    "t": "03:12",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_04.jpg",
+    "t": "04:17",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_05.jpg",
+    "t": "05:44",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_06.jpg",
+    "t": "06:39",
+    "reason": "clean-slide"
+  },
+  {
+    "file": "slide_07.jpg",
+    "t": "07:07",
+    "reason": "clean-slide"
   }
 ]

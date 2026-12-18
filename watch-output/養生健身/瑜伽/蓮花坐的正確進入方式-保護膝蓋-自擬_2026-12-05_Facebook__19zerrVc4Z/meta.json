@@ -1,0 +1,200 @@
+{
+  "url": "https://www.facebook.com/share/r/19zerrVc4Z/",
+  "platform": "Facebook",
+  "video_id": "19zerrVc4Z",
+  "title": "蓮花坐的正確進入方式：保護膝蓋（自擬）",
+  "title_raw": "298K views · 4.6K reactions | Tư thế hoa sen... #yoga #dayvayoga | Đầy và yoga",
+  "title_override": "蓮花坐的正確進入方式：保護膝蓋（自擬）",
+  "original_title": "Tư thế hoa sen...",
+  "category": "養生健身/瑜伽",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "vi",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": true,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "yoga",
+    "dayvayoga"
+  ],
+  "uploader": "Đầy và yoga",
+  "duration": "01:11 (70.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-05",
+  "last_updated": "2026-12-05",
+  "known_asr_errors": [
+    {
+      "time": "00:06",
+      "heard": "khớp gỗ chân",
+      "expected": "khớp cổ chân（腳踝關節）",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:10『khớp cổ chân』"
+    },
+    {
+      "time": "00:50",
+      "heard": "mũ chân",
+      "expected": "mũi chân（腳尖）",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:50『cong mũi』"
+    },
+    {
+      "time": "00:13",
+      "heard": "cái mù bằng chân",
+      "expected": "cái mu bàn chân（腳背）",
+      "status": "suspected",
+      "note": "推測：依語意改；畫面字幕未清楚呈現"
+    },
+    {
+      "time": "00:26",
+      "heard": "vương này khít vào",
+      "expected": "不確定",
+      "status": "suspected",
+      "note": "推測：中譯『讓它貼緊』，原詞聽不清"
+    },
+    {
+      "time": "00:23",
+      "heard": "góc đùi",
+      "expected": "gốc đùi（大腿根）",
+      "status": "suspected",
+      "note": "推測：依語意"
+    }
+  ],
+  "keywords": [
+    "蓮花坐",
+    "盤蓮花",
+    "髖外旋",
+    "腳踝保護",
+    "膝蓋保護",
+    "越南語",
+    "瑜伽"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "常見錯誤：力量集中在腳踝",
+      "note": "講者說多數人開髖後做蓮花坐，是把腳背放上去再把膝蓋往下壓，力量會全部進到腳踝關節，所以接下來示範改善做法。",
+      "keywords": [
+        "腳踝",
+        "常見錯誤"
+      ],
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:18",
+      "title": "右腳跟拉近左大腿根",
+      "note": "把右腳跟拉進來，靠近左大腿根的位置並貼緊。",
+      "cues": {
+        "起始姿勢": "坐姿，右膝屈起",
+        "動作要領": "右腳跟拉近左大腿根位置，貼緊",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "髖關節（依口述推測）"
+      },
+      "keywords": [
+        "腳跟"
+      ],
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:28",
+      "title": "上臂繞腿，把右膝推向後",
+      "note": "右上臂向前繞過小腿，再用上臂慢慢把右膝推向後方。",
+      "cues": {
+        "起始姿勢": "承上，右腳跟在左大腿根附近",
+        "動作要領": "右上臂向前繞過腿，用上臂慢慢把右膝推向後方",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "髖關節"
+      },
+      "keywords": [
+        "上臂",
+        "推膝"
+      ],
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:37",
+      "title": "髖外旋：拉出再多旋一點",
+      "note": "此時髖關節處於外旋，把腳拉出來一點、再往外旋一點點。",
+      "cues": {
+        "起始姿勢": "承上，手抓腳",
+        "動作要領": "髖關節外旋，拉出一點再往外旋一點點",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "影片未說明",
+        "目標部位": "髖關節（外旋）"
+      },
+      "keywords": [
+        "髖外旋"
+      ],
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "00:43",
+      "title": "腳跟放左大腿上、降膝、勾腳尖",
+      "note": "拉回腳，把腳跟放到左大腿上，慢慢把膝蓋放下，並勾起腳尖。",
+      "cues": {
+        "起始姿勢": "承上",
+        "動作要領": "腳跟放上左大腿，慢慢降膝，腳尖勾起",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "腳尖勾起（講者示範）",
+        "目標部位": "髖、膝（保護腳踝，講者主張，未查證）"
+      },
+      "keywords": [
+        "勾腳尖"
+      ],
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "00:51",
+      "title": "換另一側：用手拉腳、腳跟朝上",
+      "note": "另一隻腳同樣做法：用手把腳拉進來，腳跟朝上，不要把腳尖縮起來；腳尖往後勾、抬起腳跟再慢慢拉進。換邊重複。",
+      "cues": {
+        "起始姿勢": "換另一側",
+        "動作要領": "用手拉腳進來，腳跟朝上，腳尖往後勾、抬起腳跟，慢慢拉進",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "換邊重複",
+        "注意事項・常見錯誤": "不要把腳尖縮起來",
+        "目標部位": "髖關節"
+      },
+      "keywords": [
+        "換邊"
+      ],
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "01:04",
+      "kind": "outro",
+      "title": "兩膝放下，蓮花坐完成",
+      "note": "兩個膝蓋放下，蓮花坐就完成。",
+      "keywords": [
+        "完成"
+      ],
+      "frame": "slide_07.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-05",
+    "fixes": 3,
+    "note": "越南語；依畫面字幕校正腳踝關節、腳尖，其餘標推測"
+  }
+}
