@@ -1,0 +1,122 @@
+{
+  "url": "https://vt.tiktok.com/ZSG9uLK59/",
+  "platform": "TikTok",
+  "video_id": "7714323609979751732",
+  "title": "犀利媽:MACD、KD通通丟掉！10日RSI破90不跑就住套房！",
+  "title_raw": "犀利媽:MACD、KD通通丟掉！10日RSI破90不跑就住套房！#台股 #RSI #期貨 #技術指標 #股票",
+  "title_override": "",
+  "original_title": "",
+  "category": "投資理財/RSI",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "台股",
+    "RSI",
+    "期貨",
+    "技術指標",
+    "股票"
+  ],
+  "uploader": "julianawu52",
+  "duration": "01:14 (74.3s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-17",
+  "last_updated": "2026-12-17",
+  "known_asr_errors": [
+    {
+      "time": "00:32",
+      "heard": "一次股票 假如連長几天",
+      "expected": "一支股票，假如連漲幾天",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:33「一支股票假如連漲幾天」"
+    },
+    {
+      "time": "00:05",
+      "heard": "最高的RSI",
+      "expected": "最高的RSI（維持）",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:05「我只看最高的RSI」，不改"
+    },
+    {
+      "time": "00:19",
+      "heard": "什麼高低低",
+      "expected": "（不明）",
+      "status": "suspected",
+      "note": "推測：字幕只顯示「不管你做KD MACD」，後半「什麼高低低」無字幕；語意可能指高低點，維持原樣"
+    }
+  ],
+  "keywords": [
+    "RSI",
+    "10日RSI",
+    "5日RSI",
+    "過熱指標",
+    "賣出時機",
+    "台股",
+    "技術指標"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：不看 MACD、KD、布林，只看 RSI",
+      "note": "講者（股市犀利媽）說她不看 MACD、KD、布林通道，只看 RSI，也就是 5 日與 10 日的 RSI；畫面標註 RSI 為相對強弱指標（Relative Strength Index）（講者主張，未查證）。",
+      "keywords": [
+        "RSI",
+        "相對強弱指標"
+      ]
+    },
+    {
+      "start": "00:16",
+      "frame": "slide_02.jpg",
+      "title": "參數設定：5 日線與 10 日線",
+      "note": "講者說 RSI 通常設 5 日線，因為一個禮拜營業 5 天，所以同時看 5 日線與 10 日線；畫面標示「5 日線跟 10 日線」（講者主張，未查證）。",
+      "keywords": [
+        "5日RSI",
+        "10日RSI"
+      ]
+    },
+    {
+      "start": "00:32",
+      "frame": "slide_03.jpg",
+      "title": "賣出時機：10 日 RSI 90 以上連續多日",
+      "note": "一支股票連漲幾天，5 日 RSI 到 90 幾很正常、很快；真正要看的是 10 日 RSI，一旦到 90 幾以上並停留好幾天就準備賣。畫面表格：5 日線 RSI 90+；10 日線 RSI 90+ 連續多日，準備賣出（講者主張，未查證）。",
+      "keywords": [
+        "賣出時機",
+        "90以上"
+      ]
+    },
+    {
+      "start": "00:55",
+      "frame": "slide_04.jpg",
+      "title": "結語：忍不住追進去就住套房",
+      "note": "手上有股票準備賣時，心裡會癢說昨天前天都沒買，衝進去就會被套住（住套房）；講者稱 RSI 是過熱指標、過熱一定要賣（講者主張，未查證）。",
+      "keywords": [
+        "過熱指標",
+        "追高套牢"
+      ]
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "投影片",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-17",
+    "fixes": 2,
+    "note": ""
+  }
+}
