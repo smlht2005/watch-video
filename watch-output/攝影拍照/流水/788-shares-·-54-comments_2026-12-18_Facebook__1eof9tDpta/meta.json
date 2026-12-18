@@ -1,0 +1,99 @@
+{
+  "url": "https://www.facebook.com/share/r/1eof9tDpta/",
+  "platform": "Facebook",
+  "video_id": "1eof9tDpta",
+  "title": "788 shares · 54 comments",
+  "title_raw": "788 shares · 54 comments | How to Capture Silky Smooth Water 🌊 on Mobile Long Exposure Photography | Pro Mode Tutorial🎯🌿.. follow for more creative photography idea 💡 . . short on vivo t4x 5g vivo India . . save for later ✅ . . #longexposurephotography #WaterfallPhotography #MobilePhotography #ProMode #mobilephotography | Camera click Photography",
+  "title_override": "",
+  "original_title": "",
+  "category": "攝影拍照/流水",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "unknown",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "longexposurephotography",
+    "WaterfallPhotography",
+    "MobilePhotography",
+    "ProMode",
+    "mobilephotography"
+  ],
+  "uploader": "Camera click Photography",
+  "duration": "00:19 (19.1s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-18",
+  "last_updated": "2026-12-18",
+  "known_asr_errors": [],
+  "keywords": [
+    "流水",
+    "瀑布",
+    "手機專業模式",
+    "絲絨水流",
+    "慢門"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "frame_0004.jpg",
+      "title": "自動模式拍流水：畫面被打叉",
+      "note": "畫面先用手機一般「Photo」自動模式拍一處岩石間的小瀑布，水流看起來是定格的白色水花；畫面上用紅筆打叉，表示這種拍法不是想要的效果。影片沒有口說，這是依畫面判斷。",
+      "keywords": [
+        "自動模式",
+        "瀑布"
+      ]
+    },
+    {
+      "start": "00:02",
+      "frame": "frame_0006.jpg",
+      "title": "點「More」找到 Pro 專業模式",
+      "note": "接著點相機下方的「More」，選單裡有 Time-lapse、Slo-mo、Documents、Pano、Live Photo、Night、50 MP、Portrait 和 Pro；點選右下角的「Pro」進入專業模式。",
+      "keywords": [
+        "More",
+        "Pro"
+      ]
+    },
+    {
+      "start": "00:03",
+      "frame": "frame_0007.jpg",
+      "title": "專業模式介面：EV、ISO、S、WB、AF",
+      "note": "專業模式下方出現 EV（0）、ISO（Auto）、S 快門（Auto）、WB 白平衡（Auto）、AF 對焦五個欄位。畫面顯示的數值都還是 Auto，影片沒有示範具體要調成多少，是否調慢快門未說明（整理者推測：成品的絲絨水流需要慢快門）。",
+      "keywords": [
+        "EV",
+        "ISO",
+        "快門",
+        "白平衡"
+      ]
+    },
+    {
+      "start": "00:17",
+      "frame": "frame_0008.jpg",
+      "title": "成果：絲絨般的流水",
+      "note": "最後一個畫面是專業模式拍出的成品：水流像絲絨般拉長、岩石與樹木依然清楚，和一開始自動模式的定格水花形成對比。影片沒有說明使用的參數。",
+      "keywords": [
+        "絲絨水流",
+        "慢門"
+      ]
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-18",
+    "fixes": 1,
+    "note": "無口說；刪除 Whisper 幻覺"
+  }
+}
