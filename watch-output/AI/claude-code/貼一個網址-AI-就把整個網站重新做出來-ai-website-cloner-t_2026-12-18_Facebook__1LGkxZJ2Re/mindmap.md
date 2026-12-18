@@ -1,0 +1,24 @@
+- ai-website-cloner-template
+  - 是什麼
+    - 貼網址重建整站
+    - 產出 Next.js 專案
+    - 約 4 萬顆星（作者主張）
+  - 怎麼用
+    - /clone-website 加網址
+    - Claude Code、Codex、Cursor
+    - OpenCode
+  - 四步流程
+    - 對應路由
+    - 觀察網站（電腦／手機）
+    - 動手建（多代理）
+    - 並排比對、修差異
+  - 交付與技術棧
+    - 路由對照、比對截圖
+    - 未完成清單
+    - Next.js 16、React 19
+    - Tailwind 4、shadcn/ui
+  - 用途與限制
+    - WordPress 搬遷
+    - 原始碼遺失
+    - 僅限有權網站
+    - MIT、Node 24+

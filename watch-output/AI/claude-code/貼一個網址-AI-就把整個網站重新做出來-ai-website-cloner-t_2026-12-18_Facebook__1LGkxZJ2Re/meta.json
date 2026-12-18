@@ -1,0 +1,182 @@
+{
+  "url": "https://www.facebook.com/share/r/1LGkxZJ2Re/",
+  "platform": "Facebook",
+  "video_id": "1LGkxZJ2Re",
+  "title": "貼一個網址，AI 就把整個網站重新做出來：ai-website-cloner-template",
+  "title_raw": "15K views · 84 reactions | 貼一個網址，AI 就把整個網站重新做出來。 GitHub 上的開源模板 ai-website-cloner-template（約 4 萬顆星）：在 Claude Code、Codex、Cursor、OpenCode 裡下 /clone-website 加網址，它會對應路由、觀察網站、動手建，最後把原站和成品並排比對，做出一個能自己修改的 Next.js 專案。 底層是 Next.js 16、React 19、Tailwind 4 加 shadcn/ui。作者列的用途有：把 WordPress 網站搬進新技術、原始碼弄丟但網站還在線上。MIT 授權、需要 Node 24 以上。請用在自己有權的網站，作者也明說不能拿來釣魚或冒充。 想要這個工具嗎？留言「複製網站」，我私訊傳給你 👇 #AI寫程式 #開源 #前端 #ClaudeCode #GitHub | 小礦工挖挖礦",
+  "title_override": "貼一個網址，AI 就把整個網站重新做出來：ai-website-cloner-template",
+  "original_title": "",
+  "category": "AI/claude-code",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "AI寫程式",
+    "開源",
+    "前端",
+    "ClaudeCode",
+    "GitHub"
+  ],
+  "uploader": "小礦工挖挖礦",
+  "duration": "01:17 (77.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-18",
+  "last_updated": "2026-12-18",
+  "known_asr_errors": [
+    {
+      "time": "00:07",
+      "heard": "Cloud Code／clonewebsites",
+      "expected": "Claude Code／/clone-website",
+      "status": "confirmed",
+      "note": "來源：畫面字幕 00:09「輸入 clone website」、畫面指令 /clone-webs…；全篇 Cloud→Claude"
+    },
+    {
+      "time": "00:20",
+      "heard": "動手鍵",
+      "expected": "動手建",
+      "status": "confirmed",
+      "note": "依貼文說明「動手建」"
+    },
+    {
+      "time": "00:50",
+      "heard": "Shadysian 介面原件",
+      "expected": "shadcn/ui 介面元件",
+      "status": "confirmed",
+      "note": "依貼文說明「shadcn/ui」"
+    },
+    {
+      "time": "00:38",
+      "heard": "交出路／由對照",
+      "expected": "交出路由對照",
+      "status": "confirmed",
+      "note": "來源：畫面 00:38「路由對照／比對截圖／還沒做到的地方也會列出來」"
+    },
+    {
+      "time": "01:02",
+      "heard": "網站還線上上",
+      "expected": "網站還在線上",
+      "status": "confirmed",
+      "note": "來源：畫面 01:03「網站還在線上」"
+    },
+    {
+      "time": "00:55",
+      "heard": "小指定橋接",
+      "expected": "小檔案橋接",
+      "status": "suspected",
+      "note": "推測：畫面只講「一份技能檔」，橋接內容影片與貼文都沒說明；請確認"
+    }
+  ],
+  "keywords": [
+    "AI Website Cloner",
+    "clone-website",
+    "Next.js",
+    "Claude Code",
+    "Codex",
+    "Cursor",
+    "OpenCode",
+    "shadcn/ui",
+    "SKILL.md",
+    "開源"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：貼一個網址，AI 重建整站",
+      "note": "作者（小礦工挖挖礦）介紹 GitHub 開源專案 AI Website Cloner Template，貼上一個網址，AI 就把整個網站重新做出來；作者稱約 3.9 萬顆星（作者主張，未查證）。",
+      "keywords": [
+        "ai-website-cloner-template",
+        "GitHub"
+      ]
+    },
+    {
+      "start": "00:07",
+      "frame": "slide_02.jpg",
+      "title": "一個指令開工：/clone-website 加網址",
+      "note": "在 Claude Code 輸入 /clone-website 指令、後面接網址就開工，產出一個乾淨的 Next.js 專案，裡面是能自己修改的元件；除了 Claude Code，Codex、Cursor、OpenCode 也都能用（作者主張，未查證）。",
+      "keywords": [
+        "/clone-website",
+        "Next.js"
+      ]
+    },
+    {
+      "start": "00:19",
+      "frame": "slide_03.jpg",
+      "title": "四步流程：對應路由、觀察、動手建、比對",
+      "note": "作者說流程分四步：對應路由、觀察網站、動手建、最後比對。觀察時電腦版與手機版都看，真實圖片與字型直接抽出；遇到有動畫（如卷動才出現的效果）有專門的檢查方式（作者主張，未查證）。",
+      "keywords": [
+        "對應路由",
+        "觀察網站",
+        "動畫檢查"
+      ]
+    },
+    {
+      "start": "00:34",
+      "frame": "slide_04.jpg",
+      "title": "並排比對與三份交付",
+      "note": "彼此獨立的區塊可分給多個代理同時做；最後把原站與成品用相同尺寸並排比對，有差異就修。做完交出三份：路由對照、比對截圖、還沒做到的地方清單（作者主張，未查證）。",
+      "keywords": [
+        "並排比對",
+        "多代理並行"
+      ]
+    },
+    {
+      "start": "00:43",
+      "frame": "slide_05.jpg",
+      "title": "官方示範與技術棧",
+      "note": "官方示範影片左邊是原站、右邊是複製版本。底層是 Next.js 16、React 19、Tailwind 4 加 shadcn/ui；整個專案只放一份技能檔（SKILL.md），Codex 與 Cursor 直接讀，Claude Code 用一個小檔案橋接（橋接說法為依字幕推測）。",
+      "keywords": [
+        "Next.js 16",
+        "React 19",
+        "Tailwind 4",
+        "shadcn/ui",
+        "SKILL.md"
+      ]
+    },
+    {
+      "start": "00:58",
+      "frame": "slide_06.jpg",
+      "title": "用途：搬遷網站、遺失原始碼、拆解學習",
+      "note": "作者列出的用途：把 WordPress 網站搬進新技術；原始碼弄丟但網站還在線上；也可拆解別人網站的版面與動畫來學習（作者主張，未查證）。",
+      "keywords": [
+        "WordPress",
+        "搬遷",
+        "學習"
+      ]
+    },
+    {
+      "start": "01:07",
+      "frame": "slide_07.jpg",
+      "title": "限制與授權：僅限有權的網站、MIT、Node 24+",
+      "note": "請用在自己有權的網站，作者明說不能拿來釣魚或冒充；授權為 MIT，需要 Node 24 以上。結尾邀請留言「複製網站」領取（作者主張，未查證）。",
+      "keywords": [
+        "MIT",
+        "Node 24",
+        "釣魚冒充"
+      ]
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "投影片",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-18",
+    "fixes": 8,
+    "note": ""
+  }
+}
