@@ -7,7 +7,7 @@ video_id: "1LGkxZJ2Re"
 uploader: "小礦工挖挖礦"
 category: "AI/claude-code"
 date: "2026-12-18"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/claude-code/貼一個網址-AI-就把整個網站重新做出來-ai-website-cloner-t_2026-12-18_Facebook__1LGkxZJ2Re"
 generated_by: watch-archive
 aliases:
@@ -25,6 +25,13 @@ tags:
   - "shadcn/ui"
   - "SKILL-md"
   - "開源"
+related:
+  - "[[claude-code_一個指令重建整站：clone-website 加網址]]"
+  - "[[claude-code_四步流程：對應路由、觀察、動手建、比對]]"
+  - "[[claude-code_獨立區塊可交給多個代理並行]]"
+  - "[[claude-code_交付三份：路由對照、比對截圖、未完成清單]]"
+  - "[[claude-code_技術棧與技能檔：一份技能檔給多個 AI 工具]]"
+  - "[[claude-code_使用限制：只用在有權的網站，不可釣魚冒充]]"
 ---
 
 # 貼一個網址，AI 就把整個網站重新做出來：ai-website-cloner-template
@@ -128,6 +135,15 @@ tags:
 
 不過請用在自己有權的網站，作者也明說，不能拿來釣魚或冒充，授權是MIT，需要Node24以上，想要這個工具嗎，留言複製網站，我傳給你。
 
+
+## 知識點
+
+- [[claude-code_一個指令重建整站：clone-website 加網址]]
+- [[claude-code_四步流程：對應路由、觀察、動手建、比對]]
+- [[claude-code_獨立區塊可交給多個代理並行]]
+- [[claude-code_交付三份：路由對照、比對截圖、未完成清單]]
+- [[claude-code_技術棧與技能檔：一份技能檔給多個 AI 工具]]
+- [[claude-code_使用限制：只用在有權的網站，不可釣魚冒充]]
 
 ## 補充資料
 
