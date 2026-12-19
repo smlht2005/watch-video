@@ -7,7 +7,7 @@ video_id: "1A1r2fY8VR"
 uploader: "pinkjhs.life"
 category: "AI/claude-code"
 date: "2026-12-19"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/claude-code/Archify-Claude-Skill-三分鐘自動畫出系統架構圖_2026-12-19_Facebook__1A1r2fY8VR"
 generated_by: watch-archive
 aliases:
@@ -21,6 +21,12 @@ tags:
   - "互動式"
   - "SVG"
   - "旅遊規劃網頁"
+related:
+  - "[[claude-code_Archify：讓 Claude 讀程式碼、自動畫架構圖的 Skill]]"
+  - "[[claude-code_只下一段指令、掃前後端資料夾即出圖]]"
+  - "[[claude-code_互動式架構圖：點方塊，相關連線亮起]]"
+  - "[[claude-code_同一張圖可換多種風格]]"
+  - "[[claude-code_可匯出 PNG、SVG，連動畫也能匯出]]"
 ---
 
 # Archify：Claude Skill 三分鐘自動畫出系統架構圖
@@ -118,6 +124,14 @@ tags:
 
 怎麼安裝還有我用的指令，留言工具我傳給你。
 
+
+## 知識點
+
+- [[claude-code_Archify：讓 Claude 讀程式碼、自動畫架構圖的 Skill]]
+- [[claude-code_只下一段指令、掃前後端資料夾即出圖]]
+- [[claude-code_互動式架構圖：點方塊，相關連線亮起]]
+- [[claude-code_同一張圖可換多種風格]]
+- [[claude-code_可匯出 PNG、SVG，連動畫也能匯出]]
 
 ## 補充資料
 
