@@ -62,6 +62,10 @@
 
 `.claude/skills/ppt-master/`：自 https://github.com/hugohe3/ppt-master（MIT，v6.8.0，commit `82468e8`）原樣複製的 `skills/ppt-master`，產生可編輯 PPTX 簡報；新 session 用 `/ppt-master` 或說「做簡報」即可觸發。使用前在 session 內先 `pip install -r .claude/skills/ppt-master/requirements.txt`。不要修改此資料夾（技能內建 `attribution_guard.py` 完整性檢查）；升級時重新複製。注意使用者偏好簡報產生為 Google Slides，此技能產出 .pptx，使用前先確認。
 
+### 第三方技能：archify
+
+`.claude/skills/archify/`：自 https://github.com/tt-a1i/archify（Apache-2.0，v3.4.0，commit `8db6e47`）原樣複製的 `archify/` 技能資料夾（2026-12 依使用者要求安裝；官方安裝法是 `npx skills add … --copy`，這裡改用複製同一資料夾；未裝配套的 `archify-pr`），用來把需求、Mermaid 或程式碼畫成離線互動式 HTML 架構圖／流程圖等。新 session 用 `/archify` 或說「畫架構圖」即可；需要 Node 18 以上，驗證指令 `node .claude/skills/archify/bin/archify.mjs doctor`。不要修改此資料夾；升級時重新複製。產出放工作目錄的 `.archify/`，不要 commit 他人專案的圖。
+
 ### Issue tracker
 
 工作項目以本機 markdown 存在 `.scratch/<feature>/`（spec.md、issues/NN-*.md），隨 repo commit。See `docs/agents/issue-tracker.md`.
