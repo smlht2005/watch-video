@@ -1,0 +1,1550 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "browser-check",
+  "evidenceKind": "automated-browser",
+  "status": "pass",
+  "visualReview": "not-requested",
+  "provenance": "current",
+  "deliveryReceiptId": "e3e4f6c6-b721-4433-9ea4-568023abfa7a",
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/watch-video.html",
+    "sha256": "00caf88cf425280be6dc1121ce64a95530197acdcaebec9f4740ee928ae91b01",
+    "bytes": 1232559
+  },
+  "state": {
+    "detail": "read",
+    "motion": "still"
+  },
+  "chrome": {
+    "status": "available",
+    "executable": "/usr/bin/google-chrome"
+  },
+  "diagnostics": [],
+  "containment": {
+    "status": "pass",
+    "policy": "fit-or-reader-declared-readable-vertical-scroll",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 1020,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1086,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1086,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 1320,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1433,
+        "diagramWidth": 1383,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 94,
+          "svgPx": 1082,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 208,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 100,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 58
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 149,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 149,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 149,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 130,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 60,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 44,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "themeStates": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "requestedTheme": "light",
+        "resolvedTheme": "light",
+        "ok": true
+      },
+      {
+        "width": 1440,
+        "height": 900,
+        "requestedTheme": "dark",
+        "resolvedTheme": "dark",
+        "ok": true
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "requestedTheme": "dark",
+        "resolvedTheme": "dark",
+        "ok": true
+      }
+    ]
+  },
+  "readability": {
+    "status": "pass",
+    "minimumProjectedNodeTextPx": 6,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 1020,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1086,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1086,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 1320,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1433,
+        "diagramWidth": 1383,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 94,
+          "svgPx": 1082,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 208,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 100,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 58
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 149,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 149,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 149,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 130,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 60,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 44,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "viewerChrome": {
+    "status": "pass",
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 900,
+        "theme": "light",
+        "innerWidth": 1440,
+        "innerHeight": 900,
+        "scrollWidth": 1440,
+        "scrollHeight": 1020,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 12,
+          "headerPx": 52,
+          "diagramChromePx": 78,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1600,
+        "height": 1000,
+        "theme": "light",
+        "innerWidth": 1600,
+        "innerHeight": 1000,
+        "scrollWidth": 1600,
+        "scrollHeight": 1086,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 1920,
+        "height": 1080,
+        "theme": "light",
+        "innerWidth": 1920,
+        "innerHeight": 1080,
+        "scrollWidth": 1920,
+        "scrollHeight": 1086,
+        "overflowX": false,
+        "overflowY": true,
+        "verticalScrollAccepted": true,
+        "overflowDisposition": "readable-vertical-scroll",
+        "readerLayout": "adaptive",
+        "readerOverflow": "authored",
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1151,
+        "diagramWidth": 1121,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 60,
+          "diagramChromePx": 84,
+          "svgPx": 877,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 169,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 81,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 47
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 121,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 121,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 65,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 105,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 49,
+            "spaceAboveNodesPx": 41,
+            "spaceBelowNodesPx": 15
+          }
+        ],
+        "minimumProjectedNodeTextPx": 7.504602510460251,
+        "minimumProjectedNonEdgeTextPx": 7.504602510460251,
+        "minimumProjectedEdgeTextPx": 7.504602510460251,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 54,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      },
+      {
+        "width": 2048,
+        "height": 1320,
+        "theme": "light",
+        "innerWidth": 2048,
+        "innerHeight": 1320,
+        "scrollWidth": 2048,
+        "scrollHeight": 1320,
+        "overflowX": false,
+        "overflowY": false,
+        "verticalScrollAccepted": false,
+        "overflowDisposition": "contained",
+        "readerLayout": "adaptive",
+        "readerOverflow": null,
+        "readerFit": "intrinsic-height",
+        "diagramType": null,
+        "qualityProfile": "showcase",
+        "primaryLabelCollisions": [],
+        "primaryLabelCheckStatus": "unavailable",
+        "ok": true,
+        "readerWidth": 1433,
+        "diagramWidth": 1383,
+        "pageComposition": {
+          "bodyPaddingPx": 64,
+          "headerPx": 68,
+          "diagramChromePx": 94,
+          "svgPx": 1082,
+          "cardsPx": 0,
+          "viewBoxHeight": 935
+        },
+        "viewBoxWidth": 1195,
+        "workflowLanes": [
+          {
+            "frameId": "lane-4",
+            "heightPx": 208,
+            "nodeCount": 4,
+            "nodeIds": [
+              "blocked",
+              "susp",
+              "conflict",
+              "mp4"
+            ],
+            "nodeSpanPx": 100,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 58
+          },
+          {
+            "frameId": "lane-0",
+            "heightPx": 149,
+            "nodeCount": 2,
+            "nodeIds": [
+              "url",
+              "confirm"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-1",
+            "heightPx": 149,
+            "nodeCount": 3,
+            "nodeIds": [
+              "dl",
+              "asr",
+              "post"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-3",
+            "heightPx": 149,
+            "nodeCount": 3,
+            "nodeIds": [
+              "export",
+              "reply",
+              "merge"
+            ],
+            "nodeSpanPx": 80,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          },
+          {
+            "frameId": "lane-2",
+            "heightPx": 130,
+            "nodeCount": 3,
+            "nodeIds": [
+              "check",
+              "content",
+              "build"
+            ],
+            "nodeSpanPx": 60,
+            "spaceAboveNodesPx": 51,
+            "spaceBelowNodesPx": 19
+          }
+        ],
+        "minimumProjectedNodeTextPx": 8,
+        "minimumProjectedNonEdgeTextPx": 8,
+        "minimumProjectedEdgeTextPx": 8,
+        "minimumProjectedNodeText": "TikTok／FB／X",
+        "minimumProjectedNodeTextDetail": "context",
+        "minimumProjectedNodeTextOwner": {
+          "kind": "node",
+          "id": "url"
+        },
+        "minimumRequiredNodeTextPx": 6,
+        "readabilityOk": true,
+        "hasLegend": true,
+        "hasNavigationDock": true,
+        "legendDockIntersectionArea": 0,
+        "dockStageIntersectionArea": 0,
+        "dockStageGap": 10,
+        "requiredDockStageGap": 10,
+        "viewerChromeStageOk": true,
+        "viewerChromeReserve": 44,
+        "viewerChromeActive": true,
+        "viewerChromeOk": true,
+        "resolvedTheme": "light"
+      }
+    ]
+  },
+  "captures": {
+    "status": "not-requested",
+    "screenshots": [],
+    "contactSheet": null
+  },
+  "sidecars": {
+    "directory": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/review-2",
+    "receipt": "watch-video.browser-check.json",
+    "files": []
+  }
+}

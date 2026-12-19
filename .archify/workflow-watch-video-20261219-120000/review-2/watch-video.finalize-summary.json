@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/candidate.json",
+    "sha256": "28f320887d37748ebe7783133e7ef14af2946d2f554b590255f05c83c39181b5",
+    "bytes": 5063
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/watch-video.html",
+    "sha256": "00caf88cf425280be6dc1121ce64a95530197acdcaebec9f4740ee928ae91b01",
+    "bytes": 1232559
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/review-2/watch-video.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/review-2/watch-video.finalize-summary.json",
+    "browserCheckReceipt": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/review-2/watch-video.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T11:35:28.842Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 16927,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}
