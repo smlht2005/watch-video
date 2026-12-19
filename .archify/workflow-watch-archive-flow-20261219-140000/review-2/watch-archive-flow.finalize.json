@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "workflow",
+  "quality": "showcase",
+  "startedAt": "2026-12-19T23:14:45.268Z",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "sha256": "5551202f07759394eef19472f36a0cb6b2d9728ee227db6457c3577e2ea2a5cc",
+    "bytes": 7641
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+    "sha256": "252f4f68bbcfd6a42ca477b482ecaf4d8fdba67890681cb3a21d61151c01605a",
+    "bytes": 1227546
+  },
+  "stages": {
+    "validate": {
+      "status": "fail",
+      "exitCode": 1,
+      "durationMs": null,
+      "command": [
+        "/opt/node22/bin/node",
+        "/home/user/watch-video/.claude/skills/archify/bin/archify.mjs",
+        "deliver",
+        "workflow",
+        "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+        "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+        "--quality",
+        "showcase",
+        "--json"
+      ],
+      "receipt": {
+        "schemaVersion": 1,
+        "ok": false,
+        "command": "deliver",
+        "receiptId": "6c3365ad-1f85-4a86-9b42-0afaeed6898f",
+        "stage": "render",
+        "type": "workflow",
+        "input": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+        "output": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+        "error": "Workflow layout validation failed:\n- [composition/ambiguous-corridor] showcase workflow edges[14] \"s1\" -> \"sp\" shares a 1125.6px corridor with edges[15] \"s1\" -> \"sm\" at [248, 80] -> [1373.6, 80] (segments 1 and 1; minimum 0px) — adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge.",
+        "diagnostics": [
+          {
+            "code": "composition/ambiguous-corridor",
+            "severity": "error",
+            "message": "[composition/ambiguous-corridor] showcase workflow edges[14] \"s1\" -> \"sp\" shares a 1125.6px corridor with edges[15] \"s1\" -> \"sm\" at [248, 80] -> [1373.6, 80] (segments 1 and 1; minimum 0px) — adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge.",
+            "subject": {
+              "diagramType": "workflow",
+              "collection": "edges",
+              "index": 14,
+              "from": "s1",
+              "to": "sp"
+            },
+            "evidence": {
+              "otherRelationship": {
+                "diagramType": "workflow",
+                "collection": "edges",
+                "index": 15,
+                "from": "s1",
+                "to": "sm"
+              },
+              "overlapLengthPx": 1125.6,
+              "minimumPx": 0,
+              "from": [
+                248,
+                80
+              ],
+              "to": [
+                1373.6,
+                80
+              ],
+              "segmentIndex": 1,
+              "otherSegmentIndex": 1
+            },
+            "supportedFixes": [
+              "adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge"
+            ]
+          }
+        ],
+        "provenance": "failed",
+        "update": {
+          "status": "unavailable",
+          "installedVersion": null,
+          "availableVersion": null,
+          "releaseNotes": null,
+          "checkedAt": null,
+          "source": null,
+          "noticeRequired": false,
+          "noticeText": null,
+          "reason": "disabled"
+        }
+      },
+      "execution": "embedded-in-deliver"
+    },
+    "deliver": {
+      "status": "not-run",
+      "execution": "blocked-by-validate"
+    }
+  },
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "diagnostics": [
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase workflow edges[14] \"s1\" -> \"sp\" shares a 1125.6px corridor with edges[15] \"s1\" -> \"sm\" at [248, 80] -> [1373.6, 80] (segments 1 and 1; minimum 0px) — adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge.",
+      "subject": {
+        "diagramType": "workflow",
+        "collection": "edges",
+        "index": 14,
+        "from": "s1",
+        "to": "sp"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "workflow",
+          "collection": "edges",
+          "index": 15,
+          "from": "s1",
+          "to": "sm"
+        },
+        "overlapLengthPx": 1125.6,
+        "minimumPx": 0,
+        "from": [
+          248,
+          80
+        ],
+        "to": [
+          1373.6,
+          80
+        ],
+        "segmentIndex": 1,
+        "otherSegmentIndex": 1
+      },
+      "supportedFixes": [
+        "adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge"
+      ]
+    }
+  ],
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-2/watch-archive-flow.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-2/watch-archive-flow.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "failedStage": "validate",
+  "finishedAt": "2026-12-19T23:14:55.373Z",
+  "durationMs": 10105,
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T11:35:28.842Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "sha256": "a98eb9a9b944e128e82e070a20bc2a057cd58ebffcd121cca2697691b05aeeb3",
+    "bytes": 7883
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+    "sha256": "252f4f68bbcfd6a42ca477b482ecaf4d8fdba67890681cb3a21d61151c01605a",
+    "bytes": 1227546
+  },
+  "gates": {
+    "validate": "fail",
+    "deliver": "not-run",
+    "check": "not-run",
+    "browser-check": "not-run"
+  },
+  "failedStage": "validate",
+  "diagnostics": [
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"Groq key、分支\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s0",
+        "path": "/nodes/0/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 101.64,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"不強制 --lang\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s1",
+        "path": "/nodes/1/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 94.37999999999998,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"確認連結與候選\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "ok",
+        "path": "/nodes/11/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 101.64,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"watch_archive.py\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s2",
+        "path": "/nodes/2/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 116.16,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"build_report.py\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s5",
+        "path": "/nodes/7/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 108.89999999999999,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"先驗收、兩輪\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s3",
+        "path": "/nodes/3/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 87.11999999999999,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"pick_frames.py\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s4a",
+        "path": "/nodes/4/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 101.64,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    },
+    {
+      "code": "workflow/sublabel-readability",
+      "severity": "error",
+      "message": "Sublabel \"摘要、導圖、中譯\" needs a 12.1px minimum that stays readable on this 1871px canvas, above the supported 8px text row — compact the column spacing or node widths so the canvas is at most 1240px wide; preserve the sublabel's role or protocol.",
+      "subject": {
+        "diagramType": "workflow",
+        "node": "s4b",
+        "path": "/nodes/5/sublabel"
+      },
+      "evidence": {
+        "requiredFontPx": 12.1,
+        "maximumSlotFontPx": 8,
+        "canvasWidthPx": 1871,
+        "maximumCanvasWidthPx": 1240,
+        "requiredTextWidthPx": 116.16,
+        "availableTextWidthPx": 84,
+        "widthPx": 92
+      },
+      "supportedFixes": [
+        "compact column spacing or node widths until the implicit canvas is at most 1240px wide, preserving every node and relationship"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 17,
+    "shown": 8,
+    "truncated": true,
+    "omittedByCode": {
+      "workflow/sublabel-readability": 9
+    }
+  },
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-7/watch-archive-flow.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-7/watch-archive-flow.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T11:35:28.842Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 4841,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "nextAction": {
+    "action": "edit-in-place",
+    "candidate": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "constraint": "Preserve unaffected semantics and geometry; apply each diagnostic's supportedFixes, or the fix its message names, and do not replace the whole candidate.",
+    "then": "finalize-once"
+  }
+}

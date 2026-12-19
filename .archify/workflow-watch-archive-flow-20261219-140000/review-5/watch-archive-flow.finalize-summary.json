@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "sha256": "92bd16226cf01b89be4dcb13111993165ebe6474ed458480e3f24be99f8b9198",
+    "bytes": 7244
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+    "sha256": "252f4f68bbcfd6a42ca477b482ecaf4d8fdba67890681cb3a21d61151c01605a",
+    "bytes": 1227546
+  },
+  "gates": {
+    "validate": "fail",
+    "deliver": "not-run",
+    "check": "not-run",
+    "browser-check": "not-run"
+  },
+  "failedStage": "validate",
+  "diagnostics": [
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase workflow edges[2] \"s2\" -> \"s3\" shares a 440.4px corridor with edges[13] \"s4a\" -> \"s2\" at [52, 527] -> [492.4, 527] (segments 2 and 1; minimum 0px) — adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge.",
+      "subject": {
+        "diagramType": "workflow",
+        "collection": "edges",
+        "index": 2,
+        "from": "s2",
+        "to": "s3"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "workflow",
+          "collection": "edges",
+          "index": 13,
+          "from": "s4a",
+          "to": "s2"
+        },
+        "overlapLengthPx": 440.4,
+        "minimumPx": 0,
+        "from": [
+          52,
+          527
+        ],
+        "to": [
+          492.4,
+          527
+        ],
+        "segmentIndex": 2,
+        "otherSegmentIndex": 1
+      },
+      "supportedFixes": [
+        "adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge"
+      ]
+    },
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase workflow edges[12] \"s3\" -> \"s2\" shares a 247.5px corridor with edges[13] \"s4a\" -> \"s2\" at [20, 279.5] -> [20, 527] (segments 1 and 2; minimum 0px) — adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge.",
+      "subject": {
+        "diagramType": "workflow",
+        "collection": "edges",
+        "index": 12,
+        "from": "s3",
+        "to": "s2"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "workflow",
+          "collection": "edges",
+          "index": 13,
+          "from": "s4a",
+          "to": "s2"
+        },
+        "overlapLengthPx": 247.5,
+        "minimumPx": 0,
+        "from": [
+          20,
+          279.5
+        ],
+        "to": [
+          20,
+          527
+        ],
+        "segmentIndex": 1,
+        "otherSegmentIndex": 2
+      },
+      "supportedFixes": [
+        "adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 2,
+    "shown": 2,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-5/watch-archive-flow.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-5/watch-archive-flow.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T11:35:28.842Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 18556,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "nextAction": {
+    "action": "edit-in-place",
+    "candidate": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "constraint": "Preserve unaffected semantics and geometry; apply each diagnostic's supportedFixes, or the fix its message names, and do not replace the whole candidate.",
+    "then": "finalize-once"
+  }
+}

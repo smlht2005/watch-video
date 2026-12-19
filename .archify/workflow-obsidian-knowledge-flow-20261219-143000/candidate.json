@@ -78,24 +78,24 @@
    "lane": "src",
    "type": "external",
    "label": "影片網址",
-   "sublabel": "yt-dlp＋轉錄",
+   "sublabel": "含 FB／IG 影片",
    "detail": "yt-dlp 下載＋Whisper 轉錄＋截圖"
   },
   {
    "id": "threads",
    "lane": "src",
    "type": "external",
-   "label": "Threads 圖文",
-   "sublabel": "本文＋頁面圖",
-   "detail": "自動抓本文＋全部頁面圖（/embed，只讀公開頁）"
+   "label": "X／Threads 圖文",
+   "sublabel": "自動抓本文＋圖",
+   "detail": "X（Article、帶圖／純文字／引用推文）用 x_fetch.py（fxtwitter 公開介面）；Threads 用 threads_fetch.py；不登入、不讀 cookies；都進 post_fetch.scaffold。article 一章一段、carousel 一頁一段。"
   },
   {
    "id": "upload",
    "lane": "src",
    "type": "external",
-   "label": "使用者上傳圖",
-   "sublabel": "手動 carousel",
-   "detail": "其他平台或抓取失敗 → 手動 carousel 流程"
+   "label": "FB／IG 圖文",
+   "sublabel": "上傳圖＋貼本文",
+   "detail": "Facebook／Instagram 圖文貼文需登入、不繞過，沒有自動抓取；X／Threads 抓取失敗也走這裡：使用者上傳全部頁面圖、貼本文，手動 carousel 流程。"
   },
   {
    "id": "folder",
@@ -186,6 +186,14 @@
    "type": "frontend",
    "label": "在 Obsidian 使用",
    "sublabel": "圖譜、反向連結"
+  },
+  {
+   "id": "mv",
+   "lane": "exp",
+   "type": "security",
+   "label": "改領域／改標題",
+   "sublabel": "dry-run 給你看",
+   "detail": "move_category.py／rename_title.py：先 dry-run，使用者說「搬」／「改」才 --apply；改領域會重匯 Obsidian：影片筆記移位、知識點檔名前綴隨領域改變、舊檔由 manifest 清掉。"
   }
  ],
  "edges": [
@@ -285,6 +293,13 @@
    "to": "obs",
    "label": "開 vault",
    "variant": "emphasis"
+  },
+  {
+   "from": "mv",
+   "to": "export",
+   "label": "說搬才重匯",
+   "variant": "dashed",
+   "role": "branch"
   }
  ],
  "cards": [

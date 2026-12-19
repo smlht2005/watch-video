@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "ok": false,
+  "command": "finalize",
+  "status": "fail",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "sha256": "5551202f07759394eef19472f36a0cb6b2d9728ee227db6457c3577e2ea2a5cc",
+    "bytes": 7641
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+    "sha256": "252f4f68bbcfd6a42ca477b482ecaf4d8fdba67890681cb3a21d61151c01605a",
+    "bytes": 1227546
+  },
+  "gates": {
+    "validate": "fail",
+    "deliver": "not-run",
+    "check": "not-run",
+    "browser-check": "not-run"
+  },
+  "failedStage": "validate",
+  "diagnostics": [
+    {
+      "code": "composition/ambiguous-corridor",
+      "severity": "error",
+      "message": "[composition/ambiguous-corridor] showcase workflow edges[14] \"s1\" -> \"sp\" shares a 1125.6px corridor with edges[15] \"s1\" -> \"sm\" at [248, 80] -> [1373.6, 80] (segments 1 and 1; minimum 0px) — adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge.",
+      "subject": {
+        "diagramType": "workflow",
+        "collection": "edges",
+        "index": 14,
+        "from": "s1",
+        "to": "sp"
+      },
+      "evidence": {
+        "otherRelationship": {
+          "diagramType": "workflow",
+          "collection": "edges",
+          "index": 15,
+          "from": "s1",
+          "to": "sm"
+        },
+        "overlapLengthPx": 1125.6,
+        "minimumPx": 0,
+        "from": [
+          248,
+          80
+        ],
+        "to": [
+          1373.6,
+          80
+        ],
+        "segmentIndex": 1,
+        "otherSegmentIndex": 1
+      },
+      "supportedFixes": [
+        "adjust route/via, bias, or channel coordinates so unrelated edges do not visually merge"
+      ]
+    }
+  ],
+  "diagnosticSummary": {
+    "total": 1,
+    "shown": 1,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-2/watch-archive-flow.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-2/watch-archive-flow.finalize-summary.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T11:35:28.842Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 10105,
+  "browserCheck": {
+    "requested": true,
+    "ran": false
+  },
+  "nextAction": {
+    "action": "edit-in-place",
+    "candidate": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "constraint": "Preserve unaffected semantics and geometry; apply each diagnostic's supportedFixes, or the fix its message names, and do not replace the whole candidate.",
+    "then": "finalize-once"
+  }
+}

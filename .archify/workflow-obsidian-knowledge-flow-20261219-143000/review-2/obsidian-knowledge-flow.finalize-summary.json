@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/candidate.json",
+    "sha256": "3f2a7031b709de73434a466de6fa14e76b6d8930f770985c4310b656e24bf6bf",
+    "bytes": 6828
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/obsidian-knowledge-flow.html",
+    "sha256": "658d81c837a37b89a5d937a9cb17b8614a0a528c8b5a4e8de92e3dfd635b7e52",
+    "bytes": 1238282
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/review-2/obsidian-knowledge-flow.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/review-2/obsidian-knowledge-flow.finalize-summary.json",
+    "browserCheckReceipt": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/review-2/obsidian-knowledge-flow.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-19T11:35:28.842Z",
+    "source": "cache",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 4815,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

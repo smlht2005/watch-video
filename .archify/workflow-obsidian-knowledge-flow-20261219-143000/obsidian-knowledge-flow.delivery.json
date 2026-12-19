@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "93097279-daea-4fed-9dd4-bf5c7b795fcb",
+  "receiptId": "05094397-9b2f-4e6b-b63b-7170f26a5771",
   "status": "current",
   "command": "deliver",
   "type": "workflow",
   "input": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/candidate.json",
   "output": "/home/user/watch-video/.archify/workflow-obsidian-knowledge-flow-20261219-143000/obsidian-knowledge-flow.html",
   "specification": {
-    "sha256": "ff32a934e93e3eef0ddc2169d90a12a0a42a5430bf5d013139f47e1bf70b41fc",
-    "bytes": 6023
+    "sha256": "1c0a7593533b144f437b694d017d99f524df10f40f2090567ab0b086e547af8b",
+    "bytes": 6826
   },
   "artifact": {
-    "sha256": "6489e672eb6c43852694fc955071951588bcba0717b2d186f5e5b150075326df",
-    "bytes": 1234734
+    "sha256": "607717f6a7a445c71835f0b4d4decc85b171811e3cabe58dd7e194a6cafb4367",
+    "bytes": 1237710
   }
 }
