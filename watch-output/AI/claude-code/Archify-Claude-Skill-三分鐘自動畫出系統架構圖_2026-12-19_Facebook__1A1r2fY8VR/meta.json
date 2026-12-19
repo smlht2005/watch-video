@@ -1,0 +1,143 @@
+{
+  "url": "https://www.facebook.com/share/r/1A1r2fY8VR/",
+  "platform": "Facebook",
+  "video_id": "1A1r2fY8VR",
+  "title": "Archify：Claude Skill 三分鐘自動畫出系統架構圖",
+  "title_raw": "47K views · 170 reactions | 👋 想每集一分鐘學一個 AI 技巧，先追蹤這個粉專，下一集直接出現在你的動態。 系統架構圖，這次我一筆都沒畫。 我裝了一個叫 Archify 的 Claude Skill，只下一段指令，叫它去讀我的程式碼。前端、後端兩個資料夾，它自己掃完，三分鐘就出圖。 示範的是我八月歐遊做的旅遊規劃網頁。圖不是死的，點哪個方塊，相關的線就亮起來；同一張圖還能換好幾種風格，要存的話 PNG、SVG 都行，連動畫也能匯出。 💬 留言「工具」，我把安裝方法和我用的指令傳給你 #pinkjhs #Claude #AI工具 #系統架構圖 #archify | pinkjhs.life",
+  "title_override": "Archify：Claude Skill 三分鐘自動畫出系統架構圖",
+  "original_title": "",
+  "category": "AI/claude-code",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "pinkjhs",
+    "Claude",
+    "AI工具",
+    "系統架構圖",
+    "archify"
+  ],
+  "uploader": "pinkjhs.life",
+  "duration": "00:39 (38.6s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "known_asr_errors": [
+    {
+      "time": "00:03",
+      "heard": "Cloud三分鐘就畫好了",
+      "expected": "Claude三分鐘就畫好了",
+      "status": "confirmed",
+      "note": "貼文說明「Claude Skill」、畫面「讓 Claude 讀程式碼」"
+    },
+    {
+      "time": "00:28",
+      "heard": "要成的話",
+      "expected": "要存的話",
+      "status": "confirmed",
+      "note": "依貼文說明「要存的話 PNG、SVG 都行」"
+    }
+  ],
+  "keywords": [
+    "Archify",
+    "Claude Skill",
+    "系統架構圖",
+    "互動式",
+    "SVG",
+    "旅遊規劃網頁"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：系統架構圖一筆都沒畫",
+      "note": "作者（pinkjhs.life）說這張系統架構圖她一筆都沒畫，Claude 三分鐘就畫好，值得先存下來（作者主張，未查證）。",
+      "keywords": [
+        "系統架構圖"
+      ]
+    },
+    {
+      "start": "00:07",
+      "frame": "slide_02.jpg",
+      "title": "Archify：讓 Claude 讀程式碼、畫架構圖的 Skill",
+      "note": "工具叫 Archify，是一個 Claude Skill。畫面三步：讀你的程式碼、自己畫成架構圖、存成可點開的網頁；作者只下一段指令，叫它讀前端、後端兩個資料夾，它自己掃完就出圖（作者主張，未查證）。",
+      "keywords": [
+        "Archify",
+        "Claude Skill"
+      ]
+    },
+    {
+      "start": "00:17",
+      "frame": "slide_03.jpg",
+      "title": "示範對象：作者的旅遊規劃網頁",
+      "note": "示範的專案是作者八月歐遊做的旅遊規劃網頁（畫面：沿途 Alongway，alongway.pinkjhs.com）；Archify 掃描它的前後端程式碼後出圖。",
+      "keywords": [
+        "Alongway",
+        "旅遊規劃網頁"
+      ]
+    },
+    {
+      "start": "00:21",
+      "frame": "slide_04.jpg",
+      "title": "互動式架構圖：點方塊，相關連線亮起",
+      "note": "圖不是靜態圖片：點哪個方塊，與它相關的線就亮起來，方便看出元件之間的依賴關係（畫面：點到 Google Gemini 方塊）。",
+      "keywords": [
+        "互動",
+        "連線高亮"
+      ]
+    },
+    {
+      "start": "00:24",
+      "frame": "slide_05.jpg",
+      "title": "同一張圖可換多種風格",
+      "note": "同一張架構圖可以切換好幾種風格（畫面為深色主題、並有「換風格、一鍵匯出」選單），內容不變、外觀不同。",
+      "keywords": [
+        "換風格",
+        "深色主題"
+      ]
+    },
+    {
+      "start": "00:28",
+      "frame": "slide_06.jpg",
+      "title": "匯出：PNG、SVG，連動畫也能匯出",
+      "note": "作者說要存的話 PNG、SVG 都能匯出，連動畫也行；畫面匯出選單列出多種格式（細項畫面較小，未逐項抄錄）。",
+      "keywords": [
+        "PNG",
+        "SVG",
+        "匯出"
+      ]
+    },
+    {
+      "start": "00:32",
+      "frame": "slide_07.jpg",
+      "title": "結語：留言「工具」領取安裝與指令",
+      "note": "作者說怎麼安裝與她用的指令，留言「工具」就傳給你；安裝方法與指令影片沒有呈現。",
+      "keywords": [
+        "留言領取"
+      ]
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "投影片",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-19",
+    "fixes": 3,
+    "note": ""
+  }
+}
