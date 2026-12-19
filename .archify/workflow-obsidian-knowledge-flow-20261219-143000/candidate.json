@@ -1,0 +1,301 @@
+{
+ "schema_version": 2,
+ "diagram_type": "workflow",
+ "layout": {
+  "mode": "auto"
+ },
+ "meta": {
+  "title": "獨立知識流程：歸檔 → 人確認 → Obsidian",
+  "locale": "zh-TW",
+  "quality_profile": "showcase",
+  "output": ".archify/workflow-obsidian-knowledge-flow-20261219-143000/obsidian-knowledge-flow.html",
+  "legend": {
+   "entries": {
+    "backend": {
+     "label": "腳本自動"
+    },
+    "security": {
+     "label": "Claude 草擬"
+    },
+    "external": {
+     "label": "來源／使用者"
+    },
+    "database": {
+     "label": "產出筆記"
+    },
+    "messagebus": {
+     "label": "傳輸"
+    },
+    "frontend": {
+     "label": "使用"
+    }
+   }
+  }
+ },
+ "lanes": [
+  {
+   "id": "src",
+   "label": "取得內容"
+  },
+  {
+   "id": "script",
+   "label": "腳本"
+  },
+  {
+   "id": "claude",
+   "label": "Claude 草擬（只寫候選）"
+  },
+  {
+   "id": "human",
+   "label": "使用者確認"
+  },
+  {
+   "id": "exp",
+   "label": "匯出腳本"
+  },
+  {
+   "id": "vault",
+   "label": "產出 obsidian-vault/"
+  },
+  {
+   "id": "use",
+   "label": "傳輸與使用"
+  }
+ ],
+ "mainPath": [
+  "url",
+  "folder",
+  "know",
+  "gate",
+  "export",
+  "knote",
+  "git",
+  "obs"
+ ],
+ "nodes": [
+  {
+   "id": "url",
+   "lane": "src",
+   "type": "external",
+   "label": "影片網址",
+   "sublabel": "yt-dlp＋轉錄",
+   "detail": "yt-dlp 下載＋Whisper 轉錄＋截圖"
+  },
+  {
+   "id": "threads",
+   "lane": "src",
+   "type": "external",
+   "label": "Threads 圖文",
+   "sublabel": "本文＋頁面圖",
+   "detail": "自動抓本文＋全部頁面圖（/embed，只讀公開頁）"
+  },
+  {
+   "id": "upload",
+   "lane": "src",
+   "type": "external",
+   "label": "使用者上傳圖",
+   "sublabel": "手動 carousel",
+   "detail": "其他平台或抓取失敗 → 手動 carousel 流程"
+  },
+  {
+   "id": "folder",
+   "lane": "script",
+   "type": "backend",
+   "label": "歸檔資料夾",
+   "sublabel": "watch-output/",
+   "detail": "meta.json、transcript.md、frames/、summary.md、mindmap.md、supplement.md、report.md；可選手寫檔 links.md、knowledge.md（重跑不覆蓋）"
+  },
+  {
+   "id": "draft",
+   "lane": "claude",
+   "type": "security",
+   "label": "4a/4b 摘要＋導圖",
+   "sublabel": "主張標未查證"
+  },
+  {
+   "id": "links",
+   "lane": "claude",
+   "type": "security",
+   "label": "4e 候選連結",
+   "sublabel": "links.md",
+   "detail": "[[概念]]｜關係類型：說明；缺關係說明＝拒絕"
+  },
+  {
+   "id": "know",
+   "lane": "claude",
+   "type": "security",
+   "label": "4f 候選知識點",
+   "sublabel": "knowledge.md",
+   "detail": "出處（頁／時間）＋原文引文＋說明＋標示"
+  },
+  {
+   "id": "gate",
+   "lane": "human",
+   "type": "external",
+   "label": "人的閘門",
+   "sublabel": "逐條確認或刪改",
+   "detail": "確認 → 移到「## 已確認」；沒有分區標題＝整份當候選"
+  },
+  {
+   "id": "export",
+   "lane": "exp",
+   "type": "backend",
+   "label": "obsidian_export",
+   "sublabel": "只取已確認",
+   "detail": "連結只取已確認、不靠相似度；出處連結自動產生；候選未匯出、引文找不到會警告；重匯只覆蓋 generated_by 標記的檔案；--vault 只寫進 watch-archive/"
+  },
+  {
+   "id": "vnote",
+   "lane": "vault",
+   "type": "database",
+   "label": "影片筆記",
+   "sublabel": "導圖＋圖文對照"
+  },
+  {
+   "id": "knote",
+   "lane": "vault",
+   "type": "database",
+   "label": "知識點筆記",
+   "sublabel": "一點一篇"
+  },
+  {
+   "id": "sop",
+   "lane": "vault",
+   "type": "database",
+   "label": "操作 SOP 筆記",
+   "sublabel": "教學影片才有"
+  },
+  {
+   "id": "index",
+   "lane": "vault",
+   "type": "database",
+   "label": "索引＋附件",
+   "sublabel": "00-索引、截圖"
+  },
+  {
+   "id": "git",
+   "lane": "use",
+   "type": "messagebus",
+   "label": "push→本機 pull",
+   "sublabel": "或 --vault 路徑",
+   "detail": "雲端只能 git commit／push；本機 git pull 後把 obsidian-vault/ 當 vault 開，或用 --vault <路徑> 只寫進該 vault 的 watch-archive/"
+  },
+  {
+   "id": "obs",
+   "lane": "use",
+   "type": "frontend",
+   "label": "在 Obsidian 使用",
+   "sublabel": "圖譜、反向連結"
+  }
+ ],
+ "edges": [
+  {
+   "from": "url",
+   "to": "folder",
+   "label": "歸檔",
+   "variant": "emphasis"
+  },
+  {
+   "from": "threads",
+   "to": "folder",
+   "label": "自動骨架",
+   "variant": "default"
+  },
+  {
+   "from": "upload",
+   "to": "folder",
+   "label": "手動",
+   "variant": "default"
+  },
+  {
+   "from": "folder",
+   "to": "draft",
+   "label": "讀稿看圖",
+   "variant": "default"
+  },
+  {
+   "from": "folder",
+   "to": "links",
+   "label": "概念",
+   "variant": "default"
+  },
+  {
+   "from": "folder",
+   "to": "know",
+   "label": "引文",
+   "variant": "emphasis"
+  },
+  {
+   "from": "know",
+   "to": "gate",
+   "label": "候選清單",
+   "variant": "emphasis"
+  },
+  {
+   "from": "links",
+   "to": "gate",
+   "label": "候選",
+   "variant": "default"
+  },
+  {
+   "from": "gate",
+   "to": "know",
+   "label": "未確認留候選",
+   "variant": "dashed",
+   "role": "return"
+  },
+  {
+   "from": "gate",
+   "to": "export",
+   "label": "確認後匯出",
+   "variant": "emphasis"
+  },
+  {
+   "from": "export",
+   "to": "vnote",
+   "label": "影片",
+   "variant": "default"
+  },
+  {
+   "from": "export",
+   "to": "knote",
+   "label": "已確認",
+   "variant": "emphasis"
+  },
+  {
+   "from": "vnote",
+   "to": "sop",
+   "label": "出處連結",
+   "variant": "dashed"
+  },
+  {
+   "from": "export",
+   "to": "index",
+   "label": "索引",
+   "variant": "default"
+  },
+  {
+   "from": "knote",
+   "to": "git",
+   "label": "進 repo",
+   "variant": "emphasis"
+  },
+  {
+   "from": "git",
+   "to": "obs",
+   "label": "開 vault",
+   "variant": "emphasis"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "amber",
+   "title": "原則",
+   "items": [
+    "只放你確認過的",
+    "連結由人選、每條有關係",
+    "影片／貼文主張一律標「未查證」"
+   ]
+  }
+ ]
+}
