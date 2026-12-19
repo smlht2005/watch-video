@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "aeb95e99-df97-4ba6-88b3-4cbd1d2e8355",
+  "status": "current",
+  "command": "deliver",
+  "type": "workflow",
+  "input": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/candidate.json",
+  "output": "/home/user/watch-video/.archify/workflow-watch-video-20261219-120000/watch-video.html",
+  "specification": {
+    "sha256": "435cefab45c11d4a693091b83cfaa97204f6d7770715714fbc320c66e1a8207f",
+    "bytes": 3962
+  },
+  "artifact": {
+    "sha256": "8c2b09a702ce750894e40c2cd7b8c37beb89cbb27aec367f934affd19d335051",
+    "bytes": 1233413
+  }
+}
