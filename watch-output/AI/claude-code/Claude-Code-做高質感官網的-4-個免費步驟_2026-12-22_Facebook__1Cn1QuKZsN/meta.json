@@ -1,0 +1,168 @@
+{
+  "url": "https://www.facebook.com/share/r/1Cn1QuKZsN/",
+  "platform": "Facebook",
+  "video_id": "1Cn1QuKZsN",
+  "title": "Claude Code 做高質感官網的 4 個免費步驟",
+  "title_raw": "38K views · 182 reactions | 💬 底下留言「官網」，我把這 4 步的一鍵安裝指令、開源技能包連結、21st.dev 精選提示詞範例、還有新手排錯教學全部整理成一份實戰手冊了 👇，我直接发你！ （怕忘記記得先 收藏＋追蹤 @airi_aimagic，下一支繼續分享更多一人公司 AI 魔法 🪄） 外面報價 30 萬的高質感官網，我剛剛用 1 行指令就讓 AI 做出來了 🤯 不用會寫程式 不用懂 UI/UX 設計 更不用等外包一個月 只要這 4 個免費步驟，一杯咖啡的時間直接上線 #AI工具 #ClaudeCode #網站設計 #一人公司 #AI自動化 #網頁開發 | AI小魔女Airi - 數位事業打造",
+  "title_override": "Claude Code 做高質感官網的 4 個免費步驟",
+  "original_title": "",
+  "category": "AI/claude-code",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "Claude、Claude Code、CLAUDE.md、Opus 5.5、Sub Agent、額度、prompt cache、sub-agent、compact、managed settings、Fable 5.1"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "claude-code"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "AI工具",
+    "ClaudeCode",
+    "網站設計",
+    "一人公司",
+    "AI自動化",
+    "網頁開發"
+  ],
+  "uploader": "AI小魔女Airi - 數位事業打造",
+  "duration": "01:19 (78.6s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-22",
+  "last_updated": "2026-12-22",
+  "known_asr_errors": [
+    {
+      "time": "00:14",
+      "heard": "開啟終端機",
+      "expected": "打開終端機",
+      "status": "confirmed",
+      "note": "簡轉繁誤改；來源：畫面字幕 00:16"
+    },
+    {
+      "time": "00:34",
+      "heard": "UIUX Pro Max／CLAUDE",
+      "expected": "UI/UX Pro Max／Claude",
+      "status": "confirmed",
+      "note": "來源：畫面標籤 00:36「UI/UX Pro Max 技能包」；字幕寫「灌進 AI」，逐字稿保留口說的 Claude"
+    },
+    {
+      "time": "00:48",
+      "heard": "開啟21st.dev",
+      "expected": "打開 21st.dev",
+      "status": "confirmed",
+      "note": "簡轉繁誤改；來源：畫面字幕 00:50"
+    },
+    {
+      "time": "00:48",
+      "heard": "高階元件庫",
+      "expected": "高級元件庫",
+      "status": "confirmed",
+      "note": "簡轉繁誤改用語；原始轉錄為「高级」"
+    },
+    {
+      "time": "01:17",
+      "heard": "MING PAO CANADA // MING PAO TORONTO",
+      "expected": "（刪除）",
+      "status": "confirmed",
+      "note": "片尾無此內容：畫面只有追蹤按鈕，屬 Whisper 片尾幻覺"
+    }
+  ],
+  "keywords": [
+    "Claude Code",
+    "官網製作",
+    "Framer Motion",
+    "Motion",
+    "UI/UX Pro Max",
+    "21st.dev",
+    "設計技能包",
+    "React 元件庫",
+    "Next.js",
+    "一人公司"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "花 0 元做出 30 萬等級官網",
+      "note": "講者稱外面報價 30 萬的高質感官網，用 AI 就能做出來，不用會寫程式、不用懂設計、不用等外包一個月。畫面列出四個工具：Claude Code、Framer Motion、UI/UX Pro Max、21st.dev，並標示皆為 FREE。金額與「5 分鐘上線」為講者主張，未查證。",
+      "keywords": [
+        "30 萬官網",
+        "4 個免費工具"
+      ],
+      "kind": "intro"
+    },
+    {
+      "start": "00:14",
+      "frame": "slide_02.jpg",
+      "title": "安裝 Claude Code",
+      "note": "打開終端機，貼上官方快速入門頁的一行安裝指令，裝好 Claude Code，之後由 AI 建專案、寫程式碼。畫面指令是 macOS／Linux／WSL 版；同一頁另有 Windows PowerShell 版（見附錄 S1）。畫面卡片寫會用 Next.js + Tailwind 搭好專案，但影片沒有示範實際下的提示詞。",
+      "keywords": [
+        "Claude Code",
+        "安裝指令",
+        "終端機"
+      ]
+    },
+    {
+      "start": "00:21",
+      "frame": "slide_03.jpg",
+      "title": "加上 Framer Motion 動畫套件",
+      "note": "講者認為以前 AI 做的網頁死板又廉價，加上動畫套件後，滑鼠移過去、往下滑動都有蘋果官網那種絲滑微動效（講者主張，未查證）。畫面的 motion.dev 註明此套件已改名：「Previously Framer Motion」，安裝指令是 npm install motion。畫面也出現付費方案 Motion+，並非所有範例都免費。",
+      "keywords": [
+        "Framer Motion",
+        "Motion",
+        "微動效"
+      ]
+    },
+    {
+      "start": "00:34",
+      "frame": "slide_04.jpg",
+      "title": "裝上 UI/UX Pro Max 設計技能包",
+      "note": "安裝開源設計技能包，把排版、配色與留白標準交給 Claude 參考，減少廉價的「AI 塑膠感」（講者主張，未查證）。畫面顯示內容有 57 種風格、95 組配色、56 組字體搭配，支援 8 種技術棧；安裝指令 uipro init --ai 只露出前半段，完整寫法見附錄 S2。",
+      "keywords": [
+        "UI/UX Pro Max",
+        "設計技能包",
+        "AI 塑膠感"
+      ]
+    },
+    {
+      "start": "00:47",
+      "frame": "slide_05.jpg",
+      "title": "從 21st.dev 複製元件提示詞，貼給 Claude Code",
+      "note": "打開 21st.dev 元件庫，挑一個喜歡的區塊，點一下複製提示詞，直接貼給 Claude Code，講者稱 30 秒內就會拼進網站（講者主張，未查證）。畫面動畫顯示 Claude 讀取 app/page.tsx、寫入元件檔、對齊配色與動效。注意畫面上的網站原文：免費帳號一天只能複製兩個提示詞。",
+      "keywords": [
+        "21st.dev",
+        "複製提示詞",
+        "元件庫"
+      ]
+    },
+    {
+      "start": "01:01",
+      "frame": "slide_06.jpg",
+      "title": "一杯咖啡的時間，留言領教學",
+      "note": "講者總結外面收 10 萬、30 萬的官網，現在一個人喝杯咖啡的時間就能搞定（講者主張，未查證），並邀請留言「官網」領取安裝指令與教學。畫面成品只跑在 localhost:3000，影片沒有示範網域與部署上線。",
+      "keywords": [
+        "成本對比",
+        "留言領取"
+      ],
+      "kind": "outro"
+    }
+  ],
+  "video_type": "tutorial",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "section_label": "步驟",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-22",
+    "fixes": 8,
+    "note": "逐行重讀並以畫面字幕核對"
+  }
+}
