@@ -88,8 +88,8 @@
    "id": "s2",
    "lane": "script",
    "type": "backend",
-   "label": "2 影片歸檔",
-   "sublabel": "watch_archive",
+   "label": "2 歸檔",
+   "sublabel": "影片下載轉錄",
    "detail": "下載→字幕或 Groq／WhisperX→語言判斷→中文轉繁體→詞典→語助詞篩選→截圖→寫檔→建報告"
   },
   {
@@ -104,8 +104,8 @@
    "id": "s4a",
    "lane": "claude",
    "type": "security",
-   "label": "4a 分段挑圖",
-   "sublabel": "pick_frames.py",
+   "label": "4a 挑圖",
+   "sublabel": "分段：pick_frames",
    "detail": "合併零碎畫面→slides；逐秒挑重點畫面＋人工確認；每段 2–4 分鐘；動作類一動作一段＋cues 六欄"
   },
   {
@@ -120,15 +120,15 @@
    "id": "s4c",
    "lane": "claude",
    "type": "security",
-   "label": "4c/4d 補充",
-   "sublabel": "supplement、sop",
+   "label": "4c 補充",
+   "sublabel": "4d SOP 選用",
    "detail": "畫面沒唸的原文→supplement.md；螢幕操作教學→sop.md＋截圖＋kb/"
   },
   {
    "id": "s5",
    "lane": "script",
    "type": "backend",
-   "label": "5 重建報告",
+   "label": "5 重建",
    "sublabel": "build_report.py",
    "detail": "slides→一段一圖＋中譯；有補充檔→補充章節＋連結"
   },
@@ -136,7 +136,7 @@
    "id": "s5b",
    "lane": "claude",
    "type": "security",
-   "label": "5b 目視檢查",
+   "label": "5b 目視",
    "sublabel": "md、導圖、PDF",
    "detail": "docx→PDF→看圖：中文、截圖、頁數"
   },
@@ -151,8 +151,8 @@
    "id": "s7",
    "lane": "out",
    "type": "database",
-   "label": "7 提交＋連結",
-   "sublabel": "review_links.py"
+   "label": "7 提交",
+   "sublabel": "給確認連結"
   },
   {
    "id": "ok",
@@ -165,23 +165,23 @@
    "id": "s8",
    "lane": "out",
    "type": "database",
-   "label": "8 PR＋merge",
-   "sublabel": "確認後才開"
+   "label": "8 合併",
+   "sublabel": "PR＋merge"
   },
   {
    "id": "sp",
    "lane": "post",
    "type": "backend",
-   "label": "2 圖文骨架",
-   "sublabel": "X／Threads",
+   "label": "2 骨架",
+   "sublabel": "圖文：X／Threads",
    "detail": "X（Article、帶圖／純文字／引用推文）走 x_fetch.py（fxtwitter 公開介面，不登入、不讀 cookies）；Threads 走 threads_fetch.py；都進 post_fetch.scaffold：article 一章一段、carousel 一頁一段；不轉錄。有影片的推文改走 yt-dlp。"
   },
   {
    "id": "sm",
    "lane": "post",
    "type": "external",
-   "label": "上傳圖＋本文",
-   "sublabel": "FB／IG 圖文",
+   "label": "上傳圖文",
+   "sublabel": "FB／IG 手動",
    "detail": "Facebook／Instagram 圖文貼文沒有自動抓取（需登入，不繞過）；X／Threads 抓取失敗也走這裡：使用者上傳全部頁面圖並貼本文，走手動 carousel 流程。IG Reel 等影片仍走 yt-dlp。"
   },
   {
@@ -196,8 +196,8 @@
    "id": "s9",
    "lane": "maint",
    "type": "security",
-   "label": "9 改領域／標題",
-   "sublabel": "你要改時",
+   "label": "9 改領域",
+   "sublabel": "改標題同流程",
    "detail": "改領域（搬單支、領域改名、合併）用 move_category.py；改標題用 rename_title.py；重複影片先比對再併入。都先 dry-run 列清單，使用者說「搬」／「改」才 --apply：改 meta、搬資料夾、更新白名單、重建 index、重匯 Obsidian；不自動開 PR。"
   }
  ],
@@ -277,9 +277,11 @@
   {
    "from": "s3",
    "to": "s2",
-   "label": "重跑",
+   "label": "語言錯／漏轉重跑",
    "variant": "dashed",
-   "role": "return"
+   "role": "return",
+   "fromSide": "top",
+   "toSide": "bottom"
   },
   {
    "from": "s1",
@@ -318,6 +320,15 @@
    "label": "說搬才套用",
    "variant": "dashed",
    "role": "branch"
+  },
+  {
+   "from": "s4a",
+   "to": "s2",
+   "label": "截圖不足補 cue",
+   "variant": "dashed",
+   "role": "return",
+   "fromSide": "top",
+   "toSide": "right"
   }
  ],
  "cards": [

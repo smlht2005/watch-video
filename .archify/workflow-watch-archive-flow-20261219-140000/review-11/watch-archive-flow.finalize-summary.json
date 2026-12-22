@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "workflow",
+  "quality": "showcase",
+  "specification": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
+    "sha256": "0ba1220767a13d0951c25ada5bb63e50401c1244871fdd569daa49a0b25f2a75",
+    "bytes": 8306
+  },
+  "artifact": {
+    "path": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
+    "sha256": "ca28a93e4c33984762a80341c2fa1a9133c335dfa1a1b14a27e36094e8434ff1",
+    "bytes": 1240563
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "pass"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-11/watch-archive-flow.finalize.json",
+    "summaryReceipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-11/watch-archive-flow.finalize-summary.json",
+    "browserCheckReceipt": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/review-11/watch-archive-flow.browser-check.json"
+  },
+  "update": {
+    "status": "current",
+    "installedVersion": "3.4.0",
+    "availableVersion": "3.4.0",
+    "releaseNotes": null,
+    "checkedAt": "2026-12-22T23:50:00.910Z",
+    "source": "network",
+    "noticeRequired": false,
+    "noticeText": null
+  },
+  "visualReview": "not-requested",
+  "durationMs": 11650,
+  "browserCheck": {
+    "requested": true,
+    "ran": true
+  }
+}

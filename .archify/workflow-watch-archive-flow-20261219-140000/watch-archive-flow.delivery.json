@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "receiptId": "c0eb53d8-878d-4bbd-9c86-9bfa95a80b80",
+  "receiptId": "7373dc30-d847-4dd9-bb9d-960a00f4e16c",
   "status": "current",
   "command": "deliver",
   "type": "workflow",
   "input": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/candidate.json",
   "output": "/home/user/watch-video/.archify/workflow-watch-archive-flow-20261219-140000/watch-archive-flow.html",
   "specification": {
-    "sha256": "9d0a9a156650882225fddce5bf1c33d326dde57eeeb2e5b40cb8de07ddce8ff2",
-    "bytes": 8078
+    "sha256": "a19f636cdd25547dc7f07528b0910a435d6f22099cd67210864121525efcb165",
+    "bytes": 8263
   },
   "artifact": {
-    "sha256": "2d3294cf4251ca2d5268e28da7e74bdf7e542bdba41a2116b8492dca1b4090e6",
-    "bytes": 1239745
+    "sha256": "a1109d006c82e01ed251de6c392e03cadab71adb06408986e75d01a59f4c8ddb",
+    "bytes": 1239158
   }
 }
