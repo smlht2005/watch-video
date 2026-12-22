@@ -1,6 +1,7 @@
-# 788 shares · 54 comments
+# 手機專業模式拍絲絨流水（自擬）
 
 - 來源：https://www.facebook.com/share/r/1eof9tDpta/
+- 原標題：788 shares · 54 comments
 - 平台 / 上傳者：Facebook / Camera click Photography
 - 長度：00:19 (19.1s)
 - 逐字稿來源：whisper (groq)
