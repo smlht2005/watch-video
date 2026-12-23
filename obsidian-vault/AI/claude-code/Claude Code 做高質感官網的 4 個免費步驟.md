@@ -7,7 +7,7 @@ video_id: "1Cn1QuKZsN"
 uploader: "AI小魔女Airi - 數位事業打造"
 category: "AI/claude-code"
 date: "2026-12-22"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/claude-code/Claude-Code-做高質感官網的-4-個免費步驟_2026-12-22_Facebook__1Cn1QuKZsN"
 generated_by: watch-archive
 aliases:
@@ -27,6 +27,11 @@ tags:
   - "一人公司"
 related:
   - "[[Claude Code 做高質感官網的 4 個免費步驟_操作SOP]]"
+  - "[[claude-code_安裝指令只是起點，官網要靠四個工具疊加]]"
+  - "[[claude-code_用動畫套件改善 AI 網頁的死板感]]"
+  - "[[claude-code_把設計標準做成技能包交給 AI]]"
+  - "[[claude-code_元件庫可以直接複製成給 AI 的提示詞]]"
+  - "[[claude-code_30 秒拼進網站的說法與免費額度]]"
 ---
 
 # Claude Code 做高質感官網的 4 個免費步驟
@@ -119,6 +124,14 @@ related:
 
 外面收你10萬、30萬的官網，現在你一個人喝杯咖啡的時間就能搞定，我把這四步的一鍵安裝指令、技能包連結，跟完整教學全部整理好了，留言「官網」，我直接私訊發給你。
 
+
+## 知識點
+
+- [[claude-code_安裝指令只是起點，官網要靠四個工具疊加]]
+- [[claude-code_用動畫套件改善 AI 網頁的死板感]]
+- [[claude-code_把設計標準做成技能包交給 AI]]
+- [[claude-code_元件庫可以直接複製成給 AI 的提示詞]]
+- [[claude-code_30 秒拼進網站的說法與免費額度]]
 
 ## 操作 SOP
 
