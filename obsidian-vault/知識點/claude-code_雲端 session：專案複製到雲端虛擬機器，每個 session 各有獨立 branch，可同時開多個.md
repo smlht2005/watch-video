@@ -4,7 +4,7 @@ aliases:
   - "雲端 session：專案複製到雲端虛擬機器，每個 session 各有獨立 branch，可同時開多個"
 type: knowledge-point
 video_id: "DeontLSj5Uj"
-source_note: "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+source_note: "[[用雲端 session 讓 Claude Code 不停工]]"
 origin: "00:13"
 claim: "講者主張，未查證"
 category: "AI/claude-code"
@@ -24,7 +24,7 @@ tags:
   - "diff"
   - "多-session-平行"
 related:
-  - "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+  - "[[用雲端 session 讓 Claude Code 不停工]]"
 ---
 
 # 雲端 session：專案複製到雲端虛擬機器，每個 session 各有獨立 branch，可同時開多個
@@ -33,7 +33,7 @@ related:
 
 > 「它把你的專案從GitHub複製到雲端一臺虛擬機器」
 >
-> — [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 1：本機 vs 雲端 session（00:00–00:20）|00:13]]
+> — [[用雲端 session 讓 Claude Code 不停工#主題 1：本機 vs 雲端 session（00:00–00:20）|00:13]]
 
 > [!quote]- 前後文（00:02–00:22）
 > - [00:02] 拿起手機，欸？他還在跑，還跑來問你問題
@@ -55,4 +55,4 @@ related:
 
 ## 出處
 
-- [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 1：本機 vs 雲端 session（00:00–00:20）|Claude Code 雲端 session：筆電蓋上也能繼續跑]]（00:13）
+- [[用雲端 session 讓 Claude Code 不停工#主題 1：本機 vs 雲端 session（00:00–00:20）|用雲端 session 讓 Claude Code 不停工]]（00:13）

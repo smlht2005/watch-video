@@ -1,5 +1,5 @@
 ---
-title: "Claude Code 雲端 session：筆電蓋上也能繼續跑"
+title: "用雲端 session 讓 Claude Code 不停工"
 type: video-note
 source: "https://www.instagram.com/reel/DeontLSj5Uj/?cplk=MTFkZDN3c3dtY2tmaQ=="
 platform: "Instagram"
@@ -8,10 +8,11 @@ uploader: "AI懶人報"
 category: "AI/claude-code"
 date: "2026-10-21"
 status: reviewed
-origin_folder: "watch-output/AI/claude-code/2026-10-21_Instagram_Claude-Code-雲端-session-筆電蓋上也能繼續跑__DeontLSj5Uj"
+origin_folder: "watch-output/AI/claude-code/用雲端-session-讓-Claude-Code-不停工_2026-10-21_Instagram__DeontLSj5Uj"
 generated_by: watch-archive
 aliases:
-  - "Claude Code 雲端 session：筆電蓋上也能繼續跑"
+  - "用雲端 session 讓 Claude Code 不停工"
+  - "Video by ai.lanrenbao"
 tags:
   - "watch-archive"
   - "AI/claude-code"
@@ -32,11 +33,11 @@ related:
   - "[[claude-code_官方文件核對：`claude --teleport` 與 `claude --cloud` 的完整用法與前提]]"
 ---
 
-# Claude Code 雲端 session：筆電蓋上也能繼續跑
+# 用雲端 session 讓 Claude Code 不停工
 
 ## 思維導圖
 
-- Claude Code 雲端 session：筆電蓋上也能…
+- 用雲端 session 讓 Claude Code 不停工
   - 本機 vs 雲端 sessi…
     - Remote Control
     - 雲端虛擬機器
@@ -92,5 +93,5 @@ related:
 
 ## 來源
 
-- 原始資料夾：`watch-output/AI/claude-code/2026-10-21_Instagram_Claude-Code-雲端-session-筆電蓋上也能繼續跑__DeontLSj5Uj`
+- 原始資料夾：`watch-output/AI/claude-code/用雲端-session-讓-Claude-Code-不停工_2026-10-21_Instagram__DeontLSj5Uj`
 - 逐字稿來源：whisper (groq)

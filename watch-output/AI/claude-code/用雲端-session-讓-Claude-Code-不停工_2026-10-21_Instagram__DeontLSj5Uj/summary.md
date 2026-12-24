@@ -1,4 +1,4 @@
-# 摘要：Claude Code 雲端 session：筆電蓋上也能繼續跑
+# 摘要：用雲端 session 讓 Claude Code 不停工
 
 **一句話重點**：講者介紹 Claude Code 的「雲端 session」——把專案從 GitHub 複製到雲端虛擬機器、用自己的 branch 在背景工作，筆電蓋上也不中斷，並可用手機審查、再 teleport 回本機（以下皆為講者主張，未查證）。
 

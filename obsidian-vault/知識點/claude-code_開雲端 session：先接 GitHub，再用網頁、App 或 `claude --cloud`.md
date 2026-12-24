@@ -4,7 +4,7 @@ aliases:
   - "開雲端 session：先接 GitHub，再用網頁、App 或 `claude --cloud`"
 type: knowledge-point
 video_id: "DeontLSj5Uj"
-source_note: "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+source_note: "[[用雲端 session 讓 Claude Code 不停工]]"
 origin: "00:23"
 claim: "講者主張，未查證"
 category: "AI/claude-code"
@@ -24,7 +24,7 @@ tags:
   - "diff"
   - "多-session-平行"
 related:
-  - "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+  - "[[用雲端 session 讓 Claude Code 不停工]]"
 ---
 
 # 開雲端 session：先接 GitHub，再用網頁、App 或 `claude --cloud`
@@ -33,7 +33,7 @@ related:
 
 > 「網頁、手機App、桌面App都能開」
 >
-> — [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 2：開啟方式、接 GitHub、手機審查（00:20–00:34）|00:23]]
+> — [[用雲端 session 讓 Claude Code 不停工#主題 2：開啟方式、接 GitHub、手機審查（00:20–00:34）|00:23]]
 
 > [!quote]- 前後文（00:13–00:32）
 > - [00:13] 它把你的專案從GitHub複製到雲端一臺虛擬機器
@@ -55,4 +55,4 @@ related:
 
 ## 出處
 
-- [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 2：開啟方式、接 GitHub、手機審查（00:20–00:34）|Claude Code 雲端 session：筆電蓋上也能繼續跑]]（00:23）
+- [[用雲端 session 讓 Claude Code 不停工#主題 2：開啟方式、接 GitHub、手機審查（00:20–00:34）|用雲端 session 讓 Claude Code 不停工]]（00:23）

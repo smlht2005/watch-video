@@ -1,4 +1,4 @@
-# Claude Code 雲端 session：筆電蓋上也能繼續跑
+# 用雲端 session 讓 Claude Code 不停工
 
 _Source: whisper (groq)._
 

@@ -1,6 +1,7 @@
-# Claude Code 雲端 session：筆電蓋上也能繼續跑
+# 用雲端 session 讓 Claude Code 不停工
 
 - 來源：https://www.instagram.com/reel/DeontLSj5Uj/?cplk=MTFkZDN3c3dtY2tmaQ==
+- 原標題：Video by ai.lanrenbao（佔位標題，新標題為依內容自擬）
 - 平台 / 上傳者：Instagram / AI懶人報
 - 長度：00:47 (47.1s)
 - 逐字稿來源：whisper (groq)

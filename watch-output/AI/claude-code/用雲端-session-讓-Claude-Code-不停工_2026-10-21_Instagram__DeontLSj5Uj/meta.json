@@ -2,9 +2,9 @@
   "url": "https://www.instagram.com/reel/DeontLSj5Uj/?cplk=MTFkZDN3c3dtY2tmaQ==",
   "platform": "Instagram",
   "video_id": "DeontLSj5Uj",
-  "title": "Claude Code 雲端 session：筆電蓋上也能繼續跑",
+  "title": "用雲端 session 讓 Claude Code 不停工",
   "title_raw": "Video by ai.lanrenbao",
-  "title_override": "Claude Code 雲端 session：筆電蓋上也能繼續跑",
+  "title_override": "用雲端 session 讓 Claude Code 不停工",
   "category": "AI/claude-code",
   "whisper_hints": {
     "language": "auto",
@@ -109,5 +109,6 @@
     "date": "2026-12-24",
     "fixes": 5,
     "note": ""
-  }
+  },
+  "original_title": "Video by ai.lanrenbao"
 }

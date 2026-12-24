@@ -32,9 +32,9 @@
 | 2026-11-22 | TikTok | 照著別人的爆款店，三步搭出你自己的 Shopify 店。 先說清楚：不是抄人家的 logo 和文案，是學人家怎麼讓客人下單。 Claude... | 01:14 (73.7s) | whisper (groq) | [開啟](./AI/claude-code/照著別人的爆款店-三步搭出你自己的-Shopify-店-先說清楚-不是抄人家的_2026-11-22_TikTok__7710796109655887122/) |
 | 2026-11-11 | TikTok | Claude 推出試算表與白板：Anthropic 六批工具一次看 | 02:13 (133.2s) | whisper (groq) | [開啟](./AI/claude-code/Claude-推出試算表與白板-Anthropic-六批工具一次看_2026-11-11_TikTok__7706784812530568468/) |
 | 2026-11-09 | Instagram | CodeGraph 讓 Claude Code 查程式碼地圖 | 00:53 (53.5s) | whisper (groq) | [開啟](./AI/claude-code/CodeGraph-讓-Claude-Code-查程式碼地圖_2026-11-09_Instagram__DfUMThQE3fc/) |
+| 2026-10-21 | Instagram | 用雲端 session 讓 Claude Code 不停工 | 00:47 (47.1s) | whisper (groq) | [開啟](./AI/claude-code/用雲端-session-讓-Claude-Code-不停工_2026-10-21_Instagram__DeontLSj5Uj/) |
 | 2026-10-21 | Instagram | M3E Canvas：拖拉畫 App 畫面、一鍵轉成 prompt | 01:02 (62.1s) | whisper (groq) | [開啟](./AI/claude-code/M3E-Canvas-拖拉畫-App-畫面-一鍵轉成-prompt_2026-10-21_Instagram__DddPhkuxDUo/) |
 | 2026-10-21 | Instagram | GitHub 爆紅 4 個 AI Agent 工具 | 00:47 (47.4s) | whisper (groq) | [開啟](./AI/claude-code/GitHub-爆紅-4-個-AI-Agent-工具_2026-10-21_Instagram__DehA7RfTkaN/) |
-| 2026-10-21 | Instagram | Claude Code 雲端 session：筆電蓋上也能繼續跑 | 00:47 (47.1s) | whisper (groq) | [開啟](./AI/claude-code/2026-10-21_Instagram_Claude-Code-雲端-session-筆電蓋上也能繼續跑__DeontLSj5Uj/) |
 | 2026-10-11 | X | Ryan Carter：Claude Code 的 token 與提示快取省錢術 | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter-Claude-Code-的-token-與提示快取省錢術_2026-10-11_X__2109089199014220129/) |
 | 2026-10-11 | Instagram | Claude 額度省用法：CLAUDE.md 模型分工 | 00:42 (42.1s) | whisper (groq) | [開啟](./AI/claude-code/Claude-額度省用法-CLAUDE-md-模型分工_2026-10-11_Instagram__DeUPXT1s44U/) |
 

@@ -4,7 +4,7 @@ aliases:
   - "本機 Claude Code 與遙控都依賴電腦開機"
 type: knowledge-point
 video_id: "DeontLSj5Uj"
-source_note: "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+source_note: "[[用雲端 session 讓 Claude Code 不停工]]"
 origin: "00:08"
 claim: "講者主張，未查證"
 category: "AI/claude-code"
@@ -24,7 +24,7 @@ tags:
   - "diff"
   - "多-session-平行"
 related:
-  - "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+  - "[[用雲端 session 讓 Claude Code 不停工]]"
 ---
 
 # 本機 Claude Code 與遙控都依賴電腦開機
@@ -33,7 +33,7 @@ related:
 
 > 「電腦一睡，它就跟著停」
 >
-> — [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 1：本機 vs 雲端 session（00:00–00:20）|00:08]]
+> — [[用雲端 session 讓 Claude Code 不停工#主題 1：本機 vs 雲端 session（00:00–00:20）|00:08]]
 
 > [!quote]- 前後文（00:00–00:20）
 > - [00:00] 筆電蓋起來，Claude 還在幫你寫
@@ -55,4 +55,4 @@ related:
 
 ## 出處
 
-- [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 1：本機 vs 雲端 session（00:00–00:20）|Claude Code 雲端 session：筆電蓋上也能繼續跑]]（00:08）
+- [[用雲端 session 讓 Claude Code 不停工#主題 1：本機 vs 雲端 session（00:00–00:20）|用雲端 session 讓 Claude Code 不停工]]（00:08）

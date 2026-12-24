@@ -4,7 +4,7 @@ aliases:
   - "官方文件核對：`claude --teleport` 與 `claude --cloud` 的完整用法與前提"
 type: knowledge-point
 video_id: "DeontLSj5Uj"
-source_note: "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+source_note: "[[用雲端 session 讓 Claude Code 不停工]]"
 origin: "00:34"
 claim: "整理者補充（官方文件核對，影片本身未講；文件可能隨版本更新）"
 category: "AI/claude-code"
@@ -24,7 +24,7 @@ tags:
   - "diff"
   - "多-session-平行"
 related:
-  - "[[Claude Code 雲端 session：筆電蓋上也能繼續跑]]"
+  - "[[用雲端 session 讓 Claude Code 不停工]]"
 ---
 
 # 官方文件核對：`claude --teleport` 與 `claude --cloud` 的完整用法與前提
@@ -33,7 +33,7 @@ related:
 
 > 「終端機打 claude --teleport」
 >
-> — [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 3：teleport 拉回電腦與多 session 並行（00:34–00:47）|00:34]]
+> — [[用雲端 session 讓 Claude Code 不停工#主題 3：teleport 拉回電腦與多 session 並行（00:34–00:47）|00:34]]
 
 > [!quote]- 前後文（00:25–00:43）
 > - [00:25] 終端機打 claude --cloud 也行
@@ -55,4 +55,4 @@ related:
 
 ## 出處
 
-- [[Claude Code 雲端 session：筆電蓋上也能繼續跑#主題 3：teleport 拉回電腦與多 session 並行（00:34–00:47）|Claude Code 雲端 session：筆電蓋上也能繼續跑]]（00:34）
+- [[用雲端 session 讓 Claude Code 不停工#主題 3：teleport 拉回電腦與多 session 並行（00:34–00:47）|用雲端 session 讓 Claude Code 不停工]]（00:34）
