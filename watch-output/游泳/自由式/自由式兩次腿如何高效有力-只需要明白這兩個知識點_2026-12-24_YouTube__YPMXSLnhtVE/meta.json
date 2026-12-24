@@ -1,0 +1,182 @@
+{
+  "url": "https://www.youtube.com/shorts/YPMXSLnhtVE",
+  "platform": "YouTube",
+  "video_id": "YPMXSLnhtVE",
+  "title": "自由式兩次腿如何高效有力？ 只需要明白這兩個知識點",
+  "title_raw": "自由式兩次腿如何高效有力？ 只需要明白這兩個知識點 #自由式二次腿 #自由式 #遊泳知識分享",
+  "title_override": "",
+  "original_title": "",
+  "category": "游泳/自由式",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "groq",
+  "detected_language": "zh",
+  "language_source": "whisper (groq) on original zh audio; captions were English auto-dub",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "自由式二次腿",
+    "自由式",
+    "遊泳知識分享"
+  ],
+  "uploader": "Meadow Lake Video",
+  "duration": "01:18 (77.8s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)：YouTube 中文原音軌（英文字幕為自動配音，存 transcript.captions.md）",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "known_asr_errors": [
+    {
+      "time": "00:16",
+      "heard": "同步的寬步",
+      "expected": "同側的髖部（畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:19",
+      "heard": "轉寬／寬與尖／肩寬／寬部",
+      "expected": "轉髖／髖與肩／肩髖／髖部（畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:24",
+      "heard": "滑水、滑手",
+      "expected": "划水、划手（畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:27",
+      "heard": "完成一臂",
+      "expected": "完成移臂（畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:49",
+      "heard": "邊狀踢腿",
+      "expected": "鞭狀踢腿（畫面字幕寫「边状」，但畫面標籤為「鞭状腿」、英文配音為 whipping motion）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:59",
+      "heard": "暴水",
+      "expected": "抱水（畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "自由式",
+    "兩次腿",
+    "二次腿",
+    "踢腿",
+    "轉髖",
+    "鞭狀踢腿",
+    "移臂",
+    "流線型",
+    "划手同步",
+    "游泳技巧"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "兩次腿為何「不走水」",
+      "note": "講者點出常見煩惱：學會了自由式兩次腿（整理者補充：一個划臂週期踢兩下），卻感覺身體不前進；原因是沒弄懂接下來的兩個要點。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:09",
+      "title": "下踢帶動轉髖（第一點）",
+      "note": "第一點：踢腿最大的作用是幫助身體轉動。用力往下踢時，同側髖部被反作用力抬起，形成轉髖姿勢。",
+      "cues": {
+        "起始姿勢": "俯臥自由式游進中",
+        "動作要領": "一腿用力往下踢，讓同側髖部被反作用力抬起，形成轉髖",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "踢腿不只是推進，主要用來帶動身體轉動（講者主張，未查證）",
+        "目標部位": "髖部、腿"
+      },
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:21",
+      "title": "肩髖同轉、順勢移臂",
+      "note": "轉髖時髖與肩同步轉動；手臂剛好划完水、肩髖都在高位，就能順勢移臂，重心偏移使流線型最佳、阻力最小。",
+      "cues": {
+        "起始姿勢": "接上一動作的轉髖姿勢",
+        "動作要領": "髖與肩同轉；划水結束時肩、髖都在高位，順勢完成移臂；重心向一側偏移",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "流線型最佳、阻力最小（講者主張，未查證）",
+        "目標部位": "肩、髖、軀幹轉動"
+      },
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:35",
+      "title": "左右都要重踢、與划手同步（第二點）",
+      "note": "第二點：踢腿不是胡亂踢、隨便擺腿。兩次腿不論左腿右腿都要重踢，才能產生最大動能並與划手同步，因此要用鞭狀踢腿。",
+      "cues": {
+        "起始姿勢": "自由式游進中",
+        "動作要領": "左右腿每一下都用力重踢，時機與划手同步",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明（講者只說左腿右腿都要重踢）",
+        "注意事項・常見錯誤": "常見錯誤：隨便擺一下腿就完事（講者主張）",
+        "目標部位": "雙腿"
+      },
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "00:53",
+      "title": "側髖抬腿（準備動作）",
+      "note": "鞭狀踢腿的發力點從髖部開始：先向下側髖、抬腿，完成準備動作。",
+      "cues": {
+        "起始姿勢": "準備踢腿的那一側",
+        "動作要領": "先向下側髖，把腿抬起，作為鞭踢的預備",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "發力從髖部開始，不是從膝蓋（講者主張，未查證）",
+        "目標部位": "髖部"
+      },
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "00:59",
+      "title": "抱水時前頂鞭狀踢腿",
+      "note": "在抱水時用力前頂踢腿，力量從髖部依序傳到大腿、小腿，最後到腳背，形成高效的鞭狀踢腿。",
+      "cues": {
+        "起始姿勢": "側髖抬腿後",
+        "動作要領": "抱水同時用力前頂踢腿；力量依序：髖部→大腿→小腿→腳背",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "踢腿時機對準抱水（講者主張，未查證）",
+        "目標部位": "髖、大腿、小腿、腳背"
+      },
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "01:09",
+      "kind": "outro",
+      "title": "與划手合力，像火箭向前",
+      "note": "踢腿與划手形成合力，讓身體像火箭一樣向前穿梭，就完成高效的自由式兩次腿（講者主張，未查證）。",
+      "frame": "slide_07.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-24",
+    "fixes": 6,
+    "note": "改用中文原音重轉；依燒入字幕校正髖／肩／划水／移臂／抱水／鞭狀；「划」為誤報保留"
+  }
+}
