@@ -1,0 +1,283 @@
+{
+ "schema_version": 2,
+ "diagram_type": "workflow",
+ "layout": {
+  "mode": "auto"
+ },
+ "meta": {
+  "title": "watch-archive 歸檔流程",
+  "locale": "zh-TW",
+  "quality_profile": "showcase",
+  "output": ".archify/workflow-watch-archive-20261224/watch-archive-flow.html",
+  "legend": {
+   "mode": "hidden"
+  }
+ },
+ "lanes": [
+  {
+   "id": "auto",
+   "label": "腳本執行"
+  },
+  {
+   "id": "judge",
+   "label": "Claude 判斷"
+  },
+  {
+   "id": "out",
+   "label": "產出與交付"
+  }
+ ],
+ "mainPath": [
+  "env",
+  "arg",
+  "arc",
+  "proof",
+  "slide",
+  "cont",
+  "chart",
+  "supp",
+  "build",
+  "check",
+  "send",
+  "ok",
+  "merge"
+ ],
+ "nodes": [
+  {
+   "id": "env",
+   "lane": "auto",
+   "col": 0,
+   "type": "external",
+   "label": "0 環境",
+   "sublabel": "Groq key・開分支"
+  },
+  {
+   "id": "arg",
+   "lane": "auto",
+   "col": 1,
+   "type": "frontend",
+   "label": "1 選參數",
+   "sublabel": "領域・標題・語言自動"
+  },
+  {
+   "id": "arc",
+   "lane": "auto",
+   "col": 2,
+   "type": "backend",
+   "label": "2 歸檔",
+   "sublabel": "轉錄・轉繁・截圖"
+  },
+  {
+   "id": "proof",
+   "lane": "judge",
+   "col": 2,
+   "type": "frontend",
+   "label": "3 校稿",
+   "sublabel": "驗收＋兩輪校對"
+  },
+  {
+   "id": "slide",
+   "lane": "judge",
+   "col": 3,
+   "type": "frontend",
+   "label": "4a 分段配圖",
+   "sublabel": "看圖確認每段截圖"
+  },
+  {
+   "id": "cont",
+   "lane": "judge",
+   "col": 4,
+   "type": "frontend",
+   "label": "4b 補內容",
+   "sublabel": "摘要・導圖・中譯"
+  },
+  {
+   "id": "chart",
+   "lane": "judge",
+   "col": 5,
+   "type": "frontend",
+   "label": "總結圖表",
+   "sublabel": "有公式／步驟才做",
+   "tag": "chart.png"
+  },
+  {
+   "id": "supp",
+   "lane": "out",
+   "col": 5,
+   "type": "frontend",
+   "label": "4c・4d 補充",
+   "sublabel": "supplement・SOP"
+  },
+  {
+   "id": "build",
+   "lane": "out",
+   "col": 4,
+   "type": "backend",
+   "label": "5 重建報告",
+   "sublabel": "build_report.py"
+  },
+  {
+   "id": "check",
+   "lane": "out",
+   "col": 3,
+   "type": "backend",
+   "label": "5b 目視檢查",
+   "sublabel": "中文・截圖・版面"
+  },
+  {
+   "id": "send",
+   "lane": "out",
+   "col": 2,
+   "type": "cloud",
+   "label": "6–7 交付",
+   "sublabel": "push＋確認連結"
+  },
+  {
+   "id": "ok",
+   "lane": "out",
+   "col": 1,
+   "type": "security",
+   "label": "使用者確認",
+   "sublabel": "未確認不合併"
+  },
+  {
+   "id": "merge",
+   "lane": "out",
+   "col": 0,
+   "type": "cloud",
+   "label": "8 PR＋merge",
+   "sublabel": "知識點匯出"
+  }
+ ],
+ "edges": [
+  {
+   "id": "env-arg",
+   "from": "env",
+   "to": "arg",
+   "label": "就緒",
+   "variant": "emphasis"
+  },
+  {
+   "id": "arg-arc",
+   "from": "arg",
+   "to": "arc",
+   "label": "執行",
+   "variant": "emphasis"
+  },
+  {
+   "id": "arc-proof",
+   "from": "arc",
+   "to": "proof",
+   "label": "逐字稿",
+   "variant": "emphasis"
+  },
+  {
+   "id": "proof-slide",
+   "from": "proof",
+   "to": "slide",
+   "label": "校正後",
+   "variant": "emphasis"
+  },
+  {
+   "id": "slide-cont",
+   "from": "slide",
+   "to": "cont",
+   "label": "段落",
+   "variant": "emphasis"
+  },
+  {
+   "id": "cont-chart",
+   "from": "cont",
+   "to": "chart",
+   "label": "可整理",
+   "variant": "emphasis"
+  },
+  {
+   "id": "chart-supp",
+   "from": "chart",
+   "to": "supp",
+   "label": "續補",
+   "variant": "emphasis"
+  },
+  {
+   "id": "supp-build",
+   "from": "supp",
+   "to": "build",
+   "label": "重建",
+   "variant": "emphasis"
+  },
+  {
+   "id": "build-check",
+   "from": "build",
+   "to": "check",
+   "label": "檢查",
+   "variant": "emphasis"
+  },
+  {
+   "id": "check-send",
+   "from": "check",
+   "to": "send",
+   "label": "通過",
+   "variant": "emphasis"
+  },
+  {
+   "id": "send-ok",
+   "from": "send",
+   "to": "ok",
+   "label": "待確認",
+   "variant": "emphasis"
+  },
+  {
+   "id": "ok-merge",
+   "from": "ok",
+   "to": "merge",
+   "label": "確認",
+   "variant": "emphasis"
+  },
+  {
+   "id": "proof-arc",
+   "from": "proof",
+   "to": "arc",
+   "label": "語言錯／漏轉",
+   "variant": "dashed",
+   "role": "return"
+  },
+  {
+   "id": "slide-arc",
+   "from": "slide",
+   "to": "arc",
+   "label": "截圖不足",
+   "variant": "dashed",
+   "role": "return"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "amber",
+   "title": "守則",
+   "items": [
+    "不印出 API key",
+    "不強制 --lang",
+    "影片主張一律標未查證"
+   ]
+  },
+  {
+   "dot": "cyan",
+   "title": "依影片類型",
+   "items": [
+    "講座／講經：去語助詞",
+    "動作類：一動作一段",
+    "外語：另寫繁中中譯"
+   ]
+  },
+  {
+   "dot": "rose",
+   "title": "旁支（先 dry-run）",
+   "items": [
+    "改領域 move_category.py",
+    "改標題 rename_title.py",
+    "重複影片先比對再併"
+   ]
+  }
+ ]
+}

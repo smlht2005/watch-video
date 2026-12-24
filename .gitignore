@@ -8,3 +8,4 @@ watch-output/**/waitConfirm/
 
 # 本機歸檔執行紀錄
 .archive_*.log
+.archify/
