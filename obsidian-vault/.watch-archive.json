@@ -816,6 +816,14 @@
  "DejZRx-gtMG": [
   "AI/新模型來了，你的提示詞有一半該刪了：7 個改法.md"
  ],
+ "DeontLSj5Uj": [
+  "AI/claude-code/用雲端 session 讓 Claude Code 不停工.md",
+  "知識點/claude-code_官方文件核對：`claude --teleport` 與 `claude --cloud` 的完整用法與前提.md",
+  "知識點/claude-code_手機審查 diff 後按 Create PR，再用 `claude --teleport` 拉回電腦.md",
+  "知識點/claude-code_本機 Claude Code 與遙控都依賴電腦開機.md",
+  "知識點/claude-code_開雲端 session：先接 GitHub，再用網頁、App 或 `claude --cloud`.md",
+  "知識點/claude-code_雲端 session：專案複製到雲端虛擬機器，每個 session 各有獨立 branch，可同時開多個.md"
+ ],
  "Det4Ya3EyqQ": [
   "身心生活/Threads 讀書上癮的秘訣.md"
  ],
