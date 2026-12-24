@@ -117,12 +117,35 @@ def _summary(raw: dict, url: str) -> dict:
             'duration': raw.get('duration'), 'url': raw.get('webpage_url') or url}
 
 
+def _primary(lang) -> str:
+    return str(lang or '').split('-')[0].lower()
+
+
+def original_audio_language(info: dict) -> str:
+    """Primary language of the original audio track ('' if unknown): YouTube marks it 'original' in format_note
+    (an auto dub is 'dubbed-auto' / lower language_preference); info['language'] is the fallback."""
+    audio = [f for f in info.get('formats') or [] if f.get('vcodec') == 'none' and f.get('language')]
+    originals = [f for f in audio if 'original' in str(f.get('format_note') or '').lower()]
+    if originals:
+        return _primary(originals[0]['language'])
+    return _primary(info.get('language'))
+
+
 def select_caption(info: dict, language: str = 'auto') -> dict | None:
     """Select at most one track and keep provenance separate from yt-dlp's clean JSON."""
     manual = {k: v for k, v in (info.get('subtitles') or {}).items() if v and k != 'live_chat'}
     automatic = {k: v for k, v in (info.get('automatic_captions') or {}).items() if v and k != 'live_chat'}
     youtube = str(info.get('extractor_key') or info.get('extractor') or '').lower().startswith('youtube')
     originals = sorted(k for k in automatic if youtube and k.endswith('-orig'))
+    audio_lang = original_audio_language(info) if youtube else ''
+    if language == 'auto' and not manual and originals and audio_lang \
+            and all(_primary(k.removesuffix('-orig')) != audio_lang for k in originals):
+        # Auto-dubbed video: the '-orig' ASR belongs to the dub (e.g. en-orig on a Chinese video), and every other
+        # automatic track is a machine translation of it. Choose none, so Whisper transcribes the original audio,
+        # which the media download already prefers (higher language_preference).
+        print(f'[watch] captions skipped: {originals[0]} does not match the original audio language '
+              f'({audio_lang}); likely a YouTube auto-dub, transcribing the original audio instead', file=sys.stderr)
+        return None
     original = originals[0][:-5] if len(originals) == 1 else None
     target = language if language != 'auto' else original or info.get('language')
     def matches(key):

@@ -153,7 +153,7 @@
 ### 來源說明
 
 - **英文配音與英文字幕**：這支影片在 YouTube 上有自動英文配音（音軌 `en-US dubbed-auto`，預設播放），原音為中文（`zh-Hant original`）。YouTube 把英文自動字幕標成 `en-orig`，歸檔腳本因此選了英文配音字幕。本報告的逐字稿改用中文原音轉錄；英文字幕存在 `transcript.captions.md`，僅供對照。
-- **重跑注意**：重跑 `watch_archive.py` 會再抓到英文配音字幕、覆蓋 `transcript.md`；要重跑前先備份 `transcript.md`，重跑後換回。
+- **重跑注意**：腳本已修正（遇到自動配音會略過 `en-orig`、改轉錄中文原音），重跑不會再抓英文配音字幕；但重跑仍會用新的 Whisper 結果覆蓋 `transcript.md`，手動校正（髖、肩、划水等）要重做，重跑前先備份。
 
 ### 畫面文字（原文，簡體）
 
