@@ -134,6 +134,27 @@ Claude推出像WhisperFlow的語音輸入，免費就能用，按住一個鍵開
 - 03:24　聽寫語言畫面：「23 種　全方案・非英語測試中」「語音模式 15 → 50」，隨後旁白說增加到 60 種。
 - 03:36　隱私圖卡：「錄音不保存／說完就丟棄」「請求與聽寫保存文字」「模型訓練不用於訓練，標記做安全審查時例外」。
 
+### 網路核實（2026-12-24 查官方頁面）
+
+來源：[快速撰寫說明](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop)、[官方公告](https://claude.com/resources/articles/talk-instead-of-type)、[手機聽寫](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile)、[即時口譯](https://support.claude.com/en/articles/19080023-use-live-translation)、[Wispr Flow 方案](https://docs.wisprflow.ai/articles/9559327591-flow-plans-and-what-s-included)
+
+| 影片說法 | 核實結果 |
+|---|---|
+| 聽寫：Mac 右 Command，Windows／Linux 右 Ctrl | 相符 |
+| 幫我撰寫與打字下指令（影片只講 Mac） | 官方補充 Windows／Linux：右 Ctrl＋右 Shift（用講的）、右 Alt（打字） |
+| Free、Pro、Max、Ultra，測試版 | 相符；Team、Enterprise 尚未提供 |
+| 自動整理語助詞與改口、可關閉 | 改口整理與開關相符；官方頁面未明寫「語助詞」 |
+| 開啟方式與 Mac 兩項權限 | 相符 |
+| 隱私：按住才聽、不截圖、不存錄音、不用於訓練（安全審查除外） | 相符；另註：完整請求紀錄會保留一段時間，即使你刪除；被標記者可保留更久 |
+| 讀取未選取文字前先詢問 | 相符；可另設定對某 App 或網站一律允許 |
+| 終端機、密碼欄位不可用；公司電腦可能需 IT 開放 | 相符 |
+| 即時口譯：iPhone、Android，Pro 以上，50 種語言 | 相符（iOS 僅 iPhone） |
+| 聽寫語言 23→60 種 | 相符（官方公告） |
+| 同類工具每月 12 美元 | 需修正：Wispr Flow Pro 為年繳 144 美元（折合每月 12），按月繳是 15 美元 |
+
+官方另列：需 Claude Desktop 19.28495.0 以上；macOS 14 以上、Windows、或 Linux X11（不支援 Wayland）；按 Esc 取消；單次聽寫最長兩分鐘；會計入用量。
+網友實測的延遲與漏字屬個人經驗，未核實。
+
 ## 來源
 
 - 原始資料夾：`watch-output/AI/claude/Claude-電腦版快速撰寫語音聽寫與手機即時口譯_2026-12-24_Facebook__1ARvg3V9JK`
