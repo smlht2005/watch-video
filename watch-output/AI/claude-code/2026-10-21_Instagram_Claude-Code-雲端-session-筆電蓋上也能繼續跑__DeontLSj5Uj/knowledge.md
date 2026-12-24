@@ -22,5 +22,11 @@
 ### 手機審查 diff 後按 Create PR，再用 `claude --teleport` 拉回電腦
 - 出處：00:30
 - 引文：「在程式碼旁邊留個言，它就照著改」
-- 說明：講者描述的審查流程：做完後在手機上看 diff（00:29），在程式碼旁留言它就照著改，沒問題就按 Create PR（00:32）。想回電腦接著做時，在終端機打 `claude --teleport`（00:34），「對話跟 branch 一起拉回來」（00:36），也就是雲端那條 branch 與對話紀錄都會接回本機繼續。畫面上這條指令後面還接了一串 `session_…`，被截斷看不全，講者也沒唸；推測是要帶上要拉回的雲端 session 編號（推測，未在影片確認）。
-- 標示：講者主張，未查證；`session_…` 部分為整理者推測
+- 說明：講者描述的審查流程：做完後在手機上看 diff（00:29），在程式碼旁留言它就照著改，沒問題就按 Create PR（00:32）。想回電腦接著做時，在終端機打 `claude --teleport`（00:34），「對話跟 branch 一起拉回來」（00:36），也就是雲端那條 branch 與對話紀錄都會接回本機繼續。畫面上這條指令後面還接了一串 `session_…`，被截斷看不全，講者也沒唸；對照官方文件，它是要拉回的雲端 session 編號（核對見第 5 條）。
+- 標示：講者主張，未查證；`session_…` 部分為整理者補充（官方文件核對）
+
+### 官方文件核對：`claude --teleport` 與 `claude --cloud` 的完整用法與前提
+- 出處：00:34
+- 引文：「終端機打 claude --teleport」
+- 說明：影片只唸了這兩條指令的名稱，以下是 2026-12-24 對照 Claude Code 官方文件（code.claude.com/docs/en/claude-code-on-the-web、cli-reference）的補充。`claude --teleport` 不帶參數會開互動式 session 選單；帶 `<session-id>`（`session_…` 或 `cse_…` 開頭，或 claude.ai/code 的網址）則直接恢復指定的雲端 session；編號可在 claude.ai/code 側欄該 session 的「⋯」選單選 Copy > Session ID 取得。已在 CLI 裡時，輸入 `/teleport`（或 `/tp`）會開同一個選單；在雲端 session 裡輸入 `/teleport`，會回你可直接執行的完整 `claude --teleport <session-id>`。拉回的前提有四項：git 狀態乾淨（先 commit 或 stash）、在同一個儲存庫的 checkout 內執行（不能是 fork）、雲端那條 branch 已推到遠端、登入同一個 claude.ai 帳號（需 claude.ai 訂閱驗證，API key 登入不行）。反向的 `claude --cloud "任務描述"` 會建立新的雲端 session，從目前目錄的 GitHub remote 與目前 branch 複製專案，所以本機有 commit 要先 push；需要 Anthropic 帳號，Bedrock 等第三方供應商不可用，組織的 allow_remote_sessions 政策也須開啟。
+- 標示：整理者補充（官方文件核對，影片本身未講；文件可能隨版本更新）
