@@ -155,6 +155,12 @@ Claude推出像WhisperFlow的語音輸入，免費就能用，按住一個鍵開
 官方另列：需 Claude Desktop 19.28495.0 以上；macOS 14 以上、Windows、或 Linux X11（不支援 Wayland）；按 Esc 取消；單次聽寫最長兩分鐘；會計入用量。
 網友實測的延遲與漏字屬個人經驗，未核實。
 
+### 手機版用法（官方說明，影片未細講；2026-12-24 查閱）
+
+- 即時口譯：開新對話請 Claude 翻譯 → 確認兩種語言 → 告知對方由 AI 翻譯且會存成文字 → 手機放中間按 Start。離開 App 或鎖定手機即結束；計入用量；醫療、法律、緊急狀況不要依賴。錄音轉文字後刪除，對話以文字儲存，不用於訓練。來源：[即時口譯](https://support.claude.com/en/articles/19080023-use-live-translation)
+- 手機聽寫：按輸入框右側麥克風 → 說話 → 按箭頭送出。所有方案可用，非英語為測試版。預設轉文字後刪除錄音；Free、Pro、Max、Ultra 可自行選擇分享錄音協助改善。來源：[手機聽寫](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile)
+- 語言數：官方公告寫 60 種；手機聽寫說明頁清單看起來超過 60 種（工具讀出約 70，未逐一清點）。
+
 ## 來源
 
 - 原始資料夾：`watch-output/AI/claude/Claude-電腦版快速撰寫語音聽寫與手機即時口譯_2026-12-24_Facebook__1ARvg3V9JK`
