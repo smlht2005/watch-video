@@ -57,6 +57,17 @@ class Appendix(unittest.TestCase):
         last_h2 = re.findall(r"^## .*$", md, re.M)[-1]
         self.assertEqual(last_h2, APPENDIX)
 
+    def test_summary_chart_after_summary_only_when_present(self):
+        from PIL import Image
+        d = make(self.root)
+        self.assertNotIn("## 總結圖表", br.build(d)[0].read_text(encoding="utf-8"))
+        Image.new("RGB", (30, 60)).save(d / "chart.png")
+        md = br.build(d)[0].read_text(encoding="utf-8")
+        self.assertLess(md.index("## 摘要與名詞說明"), md.index("## 總結圖表"))
+        self.assertLess(md.index("## 總結圖表"), md.index("## 思維導圖"))
+        self.assertIn("![總結圖表](chart.png)", md)
+        self.assertIn("[總結圖表](#總結圖表)", md)
+
     def test_no_link_only_section(self):
         md = self.build()
         self.assertNotIn("## 補充資料連結", md)
