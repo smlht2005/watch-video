@@ -1,6 +1,5 @@
 # 知識點
 ## 已確認
-## 候選
 ### 本機 Claude Code 與遙控都依賴電腦開機
 - 出處：00:08
 - 引文：「電腦一睡，它就跟著停」
@@ -30,3 +29,4 @@
 - 引文：「終端機打 claude --teleport」
 - 說明：影片只唸了這兩條指令的名稱，以下是 2026-12-24 對照 Claude Code 官方文件（code.claude.com/docs/en/claude-code-on-the-web、cli-reference）的補充。`claude --teleport` 不帶參數會開互動式 session 選單；帶 `<session-id>`（`session_…` 或 `cse_…` 開頭，或 claude.ai/code 的網址）則直接恢復指定的雲端 session；編號可在 claude.ai/code 側欄該 session 的「⋯」選單選 Copy > Session ID 取得。已在 CLI 裡時，輸入 `/teleport`（或 `/tp`）會開同一個選單；在雲端 session 裡輸入 `/teleport`，會回你可直接執行的完整 `claude --teleport <session-id>`。拉回的前提有四項：git 狀態乾淨（先 commit 或 stash）、在同一個儲存庫的 checkout 內執行（不能是 fork）、雲端那條 branch 已推到遠端、登入同一個 claude.ai 帳號（需 claude.ai 訂閱驗證，API key 登入不行）。反向的 `claude --cloud "任務描述"` 會建立新的雲端 session，從目前目錄的 GitHub remote 與目前 branch 複製專案，所以本機有 commit 要先 push；需要 Anthropic 帳號，Bedrock 等第三方供應商不可用，組織的 allow_remote_sessions 政策也須開啟。
 - 標示：整理者補充（官方文件核對，影片本身未講；文件可能隨版本更新）
+## 候選
