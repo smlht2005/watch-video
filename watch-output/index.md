@@ -37,10 +37,11 @@
 | 2026-10-11 | X | Ryan Carter：Claude Code 的 token 與提示快取省錢術 | 26:36 (1595.6s) | captions (en, manual, unknown) | [開啟](./AI/claude-code/Ryan-Carter-Claude-Code-的-token-與提示快取省錢術_2026-10-11_X__2109089199014220129/) |
 | 2026-10-11 | Instagram | Claude 額度省用法：CLAUDE.md 模型分工 | 00:42 (42.1s) | whisper (groq) | [開啟](./AI/claude-code/Claude-額度省用法-CLAUDE-md-模型分工_2026-10-11_Instagram__DeUPXT1s44U/) |
 
-## AI／claude（1）
+## AI／claude（2）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-24 | Facebook | Claude 電腦版快速撰寫語音聽寫與手機即時口譯 | 04:22 (262.1s) | whisper (groq) | [開啟](./AI/claude/Claude-電腦版快速撰寫語音聽寫與手機即時口譯_2026-12-24_Facebook__1ARvg3V9JK/) |
 | 2026-12-14 | X | Amanda Askell 談塑造 Claude 的性格與價值觀（錦鯉同學） | 55:36 (3336.2s) | whisper (groq) | [開啟](./AI/claude/Amanda-Askell-談塑造-Claude-的性格與價值觀-錦鯉同學_2026-12-14_X__2131972383640600914/) |
 
 ## AI／提示詞（1）
