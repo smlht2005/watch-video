@@ -7,7 +7,7 @@ video_id: "1ARvg3V9JK"
 uploader: "張維峰"
 category: "AI/claude"
 date: "2026-12-24"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/claude/Claude-電腦版快速撰寫語音聽寫與手機即時口譯_2026-12-24_Facebook__1ARvg3V9JK"
 generated_by: watch-archive
 aliases:
@@ -24,6 +24,14 @@ tags:
   - "Wispr-Flow"
   - "Typeless"
   - "隱私"
+related:
+  - "[[claude_按住快捷鍵聽寫，文字直接進目前的 App]]"
+  - "[[claude_Windows 與 Linux 的快捷鍵是右 Ctrl]]"
+  - "[[claude_聽寫會整理改口，需要原話時可關閉]]"
+  - "[[claude_「幫我撰寫」先起草、確認後才插入]]"
+  - "[[claude_網友分享：語音輸入有延遲與開頭漏字]]"
+  - "[[claude_即時口譯要先告知對方並複核重要內容]]"
+  - "[[claude_聽寫的隱私邊界]]"
 ---
 
 # Claude 電腦版快速撰寫語音聽寫與手機即時口譯
@@ -123,6 +131,16 @@ Claude推出像WhisperFlow的語音輸入，免費就能用，按住一個鍵開
 
 想用的話，先更新Claude電腦版，開啟設定，找到桌面應用程式。在快速撰寫底下開啟隨處聽寫，依Mac提示允許輔助使用和麥克風權限就完成了，鍵盤不會消失，但很多時候用講的真的快很多，你最想拿它來寫什麼，留言告訴我。
 
+
+## 知識點
+
+- [[claude_按住快捷鍵聽寫，文字直接進目前的 App]]
+- [[claude_Windows 與 Linux 的快捷鍵是右 Ctrl]]
+- [[claude_聽寫會整理改口，需要原話時可關閉]]
+- [[claude_「幫我撰寫」先起草、確認後才插入]]
+- [[claude_網友分享：語音輸入有延遲與開頭漏字]]
+- [[claude_即時口譯要先告知對方並複核重要內容]]
+- [[claude_聽寫的隱私邊界]]
 
 ## 補充資料
 
