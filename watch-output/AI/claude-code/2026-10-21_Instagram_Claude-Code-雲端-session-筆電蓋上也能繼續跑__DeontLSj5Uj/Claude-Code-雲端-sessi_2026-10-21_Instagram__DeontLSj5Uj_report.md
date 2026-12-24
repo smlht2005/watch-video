@@ -7,6 +7,8 @@
 - 更新日期：2026-10-21
 - **關鍵字：** #Claude Code #雲端 session #Remote Control #claude --cloud #claude --teleport #GitHub #Create PR #diff #多 session 平行
 
+[摘要](#摘要與名詞說明)｜[總結圖表](#總結圖表)｜[思維導圖](#思維導圖)｜[圖文對照](#圖文對照畫面--逐字稿)
+
 ## 摘要與名詞說明
 
 **一句話重點**：講者介紹 Claude Code 的「雲端 session」——把專案從 GitHub 複製到雲端虛擬機器、用自己的 branch 在背景工作，筆電蓋上也不中斷，並可用手機審查、再 teleport 回本機（以下皆為講者主張，未查證）。
@@ -31,9 +33,21 @@
 - 「中端機」→「終端機」（已加入 claude-code 詞典）；「DIF」→ diff；兩處指令依畫面字幕校正為 `claude --cloud`、`claude --teleport`（逐字稿原文聽成「CLAUDE、CLAUDE」「CLAUDE://teleport」）。
 - 片尾 00:43–00:44 為頻道「AI 懶人報」宣傳。
 
+## 總結圖表
+
+![總結圖表](chart.png)
+
+- 原圖：[chart.png](chart.png)；圖表為整理者依影片歸納，用語不一定是影片原話；影片中的主張未查證。
+
+## 思維導圖
+
+![思維導圖](mindmap.png)
+
+- 原圖：[mindmap.png](mindmap.png)；文字大綱：[mindmap.md](mindmap.md)（與本報告同資料夾）
+
 ## 圖文對照（畫面 + 逐字稿）
 
-### 投影片 1：本機 vs 雲端 session（00:00–00:20）
+### 主題 1：本機 vs 雲端 session（00:00–00:20）
 
 ![00:00](frames/slide_01.jpg)
 
@@ -43,7 +57,7 @@
 
 筆電蓋起來，Claude 還在幫你寫，拿起手機，欸？他還在跑，還跑來問你問題，這是Claude Code的雲端 session，平常Claude Code跑在你自己的電腦上，電腦一睡，它就跟著停，就算用手機遙控，電腦也得一直開著，雲端 session不一樣，它把你的專案從GitHub複製到雲端一臺虛擬機器，開一條自己的Branch做事，下班前丟一個大重構給它，隔天早上起來看結果就好。
 
-### 投影片 2：開啟方式、接 GitHub、手機審查（00:20–00:34）
+### 主題 2：開啟方式、接 GitHub、手機審查（00:20–00:34）
 
 ![00:20](frames/slide_02.jpg)
 
@@ -53,7 +67,7 @@
 
 人在外面突然想到一個點子，也能直接用手機開一個，網頁、手機App、桌面App都能開，終端機打 claude --cloud 也行，第一次，先把GitHub接上，做完在手機上看diff，在程式碼旁邊留個言，它就照著改，沒問題就按Create PR，想回電腦接著做。
 
-### 投影片 3：teleport 拉回電腦與多 session 並行（00:34–00:47）
+### 主題 3：teleport 拉回電腦與多 session 並行（00:34–00:47）
 
 ![00:34](frames/slide_03.jpg)
 
