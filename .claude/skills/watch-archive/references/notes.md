@@ -18,8 +18,10 @@
      ─▶ 4b 補內容(摘要/關鍵字/校正/思維導圖 mindmap.md；有公式／步驟／原則→總結圖表 chart.html→render_chart.js→chart.png；非中文→transcript.zh.md) ─▶ 4c 補充資料(選用 supplement.md；畫面有講者沒唸的原文→逐字抄進補充；有原講稿→二次校對) ─▶ 4d 電腦工具教學→操作 SOP(選用 sop.md) ─▶ 5 重建報告 ─▶ 5b 目視檢查 ─▶ 6 交付 ─▶ 7 提交＋給確認連結 ─▶ 使用者確認 ─▶ 8 PR＋merge　（旁支：9 改領域 move_category.py／改標題 rename_title.py／重複影片先比對再併入，皆 dry-run 後使用者說了才動）
 ```
 
-## 重新產生流程圖 PNG
+## 更新流程圖（archify）
 
-藍＝腳本自動、橘＝Claude 判斷、綠＝交付；黃色虛線是兩條重跑回圈：「截圖不足時補 cue 重跑」（4a→2）與「語言錯／整段漏轉時重跑」（3→2）；圖源 `docs/watch-archive-flow.svg`。改圖後重新產生 PNG：
-- 雲端（Linux）：Chromium 路徑會隨版本變（如 `/opt/pw-browsers/chromium-1243/`），改用 Playwright：`node -e "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:900}});await p.goto('file://'+process.cwd()+'/docs/watch-archive-flow.svg');await p.screenshot({path:'docs/watch-archive-flow.png',clip:{x:0,y:0,width:1600,height:900}});await b.close()})()"`（直接 1600×900，不必裁）。
-- Windows：`"C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe" --headless --disable-gpu --hide-scrollbars --window-size=1600,900 --screenshot=<絕對路徑>\docs\watch-archive-flow.png file:///<絕對路徑>/docs/watch-archive-flow.svg`（直接 1600×900，不必裁）。微軟正黑體比文泉驛寬，改字後要看圖確認沒有超出方框。
+圖源是 `docs/watch-archive-flow.workflow.json`（archify `workflow` 類型，三泳道：腳本執行／Claude 判斷／產出與交付；虛線是兩條重跑回圈 4a→2、3→2）。`docs/watch-archive-flow.html` 是互動版（守則、影片類型、旁支指令在圖下方的卡片），`.svg`／`.png` 是靜態版（不含卡片）。不要手改 SVG。改步驟：
+1. 把 JSON 複製到 `.archify/<資料夾>/candidate.json`（不入庫）修改，`meta.output` 指向同資料夾的 `watch-archive-flow.html`。
+2. `node .claude/skills/archify/bin/archify.mjs finalize workflow <candidate.json> <html> --quality showcase --json`
+3. `node .claude/skills/archify/bin/export-svg.mjs <html> <新的.svg> light`（目的檔不可已存在），再把 `.svg`、`.html`、JSON 複製回 `docs/`。
+4. `node scripts/render_flow.js` 產生 PNG，用 Read 看圖確認。
