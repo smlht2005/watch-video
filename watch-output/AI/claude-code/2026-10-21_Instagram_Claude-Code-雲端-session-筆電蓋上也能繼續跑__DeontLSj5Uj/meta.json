@@ -103,5 +103,11 @@
   ],
   "video_type": "",
   "clean_fillers": "auto",
-  "sop_mode": "off"
+  "sop_mode": "off",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-24",
+    "fixes": 5,
+    "note": ""
+  }
 }
