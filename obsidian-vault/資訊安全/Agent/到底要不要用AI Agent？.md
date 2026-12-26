@@ -7,7 +7,7 @@ video_id: "7722812645497294098"
 uploader: "real.goodwhale_tw"
 category: "資訊安全/Agent"
 date: "2026-12-26"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/資訊安全/Agent/到底要不要用AI-Agent_2026-12-26_TikTok__7722812645497294098"
 generated_by: watch-archive
 aliases:
@@ -25,6 +25,8 @@ tags:
   - "人工放行"
   - "個資"
   - "資訊安全"
+related:
+  - "[[Agent_給 AI 代理的權限依「做錯能不能復原」分級]]"
 ---
 
 # 到底要不要用AI Agent？
@@ -103,6 +105,10 @@ tags:
 
 你要用這些Agent之前，你就先問一下，想一下你給了多少磁扣出去了，你給了什麼樣的磁扣出去了，那有沒有哪一個磁扣是你收不回來的，跟你最後送出的那個鍵，那個操作是誰按的，就這三個我就有把關好，基本上你就可以放心，讓它去跑腿了。
 
+
+## 知識點
+
+- [[Agent_給 AI 代理的權限依「做錯能不能復原」分級]]
 
 ## 補充資料
 
