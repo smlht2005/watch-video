@@ -32,7 +32,7 @@ FIXED_ORDER = (
     ("SOP 原稿（sop.md）", lambda n: n == "sop.md"),
     ("思維導圖（mindmap.md）", lambda n: n == "mindmap.md"),
     ("思維導圖（mindmap.png）", lambda n: n == "mindmap.png"),
-    ("總結圖表（chart.png）", lambda n: n == "chart.png"),
+    ("總結圖表（png）", lambda n: n == "chart.png" or n.endswith("_總結圖.png")),
     ("知識點候選（knowledge.md）", lambda n: n == "knowledge.md"),
     ("概念連結（links.md）", lambda n: n == "links.md"),
 )

@@ -7,7 +7,7 @@ Reads  : meta.json, summary.md, transcript.md, frames.json, frames/*.jpg,
          supplement.md (optional, hand-written, never overwritten by watch_archive: information the video
          does not show, e.g. the full text of a screen capture that was cut off, post captions, links),
          mindmap.md (optional, hand-written outline; generated from meta.json slides when missing, see mindmap.py)
-Reads  : chart.png (optional summary chart, shown right after the summary)
+Reads  : <標題>_總結圖.png (optional summary chart, shown right after the summary)
 Writes : mindmap.png         (mind map drawn from mindmap.md; shown before the frame-by-frame section)
          <stem>_report.md   (frames interleaved with the transcript)
          <stem>_report.docx (same content as a Word document)
@@ -350,7 +350,19 @@ def github_slug(heading: str) -> str:
     return "".join(out)
 
 
-CHART_FILE = "chart.png"  # optional one-page summary chart (rendered from chart.html by render_chart.js)
+CHART_SUFFIX = "_總結圖.png"  # optional one-page summary chart (rendered from chart.html by render_chart.js)
+LEGACY_CHART = "chart.png"  # charts rendered before the per-video name
+
+
+def chart_name(dest: Path) -> str:
+    """<title (<=20 chars)>_總結圖.png, so charts from different videos do not share one file name."""
+    return parse_folder_name(dest.name)[0][:20].rstrip("-") + CHART_SUFFIX
+
+
+def find_chart(dest: Path) -> str:
+    """The folder's chart file name ('' if none); a renamed title keeps its older *_總結圖.png until re-rendered."""
+    names = [chart_name(dest), *sorted(p.name for p in dest.glob("*" + CHART_SUFFIX)), LEGACY_CHART]
+    return next((n for n in names if (dest / n).is_file()), "")
 INDEX_LABELS = (("摘要與名詞說明", "摘要"), ("總結圖表", "總結圖表"), ("思維導圖", "思維導圖"), ("圖文對照", "圖文對照"), (APPENDIX_HEADING, "附錄：補充資料"))
 
 
@@ -382,9 +394,9 @@ def build_md(dest: Path, meta, summary, segs, frames, map_png=None) -> str:
     if meta.get("video_type") == "exercise":
         L += [EXERCISE_NOTICE, ""]
     L += ["## 摘要與名詞說明", "", close_open_fence(strip_h1(summary).strip()), ""]
-    if (dest / CHART_FILE).is_file():
-        L += ["## 總結圖表", "", f"![總結圖表]({CHART_FILE})", "",
-              f"- 原圖：[{CHART_FILE}]({CHART_FILE})；圖表為整理者依影片歸納，用語不一定是影片原話；影片中的主張未查證。", ""]
+    if (chart := find_chart(dest)):
+        L += ["## 總結圖表", "", f"![總結圖表]({chart})", "",
+              f"- 原圖：[{chart}]({chart})；圖表為整理者依影片歸納，用語不一定是影片原話；影片中的主張未查證。", ""]
     if meta.get("sop_mode") != "off":
         L += sop_lines(dest, frames)
     sup = supplement_lines(dest)
@@ -693,7 +705,7 @@ def build(dest: Path, docx=None):
     local = frozenset(p.name for p in dest.iterdir() if p.is_file())
     outs = [out_md]
     if docx:
-        md_to_docx(dest, md, out_docx, meta.get("keywords"), diagrams=frozenset({"mindmap.png", CHART_FILE}), local=local)
+        md_to_docx(dest, md, out_docx, meta.get("keywords"), diagrams=frozenset({"mindmap.png", find_chart(dest) or LEGACY_CHART}), local=local)
         outs.append(out_docx)
     standalone = sop_md(dest, meta, frames)
     if standalone:

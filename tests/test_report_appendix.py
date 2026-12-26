@@ -68,6 +68,15 @@ class Appendix(unittest.TestCase):
         self.assertIn("![總結圖表](chart.png)", md)
         self.assertIn("[總結圖表](#總結圖表)", md)
 
+    def test_summary_chart_named_after_video_is_used_over_legacy(self):
+        from PIL import Image
+        d = make(self.root)
+        name = br.chart_name(d)
+        self.assertTrue(name.endswith("_總結圖.png"))
+        for n in ("chart.png", name):
+            Image.new("RGB", (30, 60)).save(d / n)
+        self.assertIn(f"![總結圖表]({name})", br.build(d)[0].read_text(encoding="utf-8"))
+
     def test_no_link_only_section(self):
         md = self.build()
         self.assertNotIn("## 補充資料連結", md)
