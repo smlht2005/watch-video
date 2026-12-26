@@ -28,8 +28,8 @@ const { chromium } = require('playwright');
   const info = fs.existsSync(meta) ? JSON.parse(fs.readFileSync(meta, 'utf8')) : {};
   await page.evaluate(([platform, who]) => {
     const f = document.createElement('div');
-    f.textContent = (platform ? `資料來源：${platform}　｜　` : '') + `以上為${who}說法，未查證，僅供參考`;
-    f.style.cssText = 'font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;width:900px;box-sizing:border-box;padding:10px 20px 22px;text-align:center;font-size:21px;font-weight:700;color:#8c1d3f;background:' + getComputedStyle(document.body).backgroundColor.replace('rgba(0, 0, 0, 0)', '#fff');
+    f.textContent = (platform ? `資料來源：${platform}\n` : '') + `本圖由 AI 輔助製作，內容為${who}說法，尚未查證，僅供參考。`;
+    f.style.cssText = 'white-space:pre-line;line-height:1.6;font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;width:900px;box-sizing:border-box;padding:10px 20px 22px;text-align:center;font-size:21px;font-weight:700;color:#8c1d3f;background:' + getComputedStyle(document.body).backgroundColor.replace('rgba(0, 0, 0, 0)', '#fff');
     document.documentElement.appendChild(f);
   }, [info.platform || '', info.media_type ? '作者' : '講者']);
   await page.screenshot({ path: path.join(dir, out), fullPage: true });
