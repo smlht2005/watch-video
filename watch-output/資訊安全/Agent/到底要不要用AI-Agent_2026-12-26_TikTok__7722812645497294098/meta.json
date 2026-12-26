@@ -1,0 +1,147 @@
+{
+  "url": "https://vt.tiktok.com/ZStdE62ob/",
+  "platform": "TikTok",
+  "video_id": "7722812645497294098",
+  "title": "到底要不要用AI Agent？",
+  "title_raw": "到底要不要用AI Agent？ #AIAgent #AI管家 #AI工具 #資安 #個資",
+  "title_override": "",
+  "original_title": "",
+  "category": "資訊安全/Agent",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "AIAgent",
+    "AI管家",
+    "AI工具",
+    "資安",
+    "個資"
+  ],
+  "uploader": "real.goodwhale_tw",
+  "duration": "03:00 (179.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "known_asr_errors": [
+    {
+      "time": "00:24",
+      "heard": "詞扣／矢口／持扣／此口（全片）",
+      "expected": "磁扣（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:42",
+      "heard": "形式裡",
+      "expected": "行事曆（來源：畫面字幕 00:42）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:22",
+      "heard": "很阿長",
+      "expected": "很阿雜（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:24",
+      "heard": "電信",
+      "expected": "這件事情（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:54",
+      "heard": "後悔腰",
+      "expected": "後悔藥（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:23",
+      "heard": "資料假",
+      "expected": "資料夾（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:50",
+      "heard": "那個件",
+      "expected": "那個鍵（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:56",
+      "heard": "感應密碼",
+      "expected": "改密碼（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "AI Agent",
+    "授權",
+    "OAuth",
+    "第三方連結",
+    "撤銷授權",
+    "最小權限",
+    "不可逆操作",
+    "人工放行",
+    "個資",
+    "資訊安全"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "換密碼為什麼擋不住 Agent",
+      "note": "密碼是大門的鎖；授權 App 存取 Google 帳戶，等於請管理中心另發一張磁扣給它。之後它靠磁扣進出，不必經過你，所以你改了大門密碼，磁扣照樣刷得過。"
+    },
+    {
+      "start": "00:35",
+      "frame": "slide_02.jpg",
+      "title": "收回權限要作廢磁扣",
+      "note": "講者指出例外：能開 Gmail 的磁扣在改密碼時會失效，但行事曆、雲端硬碟、聯絡人不會。要到 Google 帳戶的第三方連結解除授權；只把 App 刪掉沒有用。"
+    },
+    {
+      "start": "01:11",
+      "frame": "slide_03.jpg",
+      "title": "誰需要 AI 管家",
+      "note": "AI Agent 像同時拿著好幾張磁扣的管家。步驟繁雜、結果一眼能檢查對錯的事適合交出去；信件不多的人不一定需要。"
+    },
+    {
+      "start": "01:36",
+      "frame": "slide_04.jpg",
+      "title": "接觸個資與機密的人先想清楚",
+      "note": "工作會碰到客戶個資或公司機密的人，是有機會把磁扣發出去的人；放多少權限出去不是一個人可以決定的。"
+    },
+    {
+      "start": "01:53",
+      "frame": "slide_05.jpg",
+      "title": "有沒有後悔藥：依可回復性放權",
+      "note": "改得回來的事（改文件、調行程、整理標籤或資料夾）可以給。寄出、付款、發文、刪除這類改不回來的最後一步不能給，要設定成每次先問你放行。"
+    },
+    {
+      "start": "02:41",
+      "frame": "slide_06.jpg",
+      "title": "請管家之前的三個問題",
+      "note": "用 Agent 前先清點三件事：給了幾張磁扣、哪一張收不回來、最後送出的鍵是誰按。三項把關好，就可以讓它去跑腿。"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-26",
+    "fixes": 48,
+    "note": "依畫面燒入字幕逐句核對（數字為與原稿不同的行數）"
+  }
+}
