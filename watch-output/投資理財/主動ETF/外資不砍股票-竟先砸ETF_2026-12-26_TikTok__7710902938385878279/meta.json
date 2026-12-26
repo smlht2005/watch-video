@@ -1,0 +1,245 @@
+{
+  "url": "https://vt.tiktok.com/ZStea8b1t/",
+  "platform": "TikTok",
+  "video_id": "7710902938385878279",
+  "title": "外資不砍股票！竟先砸ETF？",
+  "title_raw": "外資不砍股票！竟先砸ETF？",
+  "title_override": "外資不砍股票！竟先砸ETF？",
+  "original_title": "",
+  "category": "投資理財/主動ETF",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "股市、本益比、殖利率、ETF、台積電、加權指數、融資、融券、停損、停利、當沖、外資、投信、財報、EPS、技術分析、K線、均線、選擇權、做空、籌碼峰、籌碼真空、錨定效應、抄底、量柱、縮量柱、梯量柱、高量柱、低量柱、倍量柱、平量柱、主升浪、洗盤、吸籌、放量上攻、連板、開盤溢價率、封死漲停、0050、元大台灣50、台灣50、台灣50指數、市值型、成分股、配息、除息、定期定額、費用率、追蹤誤差、折溢價"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "stock-investing",
+    "etf-0050"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "fanamericantime",
+  "duration": "04:52 (291.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "known_asr_errors": [
+    {
+      "time": "00:00",
+      "heard": "在講一遍",
+      "expected": "再講一遍（語意）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:06",
+      "heard": "甚至最多的是借券賣出的",
+      "expected": "真正最多的是借券賣出的（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:09",
+      "heard": "就狂殺",
+      "expected": "就狂出（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:14",
+      "heard": "開始殺主動式",
+      "expected": "開始出主動式（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:22",
+      "heard": "殺到剩9塊",
+      "expected": "跌到剩9塊（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:34",
+      "heard": "主動是ETF",
+      "expected": "主動式ETF（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:37",
+      "heard": "禁止",
+      "expected": "淨值（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:45",
+      "heard": "被你上到9塊",
+      "expected": "被你跌到9塊（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:53",
+      "heard": "肇事商",
+      "expected": "造市商（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:05",
+      "heard": "主動式衣服",
+      "expected": "主動式ETF（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:07",
+      "heard": "因為沙拉這邊我買100萬張",
+      "expected": "我們買100萬張（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:33",
+      "heard": "ABF宅版",
+      "expected": "ABF載板（產業用語）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:36",
+      "heard": "南電、新興",
+      "expected": "南電、欣興（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:56",
+      "heard": "點停板",
+      "expected": "跌停板（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "03:08",
+      "heard": "臺子期",
+      "expected": "台指期（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "03:23",
+      "heard": "期貨空間",
+      "expected": "期貨空單（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "04:11",
+      "heard": "前五大隻剩",
+      "expected": "前五大只剩（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "04:19",
+      "heard": "限空利1.0 限空利2.0",
+      "expected": "限空令1.0、限空令2.0（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "04:29",
+      "heard": "大戶或受險",
+      "expected": "大戶或壽險（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:31",
+      "heard": "差好賺",
+      "expected": "可能是「超好賺」（推測，字幕未顯示）",
+      "status": "suspected"
+    },
+    {
+      "time": "01:59",
+      "heard": "PCB世界賣比較多",
+      "expected": "「世界」二字可能是公司名或口誤（推測；字幕只到「比較多的PCB」）",
+      "status": "suspected"
+    }
+  ],
+  "keywords": [
+    "主動式ETF",
+    "外資",
+    "折溢價",
+    "造市商",
+    "初級市場贖回",
+    "借券賣出",
+    "台指期空單",
+    "金管會",
+    "權值股"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：外資大賣主動式ETF",
+      "note": "節目主張外資大賣主動式ETF有兩種來源：原有多單與借券賣出，後者才是大宗（講者主張，未查證）。"
+    },
+    {
+      "start": "00:09",
+      "frame": "slide_02.jpg",
+      "title": "第1步：現貨市場倒貨",
+      "note": "外資開盤就大量賣出主動式ETF，講者舉例把10元的ETF壓到9元、接近跌停（舉例數字）。"
+    },
+    {
+      "start": "00:26",
+      "frame": "slide_03.jpg",
+      "title": "第2步：市價低於淨值",
+      "note": "ETF交易價是市價，基金淨值收盤後才更新；市價跌到9元、前一日淨值仍是10元時出現折價。"
+    },
+    {
+      "start": "00:52",
+      "frame": "slide_04.jpg",
+      "title": "第3步：造市商折價套利",
+      "note": "造市商（多為合格券商自營部）在次級市場以9元買進ETF，這是他扮演的第二個角色。"
+    },
+    {
+      "start": "01:19",
+      "frame": "slide_05.jpg",
+      "title": "第4步：初級市場贖回",
+      "note": "造市商拿ETF向投信贖回、按淨值取回現金，賺取約1元價差；講者說「穩賺」（講者主張，未查證；實際套利有成本與時間風險）。"
+    },
+    {
+      "start": "01:42",
+      "frame": "slide_06.jpg",
+      "title": "第5步：投信被迫賣成分股",
+      "note": "投信沒有足夠現金，只能賣出成分股來付贖回款，賣的多是好股票與權值股（講者主張，未查證）。"
+    },
+    {
+      "start": "02:31",
+      "frame": "slide_07.jpg",
+      "title": "好股票跌停、買盤縮手",
+      "note": "講者舉CCL、ABF載板、南電、欣興等，指賣壓確定而買盤縮手，股價接連跌停（講者主張，未查證）。"
+    },
+    {
+      "start": "02:57",
+      "frame": "slide_08.jpg",
+      "title": "權值股下跌、期貨空單獲利",
+      "note": "講者稱此手法一次打擊多檔權值股，讓外資手上約10萬口台指期空單獲利，兩邊都賺（講者主張，未查證）。"
+    },
+    {
+      "start": "03:30",
+      "frame": "slide_09.jpg",
+      "title": "庫存不多、借券這條路被封",
+      "note": "講者稱五檔熱門主動式ETF外資帳面庫存僅約51萬張，且金管會限空措施堵住借券賣出，賣超可能縮減（講者主張，未查證）。"
+    },
+    {
+      "start": "04:27",
+      "frame": "slide_10.jpg",
+      "title": "借券從哪裡來",
+      "note": "講者稱外資向內資大戶或壽險借券放空，出借者為收借券費，卻不知股票被用來砸自己的持股（講者主張，未查證）。"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-26",
+    "fixes": 22,
+    "note": "依畫面燒入字幕核對"
+  }
+}

@@ -192,8 +192,9 @@ def to_traditional(text: str) -> str:
     if not _S2T:
         return text
     # s2twp maps these to programming terms (参数/參數→引數, 类型→型別, 对象→物件); Taiwan speech and subtitles
-    # use 參數／類型／對象 in everyday text, so keep them out of the conversion
-    keep = {"参数": "參數", "參數": "參數", "类型": "類型", "類型": "類型", "对象": "對象", "對象": "對象"}
+    # use 參數／類型／對象 in everyday text, so keep them out of the conversion. 布施 (Buddhist giving) would
+    # become 佈施; the user wants 布施 (2026-12)
+    keep = {"参数": "參數", "參數": "參數", "类型": "類型", "類型": "類型", "对象": "對象", "對象": "對象", "布施": "布施", "佈施": "布施"}
     parts = re.split("(" + "|".join(keep) + ")", text)
     return "".join(keep.get(p, p) if p in keep else _S2T.convert(p) for p in parts)
 

@@ -18,6 +18,10 @@ class Param(unittest.TestCase):
     def test_type_and_object_stay_everyday_words(self):
         self.assertEqual(wa.to_traditional("另一种类型的对象"), "另一種類型的對象")
 
+    def test_bushi_is_not_turned_into_the_bu_variant(self):
+        self.assertEqual(wa.to_traditional("布施行善"), "布施行善")
+        self.assertEqual(wa.to_traditional("修布施的功德"), "修布施的功德")
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,156 @@
+{
+  "url": "https://vt.tiktok.com/ZStd1nDQG/",
+  "platform": "TikTok",
+  "video_id": "7722330434406796552",
+  "title": "一定要想方設法提高身體溫度！",
+  "title_raw": "一定要想方設法提高身體溫度！  #保健 #養生 #健康",
+  "title_override": "",
+  "original_title": "",
+  "category": "保健養生/中醫養生",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "保健",
+    "養生",
+    "健康"
+  ],
+  "uploader": "ccc294039",
+  "duration": "02:42 (161.6s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-25",
+  "last_updated": "2026-12-25",
+  "known_asr_errors": [
+    {
+      "time": "00:01",
+      "heard": "溫度絕生死",
+      "expected": "溫度決生死（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:21",
+      "heard": "血欲熱則行",
+      "expected": "血遇熱則行（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:26",
+      "heard": "形成凝質",
+      "expected": "形成凝滯（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:28",
+      "heard": "凝質淤堵",
+      "expected": "凝滯淤堵（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:33",
+      "heard": "節節啊",
+      "expected": "結節啊（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:51",
+      "heard": "寒則寧",
+      "expected": "寒則凝（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:52",
+      "heard": "寧則堵",
+      "expected": "凝則堵（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:14",
+      "heard": "去蓋曬太陽",
+      "expected": "就該曬太陽（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:25",
+      "heard": "身體下你要",
+      "expected": "身體現在你要（依畫面字幕；語意不通，推測是口誤）",
+      "status": "suspected"
+    }
+  ],
+  "keywords": [
+    "中醫養生",
+    "身體溫度",
+    "陽氣",
+    "氣血",
+    "經絡",
+    "寒則凝",
+    "熬夜",
+    "早睡",
+    "曬太陽"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "開場：養生三句話",
+      "note": "講者用「溫度決生死、氣血定終生、經絡除百病」開場，認為多數人只想到補氣血、通經絡，卻忽略排第一的是身體溫度（講者主張，未查證）。"
+    },
+    {
+      "start": "00:09",
+      "frame": "slide_02.jpg",
+      "title": "血遇熱則行",
+      "note": "講者把血液比作河流：溫度一低就凝滯淤堵，並把腫、結節等歸因於受寒（講者主張，未查證；身體出現腫塊應就醫檢查）。"
+    },
+    {
+      "start": "00:35",
+      "frame": "slide_03.jpg",
+      "title": "經絡遇熱則通",
+      "note": "講者認為身體偏冷時，按摩、拔罐、艾灸的效果都有限，應先提高溫度（講者主張，未查證）。"
+    },
+    {
+      "start": "00:51",
+      "frame": "slide_04.jpg",
+      "title": "寒則凝，凝則堵",
+      "note": "引用「寒則凝」說明受涼後腰、胃、頭、關節疼痛，是寒氣讓原本不順的氣血凍住（講者主張，未查證）。"
+    },
+    {
+      "start": "01:09",
+      "frame": "slide_05.jpg",
+      "title": "陽氣是發動機",
+      "note": "講者把陽氣解釋為身體裡的溫度與運轉的發動機，認為養生重點不是拼命補，而是提高溫度（講者主張，未查證）。"
+    },
+    {
+      "start": "01:28",
+      "frame": "slide_06.jpg",
+      "title": "提高溫度的日常做法",
+      "note": "少吃寒涼、少喝冰、喝約45度溫熱水；不熬夜、晚上9點睡；白天有太陽就曬、多走路到微微出汗（講者建議）。"
+    },
+    {
+      "start": "01:51",
+      "frame": "slide_07.jpg",
+      "title": "結語：讓身體暖起來",
+      "note": "講者稱身體暖了氣血就順、人有精神，甚至創業、工作、家庭矛盾也會迎刃而解，九點睡五點起可解決人生九成以上問題（講者主張，未查證）。"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-25",
+    "fixes": 12,
+    "note": "依畫面燒入字幕核對"
+  }
+}
