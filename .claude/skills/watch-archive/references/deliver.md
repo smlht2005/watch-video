@@ -16,4 +16,4 @@
    **確認並合併後的回覆（固定三行）**：① PR 連結與 merge commit；② 知識點筆記數與分支狀態；③ 報告連結（合併後用 `review_links.py <資料夾> --ref main` 的「報告（report.md）」那一行，指向 `main`）。
    **為什麼要固定**：`review_links.py` 以前依檔名排序，檔名在 2026-11-25 改成「標題_日期_平台__ID_report.md」後，報告行的位置隨標題首字（數字／英文／中文）而變，用 `sed -n '2p;3p'` 之類截取就會漏掉。現在由腳本固定順序（報告第一），回覆格式也由 `--reply` 固定。
 
-8. **確認後開 PR 並 merge**：使用者確認（或指出要修改的地方，改完再重給連結）後，才開 PR；合併方式依使用者指示（PR + Squash and merge，或直接合併），使用者沒說就先問。
+8. **確認後開 PR 並 merge**：使用者確認（或指出要修改的地方，改完再重給連結）後，並說「merge」時才開 PR 並合併；只說「確認」時只把知識點移到已確認、匯出、push，不開 PR。預設一般 merge commit（`merge_method=merge`，不 squash、不 rebase），使用者另有指示才改；指令見 `CLAUDE.md`「Git」。

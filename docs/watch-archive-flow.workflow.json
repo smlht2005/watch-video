@@ -8,7 +8,7 @@
   "title": "watch-archive 歸檔流程",
   "locale": "zh-TW",
   "quality_profile": "showcase",
-  "output": ".archify/workflow-watch-archive-20261224/watch-archive-flow.html",
+  "output": ".archify/workflow-watch-archive-20261226/watch-archive-flow.html",
   "legend": {
    "mode": "hidden"
   }
@@ -88,8 +88,8 @@
    "lane": "judge",
    "col": 4,
    "type": "frontend",
-   "label": "4b 補內容",
-   "sublabel": "摘要・導圖・中譯"
+   "label": "4b–4d 補內容",
+   "sublabel": "摘要・導圖・補充・SOP"
   },
   {
    "id": "chart",
@@ -97,16 +97,17 @@
    "col": 5,
    "type": "frontend",
    "label": "總結圖表",
-   "sublabel": "有公式／步驟才做",
-   "tag": "chart.png"
+   "sublabel": "依情境選圖型",
+   "tag": "標題_總結圖.png"
   },
   {
    "id": "supp",
    "lane": "out",
    "col": 5,
    "type": "frontend",
-   "label": "4c・4d 補充",
-   "sublabel": "supplement・SOP"
+   "label": "4f 知識點",
+   "sublabel": "五關篩選候選",
+   "tag": "knowledge.md"
   },
   {
    "id": "build",
@@ -122,7 +123,7 @@
    "col": 3,
    "type": "backend",
    "label": "5b 目視檢查",
-   "sublabel": "中文・截圖・版面"
+   "sublabel": "看圖・匯出 Obsidian"
   },
   {
    "id": "send",
@@ -138,7 +139,7 @@
    "col": 1,
    "type": "security",
    "label": "使用者確認",
-   "sublabel": "未確認不合併"
+   "sublabel": "知識點用編號確認"
   },
   {
    "id": "merge",
@@ -146,7 +147,7 @@
    "col": 0,
    "type": "cloud",
    "label": "8 PR＋merge",
-   "sublabel": "知識點匯出"
+   "sublabel": "說 merge 才合併"
   }
  ],
  "edges": [
@@ -196,7 +197,7 @@
    "id": "chart-supp",
    "from": "chart",
    "to": "supp",
-   "label": "續補",
+   "label": "篩選",
    "variant": "emphasis"
   },
   {
@@ -268,6 +269,15 @@
     "講座／講經：去語助詞",
     "動作類：一動作一段",
     "外語：另寫繁中中譯"
+   ]
+  },
+  {
+   "dot": "cyan",
+   "title": "總結圖選圖型",
+   "items": [
+    "因果：因果關係圖",
+    "多角色互動：泳道圖",
+    "比較再選擇：對照表＋決策樹"
    ]
   },
   {
