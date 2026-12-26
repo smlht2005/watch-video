@@ -350,7 +350,7 @@ def github_slug(heading: str) -> str:
     return "".join(out)
 
 
-CHART_SUFFIX = "_總結圖.png"  # optional one-page summary chart (rendered from chart.html by render_chart.js)
+CHART_SUFFIX = "_總結圖.png"  # optional one-page summary chart (rendered from <影片標題>_總結圖.html by render_chart.js)
 LEGACY_CHART = "chart.png"  # charts rendered before the per-video name
 
 
