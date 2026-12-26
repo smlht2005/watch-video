@@ -23,6 +23,15 @@ const { chromium } = require('playwright');
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 900, height: 600 }, deviceScaleFactor: 2 });
   await page.goto(pathToFileURL(path.resolve(dir, html)).href);
+  // source line under every chart (user rule, 2026-12)
+  const meta = path.join(dir, 'meta.json');
+  const info = fs.existsSync(meta) ? JSON.parse(fs.readFileSync(meta, 'utf8')) : {};
+  await page.evaluate(([platform, who]) => {
+    const f = document.createElement('div');
+    f.textContent = (platform ? `資料來源：${platform}　｜　` : '') + `以上為${who}說法，未查證，僅供參考`;
+    f.style.cssText = 'font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;width:900px;box-sizing:border-box;padding:10px 20px 22px;text-align:center;font-size:21px;font-weight:700;color:#8c1d3f;background:' + getComputedStyle(document.body).backgroundColor.replace('rgba(0, 0, 0, 0)', '#fff');
+    document.documentElement.appendChild(f);
+  }, [info.platform || '', info.media_type ? '作者' : '講者']);
   await page.screenshot({ path: path.join(dir, out), fullPage: true });
   await browser.close();
   for (const f of fs.readdirSync(dir)) {
