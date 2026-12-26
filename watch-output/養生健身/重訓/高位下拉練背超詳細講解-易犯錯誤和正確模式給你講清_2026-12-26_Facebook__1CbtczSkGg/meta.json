@@ -1,0 +1,202 @@
+{
+  "url": "https://www.facebook.com/share/v/1CbtczSkGg/",
+  "platform": "Facebook",
+  "video_id": "1CbtczSkGg",
+  "title": "高位下拉練背超詳細講解，易犯錯誤和正確模式給你講清",
+  "title_raw": "高位下拉練背超詳細講解，易犯錯誤和正確模式給你講清",
+  "title_override": "",
+  "original_title": "",
+  "category": "養生健身/重訓",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "MancotywaRobinvq",
+  "duration": "01:45 (105.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-26",
+  "last_updated": "2026-12-26",
+  "known_asr_errors": [
+    {
+      "time": "00:02",
+      "heard": "又挺胸又厚呀",
+      "expected": "又挺胸又後仰（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:04",
+      "heard": "把杆把",
+      "expected": "把桿子（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:08",
+      "heard": "手臂和斜方肌下挫了",
+      "expected": "手臂和斜方肌先酸了（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:18",
+      "heard": "地主擋杆",
+      "expected": "抵住擋桿（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:21",
+      "heard": "感覺底部時",
+      "expected": "感覺抵不實（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:27",
+      "heard": "伐上力",
+      "expected": "發上力（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:14",
+      "heard": "收入核心",
+      "expected": "收住核心（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:26",
+      "heard": "垂直體面",
+      "expected": "垂直地面（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:31",
+      "heard": "肩甲",
+      "expected": "肩胛（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:44",
+      "heard": "這樣所發力",
+      "expected": "這樣做發力（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "高位下拉",
+    "背部訓練",
+    "握距",
+    "沉肩",
+    "肩胛骨",
+    "核心",
+    "回放",
+    "呼吸",
+    "重訓",
+    "常見錯誤"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "常見錯誤：後仰過多、拉得太低",
+      "note": "挺胸後仰又把桿子拉得太低，背部沒什麼感覺，手臂和斜方肌先酸（講者主張）。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:11",
+      "title": "握距",
+      "note": "握距略比肩寬即可。",
+      "cues": {
+        "起始姿勢": "雙手握桿，略比肩寬",
+        "動作要領": "握距不要太寬",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "太寬很難練到整個背部（講者主張，未查證）",
+        "目標部位": "背部"
+      },
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:18",
+      "title": "固定下肢",
+      "note": "下肢穩定了，上身才好發力。",
+      "cues": {
+        "起始姿勢": "坐下，大腿前側抵住擋桿",
+        "動作要領": "抵不實時抬一點腳尖",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "不要忽略下肢固定",
+        "目標部位": "下肢（固定用，整理者歸納）"
+      },
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:29",
+      "title": "沉肩（不是後收肩胛骨）",
+      "note": "沉肩不是把肩胛骨往後收鎖住；想像雙手把桿子掰彎，手肘朝下拉。",
+      "cues": {
+        "起始姿勢": "雙臂上舉握桿",
+        "動作要領": "想像雙手把桿子掰彎，手臂保持在前，下拉時肘部朝下",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "肩胛骨後縮鎖住會拉不到底，回放時斜方肌上帶（講者主張，未查證）",
+        "目標部位": "背部、肩胛下回旋（講者主張，未查證）"
+      },
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "01:01",
+      "title": "收核心下拉到下巴",
+      "note": "收腹降肋、身體微微後仰，拉到下巴位置即可。",
+      "cues": {
+        "起始姿勢": "核心收緊，身體微微後仰",
+        "動作要領": "收腹降肋（想像有人要捶你肚子），拉到下巴位置",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "不要過度挺胸；拉太低會變手臂發力、肱骨前移（講者主張，未查證）；儘量保持垂直地面（影片未指明是哪個部位）",
+        "目標部位": "背部、核心"
+      },
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "01:28",
+      "title": "控制回放與呼吸",
+      "note": "放慢回放，頂端不把肩胛完全送出去；下拉吐氣、回放吸氣。",
+      "cues": {
+        "起始姿勢": "桿子在下拉位置",
+        "動作要領": "慢慢回放，頂端保持掰彎桿子的感覺",
+        "呼吸": "下拉吐氣、回放吸氣",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "不要放太快；頂端不要把肩胛完全送出去",
+        "目標部位": "背部"
+      },
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "01:40",
+      "kind": "outro",
+      "title": "掌握細節再練",
+      "note": "講者認為掌握這些細節，背部會有感覺。",
+      "frame": "slide_07.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-26",
+    "fixes": 23,
+    "note": "依畫面燒入字幕核對（數字為與原稿不同的行數）"
+  }
+}
