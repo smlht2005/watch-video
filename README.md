@@ -18,7 +18,7 @@ Claude Code 的 `/watch` skill：把影片網址或本機檔案轉成帶時間�
 
 ## 影片 → 圖文報告流程（watch-archive）
 
-把影片轉成「畫面 + 逐字稿」的圖文報告（Word / Markdown），並依影片 ID 歸檔，方便日後查找。
+把影片轉成「畫面 + 逐字稿」的圖文報告（預設 Markdown，加 `--docx` 另產 Word），並依影片 ID 歸檔，方便日後查找。
 
 ![watch-archive 流程鳥瞰圖](docs/watch-archive-flow.png)
 
@@ -41,10 +41,13 @@ flowchart LR
     B2 --> B3[平台字幕或 Whisper 轉錄<br/>有 GROQ_API_KEY 用 Groq，--local 用本地 WhisperX<br/>自動偵測語言 / 詞典提示詞（僅 Groq）]
     B3 --> B4[偵測語言 detected_language<br/>中文：簡轉繁 OpenCC + 全形標點 + 詞典替換<br/>ja / ko / other 跳過簡轉繁]
     B4 --> C[(watch-output/領域/資料夾)]
-    C --> D[Claude 校稿與補內容<br/>summary / keywords / 校正<br/>非中文：寫 transcript.zh.md 繁中中譯]
+    C --> D[Claude 校稿與補內容<br/>summary / keywords / 校正<br/>導圖 / 總結圖（依情境選圖型）<br/>非中文：寫 transcript.zh.md 繁中中譯]
     S[supplement.md<br/>影片未呈現的補充資料] -.-> E
     D --> E[build_report.py]
     E --> F[report.md（--docx 另產 report.docx）]
+    D --> K[knowledge.md 候選<br/>五道關卡篩選]
+    K --> U{使用者用編號確認}
+    U --> O[obsidian_export.py<br/>obsidian-vault/]
     D -. 穩定錯誤 .-> G[glossary/ 詞典]
     G -. 下次轉錄 .-> B3
 ```
@@ -74,15 +77,15 @@ python3 scripts/clip_check.py watch-output/佛學/<資料夾> --wait-confirm   #
 - **WhisperX 不支援提示詞**：`--glossary`／`--terms` 的術語提示不會送給 WhisperX，詞典只在轉錄後做固定替換（腳本會印警告，`meta.json.whisper_hints.prompt` 記為空）。`--lang` 會轉成 WhisperX 的語言參數，但只接受兩個小寫字母（例如 `zh`）。
 - 實際用的來源寫在 `meta.json.transcript_source`。
 
-在 Claude Code 說「用 watch-archive 處理 <網址>」，會依 `.claude/skills/watch-archive/SKILL.md`（骨架）與 `.claude/skills/watch-archive/references/` 的各步驟細節完成整套流程（選參數 → 歸檔 → 校稿 → 補摘要與關鍵字 → 重建報告 → 傳送 Word 檔 → 提交）。
+在 Claude Code 說「用 watch-archive 處理 <網址>」，會依 `.claude/skills/watch-archive/SKILL.md`（骨架）與 `.claude/skills/watch-archive/references/` 的各步驟細節完成整套流程（選參數 → 歸檔 → 校稿 → 補摘要、導圖、總結圖與知識點候選 → 重建報告 → 匯出 Obsidian → 提交並給確認連結 → 你確認後才合併）。
 
 ### 提高轉錄準確度
 
 - **語言：預設不加 `--lang`，讓 Whisper 自動偵測。** 強制 `--lang` 會把任何語言硬轉成該語言（例如英文影片加 `--lang zh` 會得到不通順的中文，且事後無法偵測），腳本會對強制語言印警告。語言優先採用 **Whisper 自己回報的語言**（報告表頭 `Whisper language`）；平台字幕來源沒有這個資訊，才從文字的字元比例判斷。結果寫入 `meta.json.detected_language`（`zh`／`ja`／`ko`／`en`／`es`…／`other`／`unknown`）、`language_source`（`whisper`／`heuristic`／`heuristic (forced --lang)`）、`forced_lang` 與 `needs_zh_translation`（任何已知的非中文語言為 true；`other`／`unknown` 為 false；`ja`／`ko`／`other` 不做簡轉繁）；非中文影片由 Claude 依 `.claude/skills/watch-archive/references/content.md` 的 4b 補寫繁體中文中譯 `transcript.zh.md`。
-- `--category AI`：歸檔到 `watch-output/<領域>/`（記在 `meta.json.category`，重跑沿用；改值會搬資料夾）。領域必須在白名單 `glossary/categories.json` 內（例：`AI`、`AI/claude-code`（AI 底下的子領域，資料夾 `watch-output/AI/claude-code/`，放以 Claude Code 為主角的影片；已有專屬詞典且是學習主題的子領域可提前開，不必等 5 支）、`佛學`、`商業理財`、`投資理財`、`身心生活`、`養生健身`（子領域 伸展肌力／重訓／瑜伽／運動／呼吸／登山）、`游泳`、`電子`、`雲端`、`未分類`；完整清單與界線見 `.claude/skills/watch-archive/references/params.md`，白名單順序也是 `index.md` 的小節順序）；清單外的值直接報錯，只有英文大小寫不同或寫成簡體時會自動校正（`ai`→`AI`、`佛学`→`佛學`）；領域名稱一律用繁體中文（單元測試檢查白名單）；`meta.json` 記住的舊值不在白名單時也報錯，請用 `--category` 重新指定。未指定時取第一個 `--glossary` 詞典檔的 `category` 欄位（多個詞典不一致時以第一個為準並印說明），再不行放「未分類」並印 `WARNING`。新增領域：先在 `categories.json` 加值，再視需要在詞典檔填 `category`（單元測試會檢查詞典的值都在白名單內）。舊的平面資料夾用 `python3 scripts/organize.py [--map map.json]` 搬進領域資料夾並重建 `index.md`；`--map` 的值先整批檢查，有錯就一個都不搬。
+- `--category AI`：歸檔到 `watch-output/<領域>/`（記在 `meta.json.category`，重跑沿用；改值會搬資料夾）。領域必須在白名單 `glossary/categories.json` 內（例：`AI`、`AI/claude-code`、`佛學`、`投資理財/ETF比較`、`養生健身/伸展肌力`、`未分類`；子領域寫「領域/子領域」，資料夾也照這個層級；完整清單與界線見 `.claude/skills/watch-archive/references/params.md`，白名單順序也是 `index.md` 的小節順序）；清單外的值直接報錯，只有英文大小寫不同或寫成簡體時會自動校正（`ai`→`AI`、`佛学`→`佛學`）；領域名稱一律用繁體中文（單元測試檢查白名單）；`meta.json` 記住的舊值不在白名單時也報錯，請用 `--category` 重新指定。未指定時取第一個 `--glossary` 詞典檔的 `category` 欄位（多個詞典不一致時以第一個為準並印說明），再不行放「未分類」並印 `WARNING`。新增領域：先在 `categories.json` 加值，再視需要在詞典檔填 `category`（單元測試會檢查詞典的值都在白名單內）。舊的平面資料夾用 `python3 scripts/organize.py [--map map.json]` 搬進領域資料夾並重建 `index.md`；`--map` 的值先整批檢查，有錯就一個都不搬。
 - `--glossary ai-chips,electronics`：載入詞典領域（`common` 一律載入；重跑會記住，存在 `meta.json.glossaries`）。詞典放在 `glossary/`：
   - `glossary/common.json`：任何主題都不會出錯的修正（例如簡轉繁後的「里／裡」）。
-  - `glossary/domains/<領域>.json`：領域詞典，目前有 `ai-chips`、`ai-video`、`electronics`、`kubernetes`、`claude-code`、`neo4j`、`pure-land`（淨土宗／佛學講座）、`lengyan`（楞嚴經講經）。新增領域只要新增一個檔案；可加 `"category"` 欄位，讓 `--category` 未指定時自動歸類。
+  - `glossary/domains/<領域>.json`：領域詞典，目前有 `ai-chips`、`ai-video`、`claude-code`、`electronics`、`etf-0050`、`five-day-ma`、`futures`、`kubernetes`、`lengyan`、`neo4j`、`obsidian`、`plugins`、`pure-land`、`stock-investing`、`swimming`（`pure-land` 用於淨土宗／佛學講座、`lengyan` 用於楞嚴經講經）。新增領域只要新增一個檔案；可加 `"category"` 欄位，讓 `--category` 未指定時自動歸類。
   - 每個檔案有 `terms`（Whisper 提示詞，只放整個詞，總長約 200 字內；選中的領域優先）與 `replace`（轉錄後固定替換，key 用繁體、至少 3 字或帶上下文）。
   - 單支影片才成立的修正，不要放進詞典，改用 `--terms` 或 `meta.json.known_asr_errors`。
   - `WATCH_GLOSSARY_DIR` 可指向別處（例如獨立的詞典 repo），方便跨專案共用。
@@ -97,7 +100,7 @@ watch-output/
 ├── index.md                                   # 所有影片索引：依白名單順序分節（例 `## AI（12）`、`## 養生健身／伸展肌力（1）`），節內由新到舊
 └── <領域>[/<子領域>]/                          # 白名單 glossary/categories.json：AI（含 claude-code…）、佛學、投資理財、身心生活、養生健身（伸展肌力／重訓／瑜伽／運動／呼吸／登山）、游泳、電子、雲端、未分類…
     └── <標題>_<日期>_<平台>__<影片ID>/          # 標題取 --title 或平台標題（去掉觀看數等前綴）；同一影片 ID 只有一個資料夾，重跑為更新，改標題／改領域會搬資料夾
-        ├── <stem>_report.md（--docx 另產 .docx）   # 圖文報告：表頭 → 段落索引 →（動作類）安全提醒 → 摘要 →（SOP）→ 思維導圖 → 圖文對照 → 附錄：補充資料 → 已知轉錄錯誤
+        ├── <stem>_report.md（--docx 另產 .docx）   # 圖文報告：表頭 → 段落索引 →（動作類）安全提醒 → 摘要 →（總結圖表）→（SOP）→ 思維導圖 → 圖文對照 → 附錄：補充資料 → 已知轉錄錯誤
         ├── meta.json                              # 網址、標題、領域、video_type、slides、關鍵字、已知轉錄錯誤、second_pass…
         ├── transcript.md                          # 逐字稿（預設繁體中文，時間戳不變；唯一給腳本用的逐字稿）
         ├── transcript.raw.md                      # 轉換前的原始轉錄（只有簡轉繁、詞典替換或去語助詞改了標點以外的字才產生；中文口說通常沒有）
@@ -107,7 +110,8 @@ watch-output/
         ├── summary.md                             # 摘要（時間戳重點 + 名詞/縮寫說明）
         ├── supplement.md                          # 選用：影片未呈現的補充資料（貼文本文、畫面原文…；重跑保留，報告自動納入）
         ├── mindmap.md / mindmap.png               # 思維導圖：Claude 手寫的縮排大綱（重跑保留）→ build_report 畫成 PNG；沒有時由 slides 自動產生
-        ├── knowledge.md                           # 知識點：## 已確認／## 候選（Claude 只寫候選；已確認的匯出成 Obsidian 知識點筆記）
+        ├── <標題>_總結圖.html / .png                # 總結圖：Claude 手寫 HTML → render_chart.js 轉 PNG，報告放在摘要之後（內容零散時略過）
+        ├── knowledge.md                           # 知識點：## 已確認／## 候選（Claude 只寫候選；已確認的匯出成 Obsidian 知識點筆記）；## 未列入（淘汰的點與理由）
         ├── links.md                               # 選用：概念連結（已確認／候選，每條寫關係）
         ├── sop.md                                 # 選用：電腦工具教學影片的操作 SOP（Claude 手寫，重跑保留；動作類不產）
         ├── <影片標題>_操作SOP.md（--docx 另產 .docx）# 只有 SOP 與截圖的版本（有 sop.md 時產生）
@@ -172,6 +176,19 @@ obsidian-vault/                                # python3 scripts/obsidian_export
 
 `build_report.py` 把 `mindmap.md`（縮排條列：第一個頂層項目是中心，下一層是主分支，再下一層是子節點，最多畫 3 層）用 PIL 畫成橫向樹狀圖 `mindmap.png`，放在報告「圖文對照」之前，並連結原圖與大綱檔。沒有手寫的 `mindmap.md` 時，從 `meta.json.slides` 自動產生（中心＝標題、主分支＝各段標題、子節點＝各段 `keywords`），檔案第一行有 `<!-- auto: … -->` 標記，每次重建都會重產；刪掉這行就視為手寫、不再覆蓋。中文字型依序找微軟正黑體、Noto Sans CJK（取繁中字面）、文泉驛（`pick_frames.py` 的縮圖表共用同一套）。docx 裡太高的導圖會在空白列切成多張，不會縮到看不清；報告中只有同資料夾真的存在的檔案連結才會變成可點的相對連結。寫法見 `.claude/skills/watch-archive/references/content.md` 4b。
 
+### 總結圖（`<標題>_總結圖.html` → `.png`）
+
+一張直式單頁圖，讓人只看圖就掌握要點。先看影片在講什麼，再選圖型：
+
+| 影片在講什麼 | 圖型 |
+|---|---|
+| 一件事導致另一件事、有循環或阻斷點 | 因果關係圖 |
+| 多個角色互相影響或接力做事 | 泳道圖（甬道圖） |
+| 比較幾個選項，再依條件選一個 | 情境對照表＋決策樹 |
+| 照順序的步驟、公式、原則 | 步驟版面 |
+
+用 `node scripts/render_chart.js <資料夾>` 轉成 PNG，圖底自動加資料來源與「尚未查證」說明；整理者自己的推論要在圖上標明。判斷方法見 `.claude/skills/watch-archive/references/content.md`「選圖型」。
+
 ### Obsidian 知識庫（`links.md`、`knowledge.md` → `obsidian-vault/`）
 
 ![獨立知識流程](docs/obsidian-knowledge-flow.png)
@@ -185,6 +202,7 @@ python3 scripts/obsidian_export.py <資料夾> --vault <你的 vault>       # �
 
 - 筆記：屬性（YAML）、思維導圖（文字條列）、圖文對照（每段截圖＋說明＋逐字稿，截圖縮到 1024 px）、知識點清單、已確認連結、補充資料；不放摘要與思維導圖 PNG。`知識點/` 每個知識點一篇（引文、出處、出處圖、標示）；`00-索引.md` 列筆記、知識點、待建立節點。每次歸檔都匯出。
 - **只放你確認過的**：`links.md`、`knowledge.md` 分「已確認／候選」，Claude 只寫候選；連結每條要有關係類型與說明，不用相似度自動連。
+- **知識點候選要過五道關卡**（寧缺勿濫，通常 3–6 則）：①獨立（脫離影片仍成立）②有用（會改變判斷或做法，不是口號）③合理（寫得出「因為 A，所以 B；在 C 情況下不成立」）④相符（不與公開資料衝突）⑤不重複。標示欄分清講者主張、已查證、整理者補充；淘汰的寫進 `## 未列入` 並附理由。
 - 重匯只覆蓋帶 `generated_by: watch-archive` 的檔案，你自己的筆記與圖片不動；圖文貼文的每一頁都在圖文對照裡（舊旗標 `--with-pages` 已停用）。
 - 圖文貼文／文章：X（Article、帶圖推文、純文字推文、引用推文）與 Threads 網址直接歸檔，不必下載影片；X 文章是 `media_type: article`（「章節 N」、出處「第 N 章」，原文逐段進 `transcript.md`），帶圖推文與 Threads 是 `carousel`（「第 N 頁」，頁面文字由 Claude 看圖抄錄）。只讀公開頁／公開介面。
 - 開啟：`git pull` 後 Obsidian →「Open folder as vault」→ 選 `obsidian-vault/`。細節見 `.claude/skills/watch-archive/references/obsidian-4e.md`。

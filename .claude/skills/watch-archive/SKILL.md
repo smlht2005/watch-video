@@ -48,7 +48,7 @@ description: 看影片並歸檔成圖文報告。使用者給影片網址（Face
 6. **交付**：貼報告 md 連結；有 `--docx` 時 SendUserFile 傳 `*_report.docx`；回覆說明逐字稿來源（`meta.json.transcript_source`）與外語中譯。
 7. **提交並給確認連結**（含 `knowledge.md` 連結與編號的知識點候選清單，請使用者用編號確認）：commit、push 到 `claude/...` 分支，跑 `python3 scripts/review_links.py watch-output/<領域>/<資料夾> --reply`，把固定格式骨架整份貼進回覆（報告連結第一個，不得 sed／head 截取、不得手寫連結）（有 `waitConfirm/` 時會多印本機 `index.md` 路徑），並列出需使用者確認的判斷。**使用者確認前不開 PR、不 merge。**
 9. **改領域（搬單支影片、領域改名、合併）**：不要手動搬資料夾或用 `organize.py`（它會改到別支 `meta.json` 的換行）。用 `python3 scripts/move_category.py --video <資料夾> --to <領域>` 或 `--from <舊領域> --to <新領域>`：**先 dry-run 列清單給使用者看**，使用者說「搬」之後才加 `--apply`；完成後回覆三件事（搬了哪些影片、Obsidian 知識點筆記改名幾篇、有沒有新壞連結），commit 但**不自動開 PR**。細節見 `.claude/skills/watch-archive/references/params.md`「改領域」。
-8. **確認後才開 PR 並 merge**：合併方式依使用者指示；沒說就先問。
+8. **確認後才開 PR 並 merge**：預設一般 merge commit（`gh api` REST，見 `CLAUDE.md`「Git」）；使用者只說「確認」時只確認知識點並匯出、push，不開 PR，說「merge」才開 PR 並合併。
 
 **標題是外語或佔位標題**：歸檔加 `--title "中文標題"`；已歸檔的改用 `python3 scripts/rename_title.py`（dry-run → 使用者說「改」才 `--apply`），見 `.claude/skills/watch-archive/references/params.md`「改標題」。**同一支影片有兩份**：先比對並問使用者，再把較完整的內容併進有來源網址的那份、刪另一份，見 `.claude/skills/watch-archive/references/params.md`「重複影片」。**既有影片依新規則重做分段**：不要重跑歸檔，見 `.claude/skills/watch-archive/references/content.md` 4a「動作類影片」第 7 點。
 
