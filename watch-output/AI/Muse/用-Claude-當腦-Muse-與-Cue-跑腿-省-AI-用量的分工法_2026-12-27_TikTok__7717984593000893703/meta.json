@@ -1,0 +1,165 @@
+{
+  "url": "https://vt.tiktok.com/ZStNvogo3/",
+  "platform": "TikTok",
+  "video_id": "7717984593000893703",
+  "title": "用 Claude 當腦、Muse 與 Cue 跑腿：省 AI 用量的分工法",
+  "title_raw": "現在用 AI 超省的！ Meta 的 Muse 台灣剛上線狂撒免費 token，Manus 出的個人助理 Cue 也有好多補貼 Claud...",
+  "title_override": "用 Claude 當腦、Muse 與 Cue 跑腿：省 AI 用量的分工法",
+  "original_title": "",
+  "category": "AI/Muse",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "good_job_ai",
+  "duration": "00:42 (42.2s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "known_asr_errors": [
+    {
+      "time": "00:03",
+      "heard": "Manus的Q",
+      "expected": "Manus的Cue（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:06",
+      "heard": "接近你",
+      "expected": "接進你（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:08",
+      "heard": "Cloud",
+      "expected": "Claude（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:09",
+      "heard": "跟Q",
+      "expected": "跟Cue（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:10",
+      "heard": "Q是Manus",
+      "expected": "Cue是Manus（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:13",
+      "heard": "連線上",
+      "expected": "連結上（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:15",
+      "heard": "Cloud",
+      "expected": "Claude（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:16",
+      "heard": "Cloud",
+      "expected": "Claude（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:23",
+      "heard": "電檔",
+      "expected": "墊檔（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:25",
+      "heard": "MUSE跟Q",
+      "expected": "Muse跟Cue（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:28",
+      "heard": "視野",
+      "expected": "事（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:32",
+      "heard": "Cloud",
+      "expected": "Claude（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:35",
+      "heard": "Cloud",
+      "expected": "Claude（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "Meta Muse",
+    "Manus Cue",
+    "Claude",
+    "多代理分工",
+    "WhatsApp",
+    "任務分派",
+    "免費額度",
+    "影片生成",
+    "自動化",
+    "AI 代理"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "兩個新助理正在補貼",
+      "note": "講者說 Meta 的 Muse 與 Manus 的 Cue 都在送免費額度，可以接進既有自動化流程（講者主張）。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:08",
+      "title": "分工：Claude 當腦，Muse、Cue 跑腿",
+      "note": "兩者連上 WhatsApp，Claude 透過網頁版 WhatsApp 派工；使用者只跟 Claude 講話。",
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:19",
+      "title": "做影片交給它們",
+      "note": "短劇、MV 墊檔畫面、行銷小影片用 Muse 和 Cue 做，省下付費影片服務（講者主張：免費）。",
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:28",
+      "title": "翻很多網頁的事也交給它們",
+      "note": "查資料、比價、找餐廳、排行程，幾十秒回覆，Claude 收結論接著做（講者主張）。",
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "00:34",
+      "title": "分派表寫成小程式",
+      "note": "哪類事交給誰寫成程式讓 Claude 照表派，不要靠規則去記。",
+      "frame": "slide_05.jpg"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-27",
+    "fixes": 13,
+    "note": "依畫面燒入字幕核對"
+  }
+}

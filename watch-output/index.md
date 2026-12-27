@@ -88,6 +88,12 @@
 | 2026-12-27 | Facebook | Google Gemini 團隊開源 demolab：讓 AI 寫網頁與研究報告不再像模板 | 02:29 (149.5s) | whisper (groq) | [開啟](./AI/Gemini/Google-Gemini-團隊開源-demolab-讓-AI-寫網頁與研究報告_2026-12-27_Facebook__1Gz1aXJQLB/) |
 | 2026-12-27 | TikTok | Gemini Antigravity 完整部署教學：讓 Gemini 不只是聊天框 | 10:44 (644.0s) | whisper (groq) | [開啟](./AI/Gemini/Gemini-Antigravity-完整部署教學-讓-Gemini-不只是聊天_2026-12-27_TikTok__7723419647034281236/) |
 
+## AI／Muse（1）
+
+| 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
+|---|---|---|---|---|---|
+| 2026-12-27 | TikTok | 用 Claude 當腦、Muse 與 Cue 跑腿：省 AI 用量的分工法 | 00:42 (42.2s) | whisper (groq) | [開啟](./AI/Muse/用-Claude-當腦-Muse-與-Cue-跑腿-省-AI-用量的分工法_2026-12-27_TikTok__7717984593000893703/) |
+
 ## AI／外掛（1）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
