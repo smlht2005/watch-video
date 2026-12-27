@@ -1,0 +1,270 @@
+{
+  "url": "https://www.facebook.com/share/v/1Gz1aXJQLB/",
+  "platform": "Facebook",
+  "video_id": "1Gz1aXJQLB",
+  "title": "Google Gemini 團隊開源 demolab：讓 AI 寫網頁與研究報告不再像模板",
+  "title_raw": "26K views · 141 reactions | 叫 AI 寫網頁總像模板，研究報告也只有純文字？ 截至 2026-12-25，Google Gemini 團隊開源的 `google-gemini/demolab` 上線 66 天破 9,280 顆星、單日新增 550 星，採 Apache-2.0 授權並更新至 1.3.0 版，直接支援 Claude Code、Codex、Cursor 與 Antigravity。 1️⃣ 研究與畫圖：`deep-research` 派 2 到 5 個子代理追一手來源，README 說 Gemini 4 盲測獲超過 90% 評審偏好。`research-visuals` 用 HTML／SVG 畫數據圖表，再用 Nano Banana 3 生成透明剖面圖；README 稱 40 題盲測在 80 次對比贏過 Mermaid 78 次（97.5%）。 2️⃣ 前端與 4K 視差：`gemini-frontend-design` 限制內文最多 3 種字級並避開常見模板，README 稱內部評估比無技能偏好 67%、勝過第三方技能 75%。`nano-banana-parallax` 用透明圖層與 Playwright 品管做出 4K 3 層 2.5D 視差網站。 3️⃣ 安裝與提醒：Claude Code 可兩步裝好，也能用 `npx` 單獨安裝。注意 README 明言非 Google 官方產品；勝率皆為內部評估；透明圖層與 4K 視差需付費 `GEMINI_API_KEY`，無金鑰時 `research-visuals` 會退回純 HTML／SVG。 專案：https://github.com/google-gemini/demolab README：https://github.com/google-gemini/demolab/blob/main/README.md 研究視覺技能：https://github.com/google-gemini/demolab/blob/main/skills/research-visuals/SKILL.md 視差網站技能：https://github.com/google-gemini/demolab/blob/main/skills/nano-banana-parallax/SKILL.md 畫面取自專案頁與 README，數據出自 GitHub 與專案文件（各項勝率依 README 揭露之內部評估結果）。 想學更多 AI：10倍學院 https://10xboost.org/?utm_source=facebook&utm_medium=social&utm_campaign=boring #開源專案 #Google #Gemini #ClaudeCode #AgentSkills #網頁設計 #前端開發 #AI代理 | 10xboost AndyLin",
+  "title_override": "Google Gemini 團隊開源 demolab：讓 AI 寫網頁與研究報告不再像模板",
+  "original_title": "",
+  "category": "AI/Gemini",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [
+    "開源專案",
+    "Google",
+    "Gemini",
+    "ClaudeCode",
+    "AgentSkills",
+    "網頁設計",
+    "前端開發",
+    "AI代理"
+  ],
+  "uploader": "10xboost AndyLin",
+  "duration": "02:29 (149.5s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "known_asr_errors": [
+    {
+      "time": "00:03",
+      "heard": "Cloud Code",
+      "expected": "Claude Code（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:22",
+      "heard": "長題詩詞",
+      "expected": "長提示詞（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:28",
+      "heard": "他派出子代理",
+      "expected": "它派出子代理（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:32",
+      "heard": "Rimi說",
+      "expected": "README 說（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:40",
+      "heard": "棚面圖",
+      "expected": "剖面圖（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:43",
+      "heard": "資料圖用",
+      "expected": "數據圖用（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:45",
+      "heard": "棚面圖和地圖則用NanoBanana 3",
+      "expected": "剖面圖和地圖則用 Nano Banana 3（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:47",
+      "heard": "Rimi說",
+      "expected": "README 說（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:50",
+      "heard": "他搭配研究技能",
+      "expected": "它搭配研究技能（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:56",
+      "heard": "Gemini Front End Design",
+      "expected": "Gemini Frontend Design（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:57",
+      "heard": "定規則",
+      "expected": "訂規則（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:00",
+      "heard": "三種字集",
+      "expected": "三種字級（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:05",
+      "heard": "和手平對半切板",
+      "expected": "和首屏對半切版（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:06",
+      "heard": "Rimi說",
+      "expected": "README 說（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:21",
+      "heard": "透明塗層",
+      "expected": "透明圖層（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:27",
+      "heard": "裝暗材Apache",
+      "expected": "專案採 Apache（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:31",
+      "heard": "Anti-Gravity",
+      "expected": "Antigravity（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:33",
+      "heard": "Cloud Code",
+      "expected": "Claude Code（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:44",
+      "heard": "REME名獎",
+      "expected": "README 明講（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:45",
+      "heard": "則不是",
+      "expected": "這不是（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:47",
+      "heard": "漏洞選賞",
+      "expected": "漏洞懸賞（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:56",
+      "heard": "4K 4X網站",
+      "expected": "4K 視差網站（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:01",
+      "heard": "4X網站",
+      "expected": "視差網站（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:05",
+      "heard": "沒設金鑰匙",
+      "expected": "沒設金鑰時（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:05",
+      "heard": "用成試碼",
+      "expected": "用程式碼（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:09",
+      "heard": "Cloud Code",
+      "expected": "Claude Code（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "Google Gemini",
+    "demolab",
+    "Agent Skills",
+    "deep-research",
+    "research-visuals",
+    "frontend design",
+    "視差網站",
+    "Claude Code",
+    "開源專案",
+    "Nano Banana"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "Gemini 團隊開源四套技能",
+      "note": "講者說 Google 把 Gemini 團隊做示範用的四套技能開源，痛點是 AI 寫的網頁像模板、報告只有純文字。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:25",
+      "title": "Deep Research：派子代理查證",
+      "note": "派 2 到 5 個子代理分頭找一手來源再彙整；README 稱超過九成 AI 評審偏好（講者主張）。",
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:38",
+      "title": "Research Visuals：把證據畫成圖",
+      "note": "數據圖用 HTML／SVG 程式碼畫，剖面圖和地圖用 Nano Banana 3；40 題盲測 80 次贏 78 次（內部評估）。",
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:55",
+      "title": "Gemini Frontend Design：網頁設計規矩",
+      "note": "內文最多三種字級，避開常見配色和首屏對半切版；內部評估偏好 67%／75%。",
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "01:09",
+      "title": "Nano Banana Parallax：4K 視差網站",
+      "note": "用原生透明圖層疊三層景深，再自動開瀏覽器檢查文字對比度。",
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "01:27",
+      "title": "授權與安裝",
+      "note": "Apache 2.0、1.3.0 版；支援 Antigravity、Codex、Cursor；Claude Code 兩行指令，也可用 npx 單獨挑技能。",
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "01:41",
+      "title": "動手前的三個限制",
+      "note": "非 Google 官方支援、不在漏洞懸賞範圍；勝率全是內部盲測；透明圖層和視差網站要付費金鑰與 Node 22 以上。",
+      "frame": "slide_07.jpg"
+    },
+    {
+      "start": "02:09",
+      "title": "誰適合裝",
+      "note": "常用 Claude Code 或 Codex 做網頁和研究報告的人划算；只用 AI 聊天的人暫時用不到。",
+      "frame": "slide_08.jpg"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-27",
+    "fixes": 25,
+    "note": "依畫面燒入字幕核對"
+  }
+}
