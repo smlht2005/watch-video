@@ -1,40 +1,27 @@
 <!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><style>
-body{margin:0;width:900px;font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;background:#fff;color:#14213d;text-align:center}
-.hd{background:#14213d;color:#fff;padding:24px}.hd h1{margin:0;font-size:38px}.hd p{margin:8px 0 0;font-size:23px;color:#ffd166}
-.w{padding:18px 26px}.st{font-size:26px;font-weight:700;margin:6px 0 10px;text-align:left}.st em{font-style:normal;background:#14213d;color:#fff;border-radius:50%;display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;margin-right:10px}
-.b{border-radius:16px;padding:12px;font-size:24px;font-weight:700;border:3px solid;line-height:1.4}
-.red{background:#fdecea;border-color:#d64532}.blue{background:#e3edff;border-color:#1c4fd6}.grn{background:#e3f4ec;border-color:#178a5f}.yel{background:#fff6dc;border-color:#c98a00}
-.dn{font-size:22px;font-weight:700;color:#666;margin:6px 0}
-.r{display:grid;grid-template-columns:1fr 34px 1.25fr 34px 1fr;align-items:stretch;margin-bottom:10px}
-.r .b{font-size:21px;display:flex;align-items:center;justify-content:center;flex-direction:column}.r .a{align-self:center;font-size:28px;color:#888}
-.r small{font-size:16px;font-weight:400;color:#444}
-.h{display:grid;grid-template-columns:1fr 34px 1.25fr 34px 1fr;font-size:20px;font-weight:700;margin-bottom:6px}
-.lane{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-</style>
-<div class="hd"><h1>為什麼要有技能檔？一張圖看脈絡</h1><p>原因 → 解法 → 效果 → 限制 → 你該怎麼做</p></div>
-<div class="w">
-<div class="st"><em>1</em>原因</div>
-<div class="b red">做法只靠每次臨時交代（整理者歸納）<br>→ 漏講、品質不穩</div>
-<div class="dn">▼ 所以</div>
-<div class="st"><em>2</em>解法</div>
-<div class="b blue">把做事步驟寫成「技能檔」→ AI 代理需要時自己讀</div>
-<div class="dn">▼ Gemini 團隊開源 4 個</div>
-<div class="st"><em>3</em>對症下藥</div>
-<div class="h"><div style="color:#d64532">痛點</div><div></div><div style="color:#1c4fd6">技能怎麼做</div><div></div><div style="color:#178a5f">得到什麼</div></div>
-<div class="r"><div class="b red">複雜題目<br>難查證</div><div class="a">→</div><div class="b blue">派 2–5 個子代理<br>追一手來源<small>deep-research</small></div><div class="a">→</div><div class="b grn">彙整好的<br>研究報告</div></div>
-<div class="r"><div class="b red">報告只有<br>滿頁文字</div><div class="a">→</div><div class="b blue">程式碼畫數據圖<br>AI 畫剖面圖<small>research-visuals</small></div><div class="a">→</div><div class="b grn">圖文並茂<br>看得懂</div></div>
-<div class="r"><div class="b red">網頁像<br>同一個模板</div><div class="a">→</div><div class="b blue">訂字級、配色<br>版型的規矩<small>frontend-design</small></div><div class="a">→</div><div class="b grn">較不像<br>套版</div></div>
-<div class="r"><div class="b red">想做有景深<br>的網站</div><div class="a">→</div><div class="b blue">透明圖層疊 3 層<br>自動檢查對比<small>nano-banana-parallax</small></div><div class="a">→</div><div class="b grn">4K 捲動<br>視差效果</div></div>
-<div class="dn">▼ 但是</div>
-<div class="st"><em>4</em>限制（因 → 果）</div>
-<div class="r"><div class="b yel">勝率是<br>團隊自己測</div><div class="a">→</div><div class="b yel">可能偏向<br>自家做法</div><div class="a">→</div><div class="b yel">不能<br>直接相信</div></div>
-<div class="r"><div class="b yel">非 Google<br>官方支援</div><div class="a">→</div><div class="b yel">出問題<br>沒有官方保障</div><div class="a">→</div><div class="b yel">裝前先看<br>檔案內容</div></div>
-<div class="r"><div class="b yel">透明圖層<br>靠 AI 生圖</div><div class="a">→</div><div class="b yel">需付費<br>Gemini 金鑰</div><div class="a">→</div><div class="b yel">沒金鑰只能<br>用程式碼畫圖</div></div>
-<div class="dn">▼ 因此</div>
-<div class="st"><em>5</em>你該怎麼做</div>
-<div class="b blue">有在用 AI 代理？<br><span style="font-weight:400;font-size:21px">沒有 → 先不用裝</span></div>
-<div class="dn">▼ 有</div>
-<div class="b blue">先看內容 → 只裝最需要的 1 個 → 拿自己的工作試</div>
-<div class="dn">▼</div>
-<div class="lane"><div class="b grn">✓ 比原本好<br>留下，再試下一個</div><div class="b red">✗ 沒比較好<br>移除</div></div>
-</div></html>
+body{margin:0;width:900px;font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;background:#f4f6fb;color:#14213d}
+.hd{background:#14213d;color:#fff;padding:20px;text-align:center}.hd h1{margin:0;font-size:36px}.hd p{margin:6px 0 0;font-size:20px;color:#ffd166}
+.w{padding:16px 20px}h2{font-size:26px;margin:6px 0 10px;text-align:center}
+.q{display:flex;gap:10px;margin-bottom:8px;font-size:23px;font-weight:700}.q span{flex:1;background:#fff;border-radius:10px;padding:8px 14px}.q span:after{content:" →";float:right;color:#888}.q b{width:330px;color:#fff;border-radius:10px;padding:8px 14px}
+.card{background:#fff;border:4px solid;border-radius:16px;overflow:hidden;margin-bottom:14px}.top{color:#fff;padding:8px 16px;display:flex;justify-content:space-between;align-items:center}.top b{font-size:28px}.top span{font-size:19px}
+.col3{display:grid;grid-template-columns:1fr 1fr 1fr}.col3>div{padding:10px 12px;font-size:19px;line-height:1.45}h4{margin:0 0 6px;font-size:21px}
+ul{margin:0;padding-left:20px}p{margin:0 0 8px}.y{color:#178a5f}.n{color:#c0341f}.sc{margin-top:8px;font-size:16px;color:#a0183c}.dv{border-left:3px dashed #555;background:#fafafa}
+.box{background:#fff;border:3px dashed #555;border-radius:14px;padding:12px;text-align:center}.pl{display:flex;align-items:center;justify-content:center;gap:8px;font-size:21px;font-weight:700}.pl span{color:#fff;border-radius:10px;padding:8px 12px}
+.ft{margin-top:12px;background:#fff6dc;border:3px solid #c98a00;border-radius:14px;padding:12px;font-size:20px;font-weight:700;text-align:center;line-height:1.6}
+</style><div class="hd"><h1>Gemini demolab 四個技能怎麼用</h1><p>重點做法（影片內容）× 使用時機、推演（整理者歸納，影片多未講）</p></div>
+<div class="w"><h2>速查：我現在要做什麼？</h2><div class="q"><span>我要查清楚一件事</span><b style="background:#1c4fd6">① 深度查證</b></div><div class="q"><span>我要把資料畫出來</span><b style="background:#178a5f">② 證據變圖</b></div><div class="q"><span>我要做網頁畫面</span><b style="background:#b77800">③ 網頁設計規矩</b></div><div class="q"><span>我要做展示型網站</span><b style="background:#7b3fc4">④ 4K 視差網站</b></div><h2 style="margin-top:14px">四個技能</h2><div class="card" style="border-color:#1c4fd6"><div class="top" style="background:#1c4fd6"><b>① 深度查證</b><span>deep-research</span></div>
+<div class="col3"><div><h4 style="color:#1c4fd6">重點做法</h4><ul><li>派 2–5 個子代理平行搜尋</li><li>規定追一手來源</li><li>彙整成一份報告</li></ul><div class="sc">自評：超過 90% 評審偏好</div></div>
+<div style="background:#e3edff"><h4 style="color:#1c4fd6">使用時機（建議）</h4><p><b class="y">✓ 用</b><br>題目複雜、要多角度比對時</p><p><b class="n">✗ 不用</b><br>查一個簡單事實（直接問或搜尋就好）</p></div>
+<div class="dv"><h4>💡 推演</h4><p><b>可用在</b><br>查 FHIR、LOINC、疾管署規範差異</p><p><b class="n">要注意</b><br>引用要點回原文核對</p></div></div></div><div class="card" style="border-color:#178a5f"><div class="top" style="background:#178a5f"><b>② 證據變圖</b><span>research-visuals</span></div>
+<div class="col3"><div><h4 style="color:#178a5f">重點做法</h4><ul><li>數據圖：HTML＋SVG 程式碼畫</li><li>剖面圖、地圖：Nano Banana 3</li><li>沒金鑰：只用程式碼畫</li></ul><div class="sc">自評：對 Mermaid 80 次贏 78 次</div></div>
+<div style="background:#e3f4ec"><h4 style="color:#178a5f">使用時機（建議）</h4><p><b class="y">✓ 用</b><br>報告全是字、讀者抓不到重點時</p><p><b class="n">✗ 不用</b><br>只有一兩個數字（一句話就講完）</p></div>
+<div class="dv"><h4>💡 推演</h4><p><b>可用在</b><br>架構圖、資料流、轉換前後對照</p><p><b class="n">要注意</b><br>數字逐一對回資料；病人資料不送外部生圖</p></div></div></div><div class="card" style="border-color:#b77800"><div class="top" style="background:#b77800"><b>③ 網頁設計規矩</b><span>gemini-frontend-design</span></div>
+<div class="col3"><div><h4 style="color:#b77800">重點做法</h4><ul><li>內文字級最多 3 種</li><li>避開米白、霓虹套路</li><li>避開首屏對半切</li></ul><div class="sc">自評：比不裝 67%、比第三方 75%</div></div>
+<div style="background:#fff0d0"><h4 style="color:#b77800">使用時機（建議）</h4><p><b class="y">✓ 用</b><br>AI 做的頁面看起來千篇一律時</p><p><b class="n">✗ 不用</b><br>已有公司設計規範（照規範走）</p></div>
+<div class="dv"><h4>💡 推演</h4><p><b>可用在</b><br>投標 POC 的畫面原型</p><p><b class="n">要注意</b><br>醫療畫面以清楚、好操作優先</p></div></div></div><div class="card" style="border-color:#7b3fc4"><div class="top" style="background:#7b3fc4"><b>④ 4K 視差網站</b><span>nano-banana-parallax</span></div>
+<div class="col3"><div><h4 style="color:#7b3fc4">重點做法</h4><ul><li>原生透明圖層</li><li>疊 3 層做出捲動景深</li><li>開瀏覽器檢查文字對比</li></ul><div class="sc">自評：未提供</div></div>
+<div style="background:#f0e6fb"><h4 style="color:#7b3fc4">使用時機（建議）</h4><p><b class="y">✓ 用</b><br>品牌、產品、活動展示頁</p><p><b class="n">✗ 不用</b><br>工作系統、要快速操作的畫面</p></div>
+<div class="dv"><h4>💡 推演</h4><p><b>可用在</b><br>對外提案首頁（院內系統用不到）</p><p><b class="n">要注意</b><br>需付費金鑰、Node 22+，排最後</p></div></div></div>
+<div class="box"><h2>💡 推演：需要時串成一條產線</h2><div class="pl"><span style="background:#1c4fd6">① 查證</span>→<span style="background:#178a5f">② 畫圖</span>→<span style="background:#b77800">③ 排版</span>→<span style="background:#7b3fc4">④ 展示（可省）</span></div>
+<p style="font-size:19px;margin:10px 0 0">每一站都人工檢查：前一站錯，後面只會錯得更漂亮<br>影片畫面的 README 寫 ② 是 ① 的搭配技能，其餘串接是推演</p></div>
+<div class="ft">⚠️ 非 Google 官方支援；勝率都是團隊自己測的<br>先看檔案內容 → 挑 1 個最需要的 → 拿自己的工作試</div></div></html>
