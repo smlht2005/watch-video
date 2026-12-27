@@ -128,6 +128,15 @@ def dispatch(kind, task):
 
 來源：[WhatsApp 負責任使用說明](https://faq.whatsapp.com/361005896189245/)、[WhatsApp 第三方代理條款](https://www.whatsapp.com/legal/third-party-agents-terms)、[Meta Muse 整理](https://penchan.co/en/ai/meta-muse/)、[Cue 發表報導](https://theailandscape.com/news/manus-launches-cue-ai-agents-phone-wallet-computer/)
 
+### WhatsApp 官方條文（2026-12-27 查閱，英文原文）
+
+- [服務條款](https://www.whatsapp.com/legal/terms-of-service)（生效日 2021-01-04）：不允許的通訊包括 "bulk messaging, auto-messaging, auto-dialing, and the like"；違反時 "we may take action with respect to your account, including disabling or suspending your account"。
+- [訊息準則](https://www.whatsapp.com/legal/messaging-guidelines)（更新 2026-09-23）："use unofficial clients, bulk messaging, auto-messaging, auto-dialing, or automation to harm WhatsApp or our users"（原文限定在損害 WhatsApp 或使用者的情形）；處置包括 "Temporarily or permanently suspending an account on our service"。
+- [負責任使用說明](https://faq.whatsapp.com/361005896189245/)："Don't bulk message, auto-message, or auto-dial using WhatsApp."；"WhatsApp uses both machine learning technology and reports from users to detect and ban accounts"。
+- [第三方代理條款](https://www.whatsapp.com/legal/third-party-agents-terms)（更新 2026-08-25）："You may connect up to five (5) 3P Agents at any time"；"The communications you exchange with 3P Agents are not end-to-end encrypted."
+
+整理者說明：上述頁面沒有點名「以腳本操控網頁版」；把它視為自動化發訊與非官方客戶端是整理者判斷。改用 WhatsApp Business Platform（API）是否適合此用途，未查證。
+
 ## 來源
 
 - 原始資料夾：`watch-output/AI/Muse/用-Claude-當腦-Muse-與-Cue-跑腿-省-AI-用量的分工法_2026-12-27_TikTok__7717984593000893703`
