@@ -1,0 +1,137 @@
+{
+  "url": "https://www.facebook.com/share/r/1APszZpU6D/",
+  "platform": "Facebook",
+  "video_id": "1APszZpU6D",
+  "title": "引體向上總結 Part 1：身體對位與掰桿啟動肩胛",
+  "title_raw": "7K views · 978 reactions | Pull Up 总结 Part 1 💪 为什么你明明有力气，却总觉得 Pull Up 拉起来不顺？ 可能是你忽略了这两个基本细节。 ① 身体对位 从侧面观察，耳朵、肩膀、胸廓和骨盆尽量保持协调。 不要为了挺胸而过度往后躺，甚至把肋骨顶出去。 过度后倾可能让你用脊椎代偿，影响肩胛的运动控制。 ② 肩胛启动 做 Scapular Pull Up 时，可以想象把单杠往内折弯。 建立适当的旋转张力，再让肩胛带动身体轻微上升。 注意，不需要真的扭动手腕，也不要强迫手肘往内转。 当你开始完整的 Pull Up，背部和手臂才会一起协调发力。 记住： 身体稳定，不代表肩胛不能移动。 不要只想着拉得高，先学会怎么控制自己的身体。 Part 2 我们继续！ | Sky Loong",
+  "title_override": "引體向上總結 Part 1：身體對位與掰桿啟動肩胛",
+  "original_title": "",
+  "category": "養生健身/重訓",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "Sky Loong",
+  "duration": "01:17 (76.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "known_asr_errors": [
+    {
+      "time": "00:31",
+      "heard": "泡沫走",
+      "expected": "泡沫軸（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:34",
+      "heard": "肩肌腳骨",
+      "expected": "肩胛骨（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:41",
+      "heard": "背後肌",
+      "expected": "背闊肌（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:48",
+      "heard": "就會長這個樣子了",
+      "expected": "就會長成這個樣子了（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:07",
+      "heard": "我這裡放著",
+      "expected": "我這裡放置（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "引體向上",
+    "身體對位",
+    "沉肩",
+    "掰桿",
+    "肩胛啟動",
+    "背闊肌",
+    "肩關節",
+    "握法",
+    "重訓",
+    "常見錯誤"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "kind": "intro",
+      "title": "卡關時先看兩個基本細節",
+      "note": "引體向上卡在某個階段時，講者建議先檢查身體排列和掰桿的感覺。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "00:08",
+      "title": "懸垂時身體排成一直線",
+      "note": "耳垂、肩峰、核心到骨盆成一直線；不要往後仰。",
+      "cues": {
+        "起始姿勢": "雙手握單槓懸垂",
+        "動作要領": "耳垂、肩峰、核心、骨盆排成一直線",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "往後仰會卡肩膀、受傷機率高（講者主張，未查證）",
+        "目標部位": "肩、核心（整理者歸納）"
+      },
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "00:28",
+      "title": "掰桿啟動肩胛",
+      "note": "想像鐵桿像軟的泡沫軸可以掰彎，手肘跟著旋轉，再開始拉。",
+      "cues": {
+        "起始姿勢": "握桿懸垂（影片示範用跪姿輔助器材）",
+        "動作要領": "想像把桿子掰彎，手肘自然旋轉",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "不掰桿容易變成上斜方肌和肩關節在拉（講者主張，未查證）；貼文提醒不要真的扭手腕或強迫手肘內轉",
+        "目標部位": "背闊肌、二頭肌、大小圓肌（講者主張，未查證）"
+      },
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "00:56",
+      "title": "沉肩掰桿後拉起",
+      "note": "寬握、窄握、對握都一樣；拉的時候看手肘有沒有旋轉。",
+      "cues": {
+        "起始姿勢": "寬握、窄握或對握",
+        "動作要領": "先沉肩、掰桿，再向上拉",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "錄影檢查手肘有沒有旋轉（講者主張，未查證）",
+        "目標部位": "背部、手臂（整理者歸納）"
+      },
+      "frame": "slide_04.jpg"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "動作",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-27",
+    "fixes": 9,
+    "note": "依畫面燒入字幕核對"
+  }
+}
