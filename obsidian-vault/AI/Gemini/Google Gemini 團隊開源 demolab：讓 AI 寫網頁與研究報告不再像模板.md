@@ -7,7 +7,7 @@ video_id: "1Gz1aXJQLB"
 uploader: "10xboost AndyLin"
 category: "AI/Gemini"
 date: "2026-12-27"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/Gemini/Google-Gemini-團隊開源-demolab-讓-AI-寫網頁與研究報告_2026-12-27_Facebook__1Gz1aXJQLB"
 generated_by: watch-archive
 aliases:
@@ -25,6 +25,9 @@ tags:
   - "Claude-Code"
   - "開源專案"
   - "Nano-Banana"
+related:
+  - "[[Gemini_把反覆交代 AI 的工作步驟寫成技能檔，不必每次重貼長提示詞]]"
+  - "[[Gemini_看「盲測勝率」要先問是誰測的：內部評估不等於獨立驗證]]"
 ---
 
 # Google Gemini 團隊開源 demolab：讓 AI 寫網頁與研究報告不再像模板
@@ -115,6 +118,11 @@ Google把Gemini團隊做示範用的四套技能開源了，還能裝進Claude C
 
 常用Claude Code或Codex做網頁和研究報告的人，裝這包很划算，若只用AI聊天問答，這些給代理讀的技能檔暫時用不到，這四個技能你最想先裝哪一個？留言告訴我，專案連結在說明欄，想學更多，我的所有AI教學都公開放在十倍學院，可以見描述欄位。
 
+
+## 知識點
+
+- [[Gemini_把反覆交代 AI 的工作步驟寫成技能檔，不必每次重貼長提示詞]]
+- [[Gemini_看「盲測勝率」要先問是誰測的：內部評估不等於獨立驗證]]
 
 ## 補充資料
 
