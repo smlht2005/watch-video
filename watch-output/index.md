@@ -81,11 +81,12 @@
 | 2026-11-21 | X | Hux - 今晚別刷Netflix了。  去看這個SpaceX AI工程師1小時的課程。  這是我見過最清晰、端到端講透GrokBot到底該怎麼真正用... | 56:09 (3368.9s) | captions (en, manual, original) | [開啟](./AI/GrokBot/Hux---今晚別刷Netflix了-去看這個SpaceX-AI工程師1小時的課_2026-11-21_X__2120782676676542488/) |
 | 2026-11-20 | X | 永動之初 - 這個講的太好了 一個不會寫程式碼的女生，憑什麼當上馬斯克AI團隊負責人？ | 03:58 (238.1s) | captions (zh, manual, original) | [開啟](./AI/GrokBot/永動之初---這個講的太好了-一個不會寫程式碼的女生-憑什麼當上馬斯克AI團隊負_2026-11-20_X__2123611684690641296/) |
 
-## AI／Gemini（1）
+## AI／Gemini（2）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
 | 2026-12-27 | Facebook | Google Gemini 團隊開源 demolab：讓 AI 寫網頁與研究報告不再像模板 | 02:29 (149.5s) | whisper (groq) | [開啟](./AI/Gemini/Google-Gemini-團隊開源-demolab-讓-AI-寫網頁與研究報告_2026-12-27_Facebook__1Gz1aXJQLB/) |
+| 2026-12-27 | TikTok | Gemini Antigravity 完整部署教學：讓 Gemini 不只是聊天框 | 10:44 (644.0s) | whisper (groq) | [開啟](./AI/Gemini/Gemini-Antigravity-完整部署教學-讓-Gemini-不只是聊天_2026-12-27_TikTok__7723419647034281236/) |
 
 ## AI／外掛（1）
 
