@@ -1,0 +1,231 @@
+{
+  "url": "https://vm.tiktok.com/ZStNvTW2F/",
+  "platform": "TikTok",
+  "video_id": "7723419647034281236",
+  "title": "Gemini Antigravity 完整部署教學：讓 Gemini 不只是聊天框",
+  "title_raw": "谷歌 Gemini 到底有多強？Gemini Anti-Gravity 完整部署教學 谷歌的 Gemini，明明已經強到了這個地步，可很多...",
+  "title_override": "Gemini Antigravity 完整部署教學：讓 Gemini 不只是聊天框",
+  "original_title": "",
+  "category": "AI/Gemini",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "linghulab",
+  "duration": "10:44 (644.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-27",
+  "last_updated": "2026-12-27",
+  "known_asr_errors": [
+    {
+      "time": "00:34",
+      "heard": "極先鋒",
+      "expected": "急先鋒（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:37",
+      "heard": "極路人馬",
+      "expected": "幾路人馬（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:29",
+      "heard": "和上電腦",
+      "expected": "合上電腦（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:42",
+      "heard": "賬號",
+      "expected": "帳號（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:53",
+      "heard": "Cloud",
+      "expected": "Claude（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:00",
+      "heard": "一步步跳",
+      "expected": "一步不跳（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "03:45",
+      "heard": "先審後作",
+      "expected": "先審後做（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "03:53",
+      "heard": "江神",
+      "expected": "韁繩（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "04:40",
+      "heard": "語氣向朋友",
+      "expected": "語氣像朋友（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "05:16",
+      "heard": "酒家工作室",
+      "expected": "九家工作室（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:02",
+      "heard": "神奇出場",
+      "expected": "神器出場（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:38",
+      "heard": "為何對",
+      "expected": "未核對（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "07:06",
+      "heard": "就像你再給",
+      "expected": "就像你在給（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "07:37",
+      "heard": "雲端幹",
+      "expected": "雲端（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "08:31",
+      "heard": "四分多中",
+      "expected": "四分多鐘（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "09:19",
+      "heard": "逃一課",
+      "expected": "陶藝課（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "09:33",
+      "heard": "賬號",
+      "expected": "帳號（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "09:41",
+      "heard": "賬戶",
+      "expected": "帳戶（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "10:03",
+      "heard": "說的一遍",
+      "expected": "說了一遍（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "Gemini",
+    "Antigravity",
+    "AI 代理",
+    "swarm",
+    "多代理分工",
+    "瀏覽器代理",
+    "Remote Agents",
+    "權限審核",
+    "Knowledge Work",
+    "工具教學"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "Gemini 不只是聊天框",
+      "note": "講者認為 Gemini 是一整套生態：Live、Nano Banana 3、多個推理模型；看重看得懂、跑得快、熬得住三件事。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "01:04",
+      "title": "Antigravity：Gemini 版的 Codex",
+      "note": "一句話交代，分出多個代理查資料、寫文案、做網頁；免費帳號可上手。預告分身術、千里眼、風箏線三件神器。",
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "03:04",
+      "title": "安裝與設定",
+      "note": "官網下載、Google 帳號登入；不寫程式選 Knowledge Work；建專案並指定資料夾；權限用 Request Review。",
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "03:57",
+      "title": "分身術：用 /swarm 分工",
+      "note": "以陶藝體驗課為例，一段白話交代三件事；五個分身含一個專門挑刺的，約三分鐘交出價格調研、課程介紹與報名網頁（講者示範）。",
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "05:34",
+      "title": "什麼時候才放分身",
+      "note": "分身越多額度燒得越快；一封郵件、一段翻譯用普通對話，能拆成幾塊、互相不用等的活才值得。",
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "05:46",
+      "title": "千里眼：自己開瀏覽器核對",
+      "note": "逐一點開 14 個價格網址：11 個一致、其餘部分一致或未核對；報名頁找出六個毛病並改好；陌生網站、登入、付款會停下。",
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "06:58",
+      "title": "用批註改稿",
+      "note": "在文稿上選句子加評論，例如「太像廣告，換成人話」，讓代理照批註修改。",
+      "frame": "slide_07.jpg"
+    },
+    {
+      "start": "07:11",
+      "title": "風箏線：手機派活與拍板",
+      "note": "手機版分 Remote Agents（雲端、電腦可關）和 Remote Control（在自己電腦做、手機遙控）；遠端代理預設全放行，新手改先審後做。",
+      "frame": "slide_08.jpg"
+    },
+    {
+      "start": "08:48",
+      "title": "反重力指揮官 Skill",
+      "note": "講者把流程寫成 Skill：先問成果、資料、期限，再畫作戰圖，分工、驗收、雲端或本機、哪幾步要點頭。",
+      "frame": "slide_09.jpg"
+    },
+    {
+      "start": "09:32",
+      "title": "三個提醒",
+      "note": "免費額度每週更新；機密與客戶資料別放；花錢、發出去、刪東西永遠自己點。",
+      "frame": "slide_10.jpg"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-27",
+    "fixes": 19,
+    "note": "依畫面燒入字幕核對；「千里」「一個一個」等提示為誤判"
+  }
+}
