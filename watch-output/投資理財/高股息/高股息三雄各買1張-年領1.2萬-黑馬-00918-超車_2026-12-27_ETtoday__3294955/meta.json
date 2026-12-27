@@ -1,0 +1,57 @@
+{
+  "detail": "balanced",
+  "transcript_source": "ETtoday 文章全文（公開介面擷取，非語音轉錄）",
+  "detected_language": "zh",
+  "language_source": "script-ratio",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "keywords": [
+    "高股息ETF",
+    "0056",
+    "00878",
+    "00919",
+    "00918",
+    "月月配",
+    "填息",
+    "配息",
+    "殖利率",
+    "資本利得"
+  ],
+  "known_asr_errors": [],
+  "title_override": "",
+  "first_archived": "2026-12-27",
+  "url": "https://finance.ettoday.net/news/3294955",
+  "share_url": "https://share.google/zkWKEkXgrx9hj7VTt",
+  "platform": "ETtoday",
+  "video_id": "3294955",
+  "category": "投資理財/高股息",
+  "media_type": "article",
+  "uploader": "鏡週刊（ETtoday 轉載）",
+  "duration": "2 章（完整）",
+  "last_updated": "2026-12-27",
+  "source_hash": "54e152332e33a2b5",
+  "post_date": "2026-12-26",
+  "title": "高股息三雄各買1張「年領1.2萬」，黑馬 00918 超車",
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "三雄組月月配：各 1 張實領 11,696 元",
+      "note": "用 0056、00878、00919 除息月份錯開組成月月配；2026 年初各持 1 張，依發放日入帳合計 11,696 元（講者主張）。",
+      "keywords": []
+    },
+    {
+      "start": "00:04",
+      "frame": "slide_02.jpg",
+      "title": "黑馬 00918 與填息比較",
+      "note": "00918 全年配息 5.18 元、年增 108.45%，但第 3 次除息（9/18）到 12/23 尚未填息；提醒不要只追單季高殖利率。",
+      "keywords": []
+    }
+  ],
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-27",
+    "fixes": 0,
+    "note": "原文擷取，已逐行核對"
+  }
+}
