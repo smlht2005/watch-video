@@ -1,0 +1,17 @@
+- Gemini demolab
+  - 解決的痛點
+    - 網頁像模板
+    - 報告只有文字
+  - 研究與畫圖
+    - deep-research
+    - research-visuals
+  - 前端與視差
+    - frontend-design
+    - banana-parallax
+  - 安裝
+    - 支援多種代理
+    - 可單獨挑技能
+  - 限制
+    - 非官方支援
+    - 勝率僅內部評估
+    - 生圖要付費金鑰
