@@ -7,7 +7,7 @@ video_id: "7717984593000893703"
 uploader: "good_job_ai"
 category: "AI/Muse"
 date: "2026-12-27"
-status: unreviewed
+status: reviewed
 origin_folder: "watch-output/AI/Muse/用-Claude-當腦-Muse-與-Cue-跑腿-省-AI-用量的分工法_2026-12-27_TikTok__7717984593000893703"
 generated_by: watch-archive
 aliases:
@@ -25,6 +25,10 @@ tags:
   - "影片生成"
   - "自動化"
   - "AI-代理"
+related:
+  - "[[Muse_固定的分派規則寫成程式，不要靠提示詞叫 AI 記住]]"
+  - "[[Muse_一個主代理負責對話與判斷，把耗量大的查找工作派給其他代理]]"
+  - "[[Muse_用自動化程式操控 WhatsApp 派工，有帳號被停權的風險]]"
 ---
 
 # 用 Claude 當腦、Muse 與 Cue 跑腿：省 AI 用量的分工法
@@ -91,6 +95,12 @@ Claude當腦，Muse跟Cue當跑腿，Cue是Manus出的個人助理，你就把�
 
 只要注意好哪類事交給誰，寫成小程式讓Claude照表派，不要靠規則去記，因為AI超容易忘記或忽略規則，寫成小程式，現在就把免費額度用起來。
 
+
+## 知識點
+
+- [[Muse_固定的分派規則寫成程式，不要靠提示詞叫 AI 記住]]
+- [[Muse_一個主代理負責對話與判斷，把耗量大的查找工作派給其他代理]]
+- [[Muse_用自動化程式操控 WhatsApp 派工，有帳號被停權的風險]]
 
 ## 補充資料
 
