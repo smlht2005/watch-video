@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="zh-Hant"><meta charset="utf-8"><style>
+body{margin:0;width:900px;font-family:"Noto Sans CJK TC","Microsoft JhengHei",sans-serif;background:#f4f6fb;color:#14213d}
+.hd{background:#14213d;color:#fff;padding:20px;text-align:center}.hd h1{margin:0;font-size:36px}.hd p{margin:6px 0 0;font-size:19px;color:#ffd166}
+.w{padding:16px 20px}h2{font-size:26px;margin:12px 0 10px;text-align:center}
+.ly{display:flex;border:3px solid;border-radius:14px;overflow:hidden}.lb{width:150px;color:#fff;display:flex;flex-direction:column;justify-content:center;align-items:center;font-size:23px;font-weight:700;padding:8px;text-align:center}.lb em{font-style:normal;font-size:17px;opacity:.8}
+.bs{flex:1;display:flex;gap:8px;padding:10px}.bx{flex:1;background:#fff;border:2px solid;border-radius:10px;padding:10px;text-align:center}.bx b{display:block;font-size:21px}.bx span{display:block;font-size:17px;color:#444;line-height:1.4}
+.ar{text-align:center;font-size:19px;font-weight:700;color:#666;padding:6px 0}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:20px}td,th{border:2px solid #c6cfe0;padding:9px 12px;text-align:center}th{background:#14213d;color:#fff}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}.v{border-radius:14px;border:3px solid;padding:12px;font-size:20px;line-height:1.6}.v b{font-size:23px;display:block}
+.red{margin-top:14px;background:#fdecea;border:3px solid #c0341f;border-radius:14px;padding:12px;text-align:center;font-size:21px;font-weight:700;line-height:1.6}
+.ft{margin-top:12px;background:#fff6dc;border:3px dashed #c98a00;border-radius:14px;padding:12px;font-size:19px;text-align:center;font-weight:700}
+</style><div class="hd"><h1>省 AI 用量的分工法</h1><p>Claude 當腦，Muse 與 Cue 跑腿（影片主張，分層為整理者歸納）</p></div><div class="w">
+<h2>四層架構：指令往下、結果往上</h2>
+<div class="ly" style="border-color:#14213d;background:#e9ecf5"><div class="lb" style="background:#14213d"><em>L4</em>你</div><div class="bs"><div class="bx"><b>只跟 Claude 講話</b><span>不用學新介面</span></div></div></div>
+<div class="ar">▼ 交代工作　　▲ 回報成果</div>
+<div class="ly" style="border-color:#c0341f;background:#fdecea"><div class="lb" style="background:#c0341f"><em>L3</em>腦</div><div class="bs"><div class="bx"><b>Claude</b><span>判斷、派工、收結論接著做</span></div><div class="bx"><b>分派表（小程式）</b><span>哪類事交給誰，不靠記憶</span></div></div></div>
+<div class="ar">▼ 派工　　▲ 結論</div>
+<div class="ly" style="border-color:#c98a00;background:#fff6dc"><div class="lb" style="background:#b77800"><em>L2</em>通道</div><div class="bs"><div class="bx"><b>網頁版 WhatsApp</b><span>⚠️ 自動發訊息違反官方條款</span></div></div></div>
+<div class="ar">▼ 訊息　　▲ 回覆</div>
+<div class="ly" style="border-color:#1c4fd6;background:#e3edff"><div class="lb" style="background:#1c4fd6"><em>L1</em>跑腿</div><div class="bs"><div class="bx"><b>Muse</b><span>Meta 的個人代理</span></div><div class="bx"><b>Cue</b><span>Manus 的個人代理</span></div></div></div>
+<h2>畫面上的分派表</h2>
+<table><tr><th>工作</th><th>交給</th></tr><tr><td>短影片素材</td><td>Muse</td></tr><tr><td>比價</td><td>Muse</td></tr><tr><td>查網路資料</td><td>Cue</td></tr><tr><td>找餐廳</td><td>Cue</td></tr><tr><td>排行程</td><td>Cue</td></tr></table>
+<h2>使用時機（整理者建議）</h2>
+<div class="vs"><div class="v" style="background:#e3f4ec;border-color:#178a5f"><b>✓ 適合交出去</b>公開資料查找、比價<br>行銷或練習用短影片<br>錯了可以重做的事</div><div class="v" style="background:#fdecea;border-color:#c0341f"><b>✗ 不要交出去</b>病人、客戶、公司資料<br>要付款或代你發送<br>結論會直接用於決策、沒人核對</div></div>
+<div class="red">⚠️ 用主要門號接自動化可能被停權<br>第三方代理收得到你送的內容</div>
+<div class="ft">💡 推演：同樣的架構也能用正式 API 取代 WhatsApp，較穩、較合規<br>（各服務是否提供 API 未查證）；免費補貼會結束，成本要重算</div></div></html>
