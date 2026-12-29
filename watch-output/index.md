@@ -21,10 +21,11 @@
 | 2026-10-11 | X | AYi - Scale 創始人，現在在 Meta 帶超級智慧實驗室的 Alexandr Wang，說了句很顛覆的話，他說現在是人類歷史上建十億美元公司... | 02:40 (160.2s) | captions (en, manual, unknown) | [開啟](./AI/AYi---Scale-創始人-現在在-Meta-帶超級智慧實驗室的-Alexa_2026-10-11_X__2109141804620619953/) |
 | 2026-10-11 | Facebook | AI逐字稿怎麼驗收不偷工_2小時免費體驗課 | 01:26 (86.4s) | whisper (groq) | [開啟](./AI/AI逐字稿怎麼驗收不偷工_2小時免費體驗課_2026-10-11_Facebook__1Er8dLDmTU/) |
 
-## AI／claude-code（12）
+## AI／claude-code（13）
 
 | 日期 | 平台 | 標題 | 長度 | 轉錄來源 | 資料夾 |
 |---|---|---|---|---|---|
+| 2026-12-29 | TikTok | Claude Code 創始人最新用法：十二招與五步搭起 AI 工作體系 | 18:29 (1108.5s) | whisper (groq) | [開啟](./AI/claude-code/Claude-Code-創始人最新用法-十二招與五步搭起-AI-工作體系_2026-12-29_TikTok__7722752062055828757/) |
 | 2026-12-22 | Facebook | Claude Code 做高質感官網的 4 個免費步驟 | 01:19 (78.6s) | whisper (groq) | [開啟](./AI/claude-code/Claude-Code-做高質感官網的-4-個免費步驟_2026-12-22_Facebook__1Cn1QuKZsN/) |
 | 2026-12-19 | Facebook | Archify：Claude Skill 三分鐘自動畫出系統架構圖 | 00:39 (38.6s) | whisper (groq) | [開啟](./AI/claude-code/Archify-Claude-Skill-三分鐘自動畫出系統架構圖_2026-12-19_Facebook__1A1r2fY8VR/) |
 | 2026-12-18 | Facebook | 貼一個網址，AI 就把整個網站重新做出來：ai-website-cloner-template | 01:17 (77.0s) | whisper (groq) | [開啟](./AI/claude-code/貼一個網址-AI-就把整個網站重新做出來-ai-website-cloner-t_2026-12-18_Facebook__1LGkxZJ2Re/) |
