@@ -1,0 +1,375 @@
+{
+  "url": "https://vm.tiktok.com/ZStre5yUJ/",
+  "platform": "TikTok",
+  "video_id": "7722752062055828757",
+  "title": "Claude Code 創始人最新用法：十二招與五步搭起 AI 工作體系",
+  "title_raw": "Claude Code 創始人最新用法！最強十二招完整教學，整套 AI 工作體系一次交付 在今天所有的 AI 智能體工具裡，真正能替一個人...",
+  "title_override": "Claude Code 創始人最新用法：十二招與五步搭起 AI 工作體系",
+  "original_title": "",
+  "category": "AI/claude-code",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "Claude、Claude Code、CLAUDE.md、Opus 5.5、Sub Agent、額度、prompt cache、sub-agent、compact、managed settings、Fable 5.1"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "claude-code"
+  ],
+  "glossary_applied": {
+    "CLAUDE Code": 1,
+    "Cloud Code": 1,
+    "CLAUDE可以": 1
+  },
+  "source_hashtags": [],
+  "uploader": "linghulab",
+  "duration": "18:29 (1108.5s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-29",
+  "last_updated": "2026-12-29",
+  "known_asr_errors": [
+    {
+      "time": "00:00",
+      "heard": "智慧體",
+      "expected": "智能體（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:07",
+      "heard": "Boris Cherney",
+      "expected": "Boris Cherny（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:29",
+      "heard": "造出他，每天帶著團隊用他來迭代他自己",
+      "expected": "造出它，每天帶著團隊用它來迭代它自己（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "03:46",
+      "heard": "一對子",
+      "expected": "一隊子（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "04:50",
+      "heard": "開啟Code桌面板",
+      "expected": "打開Claude桌面版（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "05:21",
+      "heard": "放冰泉",
+      "expected": "放兵權（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "05:38",
+      "heard": "正式沒幹",
+      "expected": "正事沒幹（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:01",
+      "heard": "先省一眼",
+      "expected": "先審一眼（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:15",
+      "heard": "及少",
+      "expected": "極少（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:23",
+      "heard": "全線指令",
+      "expected": "權限指令（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:54",
+      "heard": "資料自己去",
+      "expected": "數據自己去（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "07:05",
+      "heard": "插出了",
+      "expected": "差出了（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "07:23",
+      "heard": "看到我們自己的藝人公司",
+      "expected": "放到我們自己的一人公司（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "08:30",
+      "heard": "藝人公司",
+      "expected": "一人公司（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "10:56",
+      "heard": "三把交易全做了",
+      "expected": "三把交椅全坐了（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "12:15",
+      "heard": "。CLAUDE-SKILLS",
+      "expected": ".claude/skills（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "12:26",
+      "heard": "大木的耳套小木路",
+      "expected": "大目錄套小目錄（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "12:49",
+      "heard": "並前",
+      "expected": "合併前（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "13:13",
+      "heard": "絕地三十",
+      "expected": "掘地三尺（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "13:38",
+      "heard": "跑近半秒",
+      "expected": "跑進半秒（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "13:42",
+      "heard": "在地給它",
+      "expected": "再遞給它（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "14:01",
+      "heard": "刀平重度",
+      "expected": "高頻重度（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "14:56",
+      "heard": "首頁人",
+      "expected": "守夜人（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "15:15",
+      "heard": "藝人公司",
+      "expected": "一人公司（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "15:25",
+      "heard": "代辦",
+      "expected": "待辦（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "16:43",
+      "heard": "交加底",
+      "expected": "交家底（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "16:57",
+      "heard": "白板即彙報向你交賬",
+      "expected": "白板式彙報向你交賬（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "17:07",
+      "heard": "Clock Code",
+      "expected": "Claude Code（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "17:39",
+      "heard": "AI Scale",
+      "expected": "AI Skill（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "03:54",
+      "heard": "結尾",
+      "expected": "解圍（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "04:31",
+      "heard": "有關的火",
+      "expected": "有關的活（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "06:48",
+      "heard": "寄進文件",
+      "expected": "記進文件（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "08:59",
+      "heard": "（漏轉）",
+      "expected": "只反問自己一句話…第一樣是你的日常工具（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "15:05",
+      "heard": "首頁人",
+      "expected": "守夜人（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "16:39",
+      "heard": "指定",
+      "expected": "只定（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "17:04",
+      "heard": "藝人公司",
+      "expected": "一人公司（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "17:59",
+      "heard": "他問",
+      "expected": "它問（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "Claude Code",
+    "Boris Cherny",
+    "Projects",
+    "雲端工作階段",
+    "Auto Mode",
+    "verify 技能",
+    "code review",
+    "Routines",
+    "原則文件",
+    "目標式指令"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場：從盯著 AI 到 AI 自己上班",
+      "note": "講者說 Claude Code 創造者 Boris Cherny 公開 12 條最新用法，只有一條和一年前一樣管用。",
+      "frame": "slide_01.jpg"
+    },
+    {
+      "start": "02:07",
+      "title": "一句話與五件事",
+      "note": "今年是 AI 自己上班、人定方向。12 條收成：換陣地、放兵權、交家底、設關卡、排班表（分類為影片整理）。",
+      "frame": "slide_02.jpg"
+    },
+    {
+      "start": "02:58",
+      "title": "換陣地①：工作收進專案工作區",
+      "note": "95% 的工作放進 Projects，Claude 自己調度子代理，需要拍板才找人；其餘 5% 在 Slack 交代。",
+      "frame": "slide_03.jpg"
+    },
+    {
+      "start": "04:12",
+      "title": "換陣地②：搬上雲端",
+      "note": "合上電腦仍能連續執行；只有綁本機的雜事留在本地。畫面示範在桌面版 Code 分頁交代一整件事。",
+      "frame": "slide_04.jpg"
+    },
+    {
+      "start": "05:21",
+      "title": "放兵權①：自動放行模式",
+      "note": "第二個 Claude 在動作執行前審查（講者主張；官方文件寫明不保證安全）。可用 /permissions 調整規則。",
+      "frame": "slide_05.jpg"
+    },
+    {
+      "start": "06:31",
+      "title": "放兵權②：只定義終局結果",
+      "note": "不寫死每一步，直接講要的結果、去哪找資料、多久重做一次。",
+      "frame": "slide_06.jpg"
+    },
+    {
+      "start": "07:41",
+      "title": "放兵權③：目標放大一號",
+      "note": "從修一個錯改成修到全部通過並持續盯著；做不到的事過一兩個月再試。",
+      "frame": "slide_07.jpg"
+    },
+    {
+      "start": "08:42",
+      "title": "交家底①：接通日常工具",
+      "note": "結果不好多半是脈絡不夠；把自己每天看的工具與資料接給 Claude。",
+      "frame": "slide_08.jpg"
+    },
+    {
+      "start": "09:36",
+      "title": "交家底②：三份原則文件",
+      "note": "產品原則、設計原則、安全底線寫成檔案；可讓 Claude 一次問一題反向訪談生成。",
+      "frame": "slide_09.jpg"
+    },
+    {
+      "start": "11:00",
+      "title": "設關卡①：讓它自己驗收",
+      "note": "給能實際執行和檢查的方法，並把合格標準寫成 verify 技能。這條是影片說唯一沒變的。",
+      "frame": "slide_10.jpg"
+    },
+    {
+      "start": "12:35",
+      "title": "設關卡②：另一個 Claude 審查",
+      "note": "由獨立的 Claude 挑錯，例如 /code-review 並指定力度。",
+      "frame": "slide_11.jpg"
+    },
+    {
+      "start": "13:15",
+      "title": "設關卡③：給數字目標",
+      "note": "給明確數字和能自己量的方法，例如頁面 0.5 秒內開啟，讓它迭代到達標。",
+      "frame": "slide_12.jpg"
+    },
+    {
+      "start": "13:56",
+      "title": "排班表①：雲端例行任務",
+      "note": "用自然語言講清時間和任務；清舊碼、修不穩定測試、更新文件這類常被拖的事排進去。",
+      "frame": "slide_13.jpg"
+    },
+    {
+      "start": "15:38",
+      "title": "排班表②：用視覺化向你彙報",
+      "note": "要它生成講解影片或互動架構圖，再追問取捨與代價。",
+      "frame": "slide_14.jpg"
+    },
+    {
+      "start": "16:29",
+      "title": "總結與今晚的最小動作",
+      "note": "把昨天只敢交的小事目標放大 10 倍重新派出去（講者建議）。",
+      "frame": "slide_15.jpg"
+    }
+  ],
+  "video_type": "",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-29",
+    "fixes": 49,
+    "note": "依畫面燒入字幕核對；品管後補漏"
+  }
+}
