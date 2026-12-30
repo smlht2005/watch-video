@@ -1,0 +1,113 @@
+{
+  "url": "https://vt.tiktok.com/YSJYrjHsKj/",
+  "platform": "TikTok",
+  "video_id": "7724740663765372190",
+  "title": "溝通的兩個核心：關注感受、面向未來",
+  "title_raw": "听完受益匪浅",
+  "title_override": "溝通的兩個核心：關注感受、面向未來",
+  "original_title": "",
+  "category": "溝通技巧",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "limuzsfmqus",
+  "duration": "04:57 (297.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "known_asr_errors": [
+    {
+      "time": "00:00",
+      "heard": "00:01–00:29 漏轉約 29 秒",
+      "expected": "依畫面字幕與單段重送轉錄重寫 00:07–00:38",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:57",
+      "heard": "請問應該為什麼",
+      "expected": "請問應該問什麼（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:07",
+      "heard": "應該為什麼；漏「對」",
+      "expected": "應該問什麼；對（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:13",
+      "heard": "九年義遊教育",
+      "expected": "九年義務教育（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:21",
+      "heard": "如今天是個學生",
+      "expected": "如果你今天是個學生（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "問「為什麼」，大腦回到過去",
+      "note": "講者從「桌子為什麼這麼亂」「老黃為什麼不能按進度完成」問起。這類問題一問，對方想到的是過去：預算沒到、支援的人沒來。",
+      "keywords": [],
+      "kind": "intro"
+    },
+    {
+      "start": "00:53",
+      "frame": "slide_02.jpg",
+      "title": "改問做什麼，大家面向未來",
+      "note": "講者建議不要問「為什麼亂」，改問做什麼：「我們怎麼分工、桌子可以更整齊」，或「事已至此，接下來做點什麼才能趕上進度」。問完後大家想的是下一步，離目標越來越近。",
+      "keywords": []
+    },
+    {
+      "start": "02:07",
+      "frame": "slide_03.jpg",
+      "title": "學生思維與工作思維",
+      "note": "講者認為受九年義務教育影響，人很愛問 why。學生問為什麼是為了知其然也知其所以然；工作後要面向目標，而不是永遠追究問題。",
+      "keywords": []
+    },
+    {
+      "start": "02:50",
+      "frame": "slide_04.jpg",
+      "title": "兩個核心：關注感受、面向未來",
+      "note": "講者說很多溝通內容背後是這兩個核心。以孩子考 38 分為例：生氣要「表達出來」而不是「做出來」，接著說「但是媽媽更想跟你聊一聊」，一起想下個月考 70 分要做什麼。",
+      "keywords": []
+    },
+    {
+      "start": "04:07",
+      "frame": "slide_05.jpg",
+      "title": "用「我們」收尾與 16 字",
+      "note": "老黃的例子改成「我們還能做點什麼改善進度」，說「我們」最後仍是對方做，但照顧了彼此關係。講者總結：沒有問題、只有機會；沒有過去、只有未來。",
+      "keywords": [],
+      "kind": "outro"
+    }
+  ],
+  "video_type": "lecture",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-30",
+    "fixes": 6,
+    "note": ""
+  }
+}
