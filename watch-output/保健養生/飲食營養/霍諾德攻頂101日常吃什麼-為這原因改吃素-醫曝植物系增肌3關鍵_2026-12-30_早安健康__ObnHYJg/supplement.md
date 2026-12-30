@@ -12,3 +12,8 @@
 - 文末：（首圖取自：netflixsports）
 - 文末參考資料：Alex Honnold summits Taipei 101 skyscraper in free solo climb | CNN／霍諾德飲食習慣公開 來台最愛鼎泰豐蔬食小籠包／Here's what 'Free Solo' climber Alex Honnold eats in a day／許書華醫師 陪妳寫日記（Facebook）
 - 原文有分享追蹤參數（fbclid、utm），存檔網址已移除。
+
+## 參考份量與提醒（整理者補充，非文章內容）
+- 蛋白質：成人每公斤體重 1.1 公克／天，70 歲以上 1.2；孕哺與兒少另有標準。
+- B12：成人 2.4 微克／天；幾乎全素者請醫師或營養師評估。
+- 要增肌還需要肌力訓練；黃豆過敏者換其他來源；有腎臟病者不要自行加量。
