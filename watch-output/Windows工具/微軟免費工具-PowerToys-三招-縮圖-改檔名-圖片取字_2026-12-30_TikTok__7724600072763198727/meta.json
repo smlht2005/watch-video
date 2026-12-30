@@ -1,0 +1,111 @@
+{
+  "url": "https://vt.tiktok.com/YSJYu5Sbdr/",
+  "platform": "TikTok",
+  "video_id": "7724600072763198727",
+  "title": "微軟免費工具 PowerToys 三招：縮圖、改檔名、圖片取字",
+  "title_raw": "14 萬顆星的免費工具，微軟自己做的，但 Windows 裡面沒有，要自己裝。 12 張照片 1.3 秒縮完、檔名一次改好、圖片裡的字直接...",
+  "title_override": "微軟免費工具 PowerToys 三招：縮圖、改檔名、圖片取字",
+  "original_title": "",
+  "category": "Windows工具",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "popoo.master_",
+  "duration": "00:56 (56.0s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "known_asr_errors": [
+    {
+      "time": "00:00",
+      "heard": "14萬顆新的",
+      "expected": "14萬顆星的（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:08",
+      "heard": "可是他沒有放",
+      "expected": "可是它沒有放（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:13",
+      "heard": "他不是一個工具",
+      "expected": "它不是一個工具（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:27",
+      "heard": "記性就不會卡住",
+      "expected": "寄信就不會卡住（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [
+    "PowerToys",
+    "批次縮圖",
+    "批次改檔名",
+    "圖片取字"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "frame_0012.jpg",
+      "title": "PowerToys：要自己裝的一整包小工具",
+      "note": "微軟自己做的免費工具包，Windows 沒有內建，所以很多人不知道。作者先講三個最好用的。",
+      "keywords": [
+        "PowerToys"
+      ]
+    },
+    {
+      "start": "00:18",
+      "frame": "frame_0019.jpg",
+      "title": "第一招：一次縮小很多照片",
+      "note": "作者示範選 12 張一起縮，1.3 秒完成，從 10 MB 變成 1.5 MB，寄信就不會卡住（作者示範數字，未查證）。",
+      "keywords": [
+        "縮圖"
+      ]
+    },
+    {
+      "start": "00:28",
+      "frame": "frame_0028.jpg",
+      "title": "第二招：一次改很多檔名",
+      "note": "把相機編號的照片全選，打上想換的字；改之前可以先看改完的樣子。",
+      "keywords": [
+        "改檔名"
+      ]
+    },
+    {
+      "start": "00:40",
+      "frame": "frame_0037.jpg",
+      "title": "第三招：把圖片裡的字複製出來",
+      "note": "按 Win＋Shift＋T 框住文字就複製好了；要先到設定打開 Text Extractor。",
+      "keywords": [
+        "取字"
+      ]
+    }
+  ],
+  "video_type": "tutorial",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-30",
+    "fixes": 4,
+    "note": ""
+  }
+}

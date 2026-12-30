@@ -1,0 +1,132 @@
+[
+  {
+    "file": "frame_0001.jpg",
+    "t": "00:00",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0003.jpg",
+    "t": "00:03",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0004.jpg",
+    "t": "00:04",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0005.jpg",
+    "t": "00:06",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0006.jpg",
+    "t": "00:07",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0007.jpg",
+    "t": "00:08",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0008.jpg",
+    "t": "00:10",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0009.jpg",
+    "t": "00:11",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0011.jpg",
+    "t": "00:14",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0012.jpg",
+    "t": "00:15",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0013.jpg",
+    "t": "00:17",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0014.jpg",
+    "t": "00:18",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0015.jpg",
+    "t": "00:20",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0017.jpg",
+    "t": "00:22",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0018.jpg",
+    "t": "00:24",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0019.jpg",
+    "t": "00:25",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0022.jpg",
+    "t": "00:29",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0026.jpg",
+    "t": "00:35",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0027.jpg",
+    "t": "00:36",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0028.jpg",
+    "t": "00:38",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0030.jpg",
+    "t": "00:41",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0034.jpg",
+    "t": "00:46",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0036.jpg",
+    "t": "00:49",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0037.jpg",
+    "t": "00:50",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0039.jpg",
+    "t": "00:53",
+    "reason": "uniform"
+  },
+  {
+    "file": "frame_0040.jpg",
+    "t": "00:55",
+    "reason": "uniform"
+  }
+]
