@@ -1,0 +1,133 @@
+{
+  "url": "https://www.facebook.com/share/v/1K4aXqkDr9/",
+  "platform": "Facebook",
+  "video_id": "1K4aXqkDr9",
+  "title": "執著功課數量是表象，習氣不改煩惱依舊",
+  "title_raw": "60K views · 2.8K reactions | 高秀蓮 on Reels",
+  "title_override": "執著功課數量是表象，習氣不改煩惱依舊",
+  "original_title": "",
+  "category": "佛學/改習氣",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "雪公、李炳南、台中蓮社、淨土安心法門、梵行、十迴向、觀無量壽佛經、韋提希、阿闍世王、目連尊者、善導大師、觀經四帖疏、知禮大師、妙宗鈔、印光大師、至誠心、迴向發願心、欣厭、阿賴耶識、散善義、敦倫盡分、蕅益大師、斌宗法師、葛繁、依正二報、輕慢厭捨、輕賤厭捨、雜毒善、事同蛇蠍"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "pure-land"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "高秀蓮",
+  "duration": "02:21 (140.7s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-30",
+  "last_updated": "2026-12-30",
+  "known_asr_errors": [
+    {
+      "time": "00:12",
+      "heard": "煩惱清",
+      "expected": "煩惱輕（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:29",
+      "heard": "他見到我",
+      "expected": "她見到我（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:29",
+      "heard": "不學法",
+      "expected": "不學（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:54",
+      "heard": "學的時候",
+      "expected": "學之後（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:02",
+      "heard": "修行人",
+      "expected": "修學人（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:30",
+      "heard": "從根本修",
+      "expected": "從根本學（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:32",
+      "heard": "起心動念處修",
+      "expected": "起心動念處學（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:39",
+      "heard": "我看一些",
+      "expected": "我看了一些（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:04",
+      "heard": "這樣修30年",
+      "expected": "這樣學30年（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:49",
+      "heard": "一心求殺",
+      "expected": "一心求（生？）待聽音；畫面字幕只有「啊我要一心求啊」",
+      "status": "suspected"
+    }
+  ],
+  "keywords": [
+    "改習氣",
+    "觀心",
+    "功課數量",
+    "調柔"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "frame_0008.jpg",
+      "title": "功課數量是相，放下習氣才是功夫",
+      "note": "講者主張：念多少聲是外相，要檢查放下多少習氣。以一位母親為例：抱怨兒子不學，自己卻說出兒子嫌她學了之後一點沒改變；看不到自己的心，念得再多也可能是自己騙自己。",
+      "keywords": [
+        "習氣",
+        "功課數量"
+      ]
+    },
+    {
+      "start": "01:15",
+      "frame": "frame_0038.jpg",
+      "title": "觀心為要，從起心動念處學",
+      "note": "跟人比功課是攀比好勝心。講者引蕅益大師「觀心為要」，要看得到自己的心；性格容易走極端（控制太厲害或撒手不管），要調柔，不能太剛強。",
+      "keywords": [
+        "觀心",
+        "調柔"
+      ]
+    }
+  ],
+  "video_type": "lecture",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-30",
+    "fixes": 13,
+    "note": ""
+  }
+}
