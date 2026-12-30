@@ -567,6 +567,9 @@ def export(dest: Path, vault: Path, with_pages: bool = False) -> list:
     if sop_src:
         body += ["## 操作 SOP", "", f"- [[{sop_src.stem}]]", ""]
     sup = demote(read_text(dest / "supplement.md"))
+    # pictures that supplement.md links from the archive folder (e.g. 補充圖) go into _attachments/ too
+    sup = re.sub(r"(!\[[^\]]*\]\()([^)/:]+\.(?:png|jpg))(\))",
+                 lambda m: m[1] + attach(dest / m[2], m[2]) + m[3] if (dest / m[2]).is_file() else m[0], sup)
     if sup:
         body += ["## 補充資料", "", sup, ""]
     body += ["## 來源", "", f"- 原始資料夾：`{origin(dest)}`",
