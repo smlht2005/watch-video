@@ -1,0 +1,60 @@
+{
+  "detail": "balanced",
+  "transcript_source": "早安健康 文章全文（公開介面擷取，非語音轉錄）",
+  "detected_language": "zh",
+  "language_source": "script-ratio",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "keywords": [
+    "植物性飲食",
+    "素食",
+    "蛋白質",
+    "必需胺基酸",
+    "豆類",
+    "維生素B12",
+    "肌肉",
+    "霍諾德"
+  ],
+  "known_asr_errors": [],
+  "title_override": "",
+  "first_archived": "2026-12-30",
+  "url": "https://edh.tw/articles/ObnHYJg",
+  "share_url": "https://edh.tw/articles/ObnHYJg/2",
+  "platform": "早安健康",
+  "video_id": "ObnHYJg",
+  "category": "保健養生/飲食營養",
+  "media_type": "article",
+  "uploader": "早安健康 蔡經謙",
+  "duration": "3 章（完整）",
+  "last_updated": "2026-12-30",
+  "source_hash": "caebc5d5da437eff",
+  "post_date": "2026-01-26",
+  "title": "霍諾德攻頂101日常吃什麼？為這原因改吃素，醫曝植物系增肌3關鍵",
+  "slides": [
+    {
+      "start": "00:00",
+      "frame": "slide_01.jpg",
+      "title": "改吃素的原因與營養師看法",
+      "note": "霍諾德徒手攀登台北101（1 小時 31 分）後，文章以他的飲食當引子：約 99% 植物性，自述為了降低碳足跡。營養師吳玲怡認為植物性為主有助抗氧化、降發炎（專家主張，未查證）。",
+      "keywords": []
+    },
+    {
+      "start": "00:03",
+      "title": "一天吃什麼、蛋白質從哪來",
+      "note": "外媒走訪他家：有營養補充品、雞蛋、麥片、果昔，晚餐是大份沙拉配米飯或馬鈴薯。他並非全素；蛋白質主要來自蔬菜、穀物與豆類。",
+      "keywords": []
+    },
+    {
+      "start": "00:06",
+      "title": "植物性飲食增肌三關鍵（第 2 頁）",
+      "note": "家醫科醫師許書華的三關鍵：豆類配穀類互補、選黃豆／毛豆／黑豆、加南瓜子與奇亞籽。文章沒有給任何份量或蛋白質公克數。",
+      "keywords": []
+    }
+  ],
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-30",
+    "fixes": 0,
+    "note": "原文擷取，兩頁逐段比對"
+  }
+}
