@@ -33,6 +33,15 @@ const { chromium } = require('playwright');
     document.documentElement.appendChild(f);
   }, [info.platform || '', info.media_type ? '作者' : '講者']);
   await page.screenshot({ path: path.join(dir, out), fullPage: true });
+  // optional second page when one chart would be too long: <標題>_補充圖.html -> <標題>_補充圖.png (link it from supplement.md)
+  const extra = stem.replace(/_總結圖$/, '_補充圖');
+  if (fs.existsSync(path.join(dir, extra + '.html'))) {
+    const footer = await page.evaluate(() => document.documentElement.lastElementChild.outerHTML);
+    await page.goto(pathToFileURL(path.resolve(dir, extra + '.html')).href);
+    await page.evaluate((h) => document.documentElement.insertAdjacentHTML('beforeend', h), footer);
+    await page.screenshot({ path: path.join(dir, extra + '.png'), fullPage: true });
+    console.log('wrote ' + path.join(dir, extra + '.png'));
+  }
   await browser.close();
   for (const f of fs.readdirSync(dir)) {
     if (f !== out && (f === 'chart.png' || f.endsWith('_總結圖.png'))) fs.unlinkSync(path.join(dir, f));
