@@ -5,16 +5,16 @@ source: "https://www.facebook.com/share/r/1APszZpU6D/"
 platform: "Facebook"
 video_id: "1APszZpU6D"
 uploader: "Sky Loong"
-category: "養生健身/重訓"
+category: "養生健身/引體向上"
 date: "2026-12-27"
 status: reviewed
-origin_folder: "watch-output/養生健身/重訓/引體向上總結-Part-1-身體對位與掰桿啟動肩胛_2026-12-27_Facebook__1APszZpU6D"
+origin_folder: "watch-output/養生健身/引體向上/引體向上總結-Part-1-身體對位與掰桿啟動肩胛_2026-12-27_Facebook__1APszZpU6D"
 generated_by: watch-archive
 aliases:
   - "引體向上總結 Part 1：身體對位與掰桿啟動肩胛"
 tags:
   - "watch-archive"
-  - "養生健身/重訓"
+  - "養生健身/引體向上"
   - "引體向上"
   - "身體對位"
   - "沉肩"
@@ -26,8 +26,8 @@ tags:
   - "重訓"
   - "常見錯誤"
 related:
-  - "[[重訓_引體向上懸垂時，耳垂到骨盆要排成一直線]]"
-  - "[[重訓_引體向上用「掰彎桿子」的意念啟動，但不要真的扭手腕]]"
+  - "[[引體向上_引體向上懸垂時，耳垂到骨盆要排成一直線]]"
+  - "[[引體向上_引體向上用「掰彎桿子」的意念啟動，但不要真的扭手腕]]"
 ---
 
 # 引體向上總結 Part 1：身體對位與掰桿啟動肩胛
@@ -107,8 +107,8 @@ related:
 
 ## 知識點
 
-- [[重訓_引體向上懸垂時，耳垂到骨盆要排成一直線]]
-- [[重訓_引體向上用「掰彎桿子」的意念啟動，但不要真的扭手腕]]
+- [[引體向上_引體向上懸垂時，耳垂到骨盆要排成一直線]]
+- [[引體向上_引體向上用「掰彎桿子」的意念啟動，但不要真的扭手腕]]
 
 ## 補充資料
 
@@ -134,5 +134,5 @@ Part 2 我們繼續！
 
 ## 來源
 
-- 原始資料夾：`watch-output/養生健身/重訓/引體向上總結-Part-1-身體對位與掰桿啟動肩胛_2026-12-27_Facebook__1APszZpU6D`
+- 原始資料夾：`watch-output/養生健身/引體向上/引體向上總結-Part-1-身體對位與掰桿啟動肩胛_2026-12-27_Facebook__1APszZpU6D`
 - 逐字稿來源：whisper (groq)
