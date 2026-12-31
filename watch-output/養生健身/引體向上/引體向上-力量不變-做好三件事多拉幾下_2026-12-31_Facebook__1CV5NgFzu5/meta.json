@@ -1,0 +1,169 @@
+{
+  "url": "https://www.facebook.com/share/v/1CV5NgFzu5/",
+  "platform": "Facebook",
+  "video_id": "1CV5NgFzu5",
+  "title": "引體向上：力量不變，做好三件事多拉幾下",
+  "title_raw": "力量不变，做好这三件事，引体向上立马多几个？",
+  "title_override": "引體向上：力量不變，做好三件事多拉幾下",
+  "original_title": "",
+  "category": "養生健身/引體向上",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "體德健身教練培訓",
+  "duration": "02:16 (135.6s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "known_asr_errors": [
+    {
+      "time": "00:38",
+      "heard": "槓的外眼",
+      "expected": "槓的外沿（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:02",
+      "heard": "胸踏肩鎖背松",
+      "expected": "胸塌、肩聳、背鬆（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:11",
+      "heard": "最強的垃圾",
+      "expected": "最強的拉肌（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:35",
+      "heard": "背先掉",
+      "expected": "背先幹活（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:38",
+      "heard": "真正的攻勢",
+      "expected": "真正的公式（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:39",
+      "heard": "很費",
+      "expected": "很廢（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:01",
+      "heard": "往下轉",
+      "expected": "往下拽（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:21",
+      "heard": "想的",
+      "expected": "想哪（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:28",
+      "heard": "中背一抱",
+      "expected": "中背一爆（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:30",
+      "heard": "呼叫",
+      "expected": "調用（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:51",
+      "heard": "誰先行",
+      "expected": "誰先醒（來源：畫面字幕）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "先改路徑，不是先加力量",
+      "note": "影片以亞當·桑德爾一分鐘 77 個引體向上開場（講者主張，未查證）。主張多數人拉不上去是把它當手臂動作，改三件事片頭稱多加三個、片尾稱多拉兩三個（講者主張）。",
+      "frame": "slide_01.jpg",
+      "kind": "intro"
+    },
+    {
+      "start": "00:35",
+      "title": "握法：指關節朝天、小指側承重",
+      "note": "手掌在槓上多繞一點，讓指關節盡量朝上，重量放在外側手掌和小指；想像要把槓在身前掰彎。",
+      "frame": "slide_02.jpg",
+      "cues": {
+        "起始姿勢": "雙手握單槓懸垂",
+        "動作要領": "手掌多繞槓、指關節朝天；外側手掌與小指承重；意念上把槓掰彎",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "手指只搭在槓外沿、手腕打直，講者說很自然，也很廢",
+        "目標部位": "背部（講者主張，未查證：整個背像被擰緊的發條）"
+      }
+    },
+    {
+      "start": "00:58",
+      "title": "身體位置：彎肘前先抬胸",
+      "note": "懸垂時胸塌、肩聳、背鬆；彎手肘之前先把胸口朝槓抬一點，先讓背闊肌繃上。",
+      "frame": "slide_03.jpg",
+      "cues": {
+        "起始姿勢": "掛在槓上，重力讓胸塌、肩聳、背鬆",
+        "動作要領": "彎肘之前先把胸口抬向槓，像有人在下面托一下",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "沒抬胸就彎肘，背闊肌沒有先啟動",
+        "目標部位": "背闊肌（講者主張，未查證）"
+      }
+    },
+    {
+      "start": "01:19",
+      "title": "發力提示：想中背，不想手臂",
+      "note": "拉的時候注意力放在背的中段，不要只想「把身體拉上去」；手臂只負責最後收尾。",
+      "frame": "slide_04.jpg",
+      "cues": {
+        "起始姿勢": "手鎖住槓、胸已先抬",
+        "動作要領": "注意力放在中背，由背把人彈上去",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "注意力在手上，手臂先累",
+        "目標部位": "中背（講者主張，未查證）"
+      }
+    },
+    {
+      "start": "01:38",
+      "title": "順序與訓練計畫",
+      "note": "順序：手鎖住槓 → 胸先找槓 → 背把人彈上去。講者主張這三招改的是路徑不是力量，可多拉兩三個；片尾推一份引體向上訓練計畫模板。",
+      "frame": "slide_05.jpg",
+      "kind": "outro"
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "要點",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-31",
+    "fixes": 11,
+    "note": ""
+  }
+}
