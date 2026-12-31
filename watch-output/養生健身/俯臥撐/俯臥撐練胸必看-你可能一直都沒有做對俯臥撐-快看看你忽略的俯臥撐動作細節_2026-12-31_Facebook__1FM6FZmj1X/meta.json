@@ -1,0 +1,164 @@
+{
+  "url": "https://www.facebook.com/share/v/1FM6FZmj1X/",
+  "platform": "Facebook",
+  "video_id": "1FM6FZmj1X",
+  "title": "俯臥撐練胸必看！你可能一直都沒有做對俯臥撐！快看看你忽略的俯臥撐動作細節！",
+  "title_raw": "俯臥撐練胸必看！你可能一直都沒有做對俯臥撐！快看看你忽略的俯臥撐動作細節！",
+  "title_override": "",
+  "original_title": "",
+  "category": "養生健身/俯臥撐",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": ""
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "體德健身教練培訓",
+  "duration": "02:30 (150.3s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": 1024,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2026-12-31",
+  "last_updated": "2026-12-31",
+  "known_asr_errors": [
+    {
+      "time": "00:46",
+      "heard": "肩前豎",
+      "expected": "肩前束（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:49",
+      "heard": "（00:49–00:52 漏三句）",
+      "expected": "正確的做法是／雙手之間的距離略比肩寬即可／同時手肘不要打得太開（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:35",
+      "heard": "剪下壓力",
+      "expected": "剪切壓力（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:44",
+      "heard": "同而",
+      "expected": "從而（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:08",
+      "heard": "弓三頭肌",
+      "expected": "肱三頭肌（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:09",
+      "heard": "三腳肌的啟用",
+      "expected": "三角肌的活化（畫面字幕作「激活」，改台灣用語）",
+      "status": "confirmed"
+    },
+    {
+      "time": "02:12",
+      "heard": "減切力",
+      "expected": "剪切力（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "00:09",
+      "heard": "握推（兩處，另一處 01:07）",
+      "expected": "臥推（來源：畫面字幕）",
+      "status": "confirmed"
+    },
+    {
+      "time": "01:56",
+      "heard": "質量",
+      "expected": "品質（台灣用語）",
+      "status": "confirmed"
+    }
+  ],
+  "keywords": [],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "徒手練胸，但很多人沒做對",
+      "note": "影片稱研究顯示：健身新手做俯臥撐增加胸肌與力量的效果可與臥推相當（講者主張，未查證）。接著講四個常見錯誤。",
+      "frame": "slide_01.jpg",
+      "kind": "intro"
+    },
+    {
+      "start": "00:22",
+      "title": "雙手距離與手肘角度",
+      "note": "雙手太寬會讓手肘外翻、動作幅度變小、受力偏到肩前束。改成略比肩寬，手肘與身體夾角約 65–75 度，下放軌跡略微前後移動（講者主張）。",
+      "frame": "slide_02.jpg",
+      "cues": {
+        "起始姿勢": "雙手略比肩寬撐地",
+        "動作要領": "手肘不要打太開，手肘與身體夾角約 65–75 度（講者主張）；下放軌跡略微前後移動，不是垂直上下",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "雙手過寬、手肘外翻；講者稱超過 80 度肩關節較不安全",
+        "目標部位": "胸肌（講者主張，未查證）"
+      }
+    },
+    {
+      "start": "01:14",
+      "title": "手掌放在下胸或中胸位置",
+      "note": "不要把手放在肩膀兩側；放在下胸或中胸位置，再配合握距與手肘角度，讓小臂垂直在手腕正上方。",
+      "frame": "slide_03.jpg",
+      "cues": {
+        "起始姿勢": "手掌位於下胸或中胸兩側",
+        "動作要領": "小臂垂直在手腕正上方",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "手放在肩的兩側",
+        "目標部位": "胸肌（講者主張，未查證）"
+      }
+    },
+    {
+      "start": "01:26",
+      "title": "指尖中立，像把手擰進地面",
+      "note": "指尖不朝內也不朝外；想像雙手擰入地面，產生外旋張力，讓肩膀穩定。",
+      "frame": "slide_04.jpg",
+      "cues": {
+        "起始姿勢": "指尖保持中立",
+        "動作要領": "想像雙手擰入地面",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "影片未說明",
+        "注意事項・常見錯誤": "指尖朝內：手肘外翻、肩內旋、肘部剪切壓力（講者主張）；也不要朝外",
+        "目標部位": "肩部穩定（講者主張，未查證）"
+      }
+    },
+    {
+      "start": "01:50",
+      "title": "速度過快",
+      "note": "有訓練基礎的人常追求次數。要增肌就放慢（影片舉例下 1.5 秒、上 1.5 秒），或做負重俯臥撐。",
+      "frame": "slide_05.jpg",
+      "cues": {
+        "起始姿勢": "影片未說明",
+        "動作要領": "下去 1.5 秒、上來 1.5 秒；太輕鬆就負重",
+        "呼吸": "影片未說明",
+        "次數・秒數・組數": "下 1.5 秒＋上 1.5 秒（講者舉例）",
+        "注意事項・常見錯誤": "做太快、量大容易手肘負荷過度與疼痛（講者主張）",
+        "目標部位": "胸肌、肱三頭肌、三角肌（講者主張，未查證）"
+      }
+    }
+  ],
+  "video_type": "exercise",
+  "clean_fillers": "auto",
+  "sop_mode": "off",
+  "section_label": "要點",
+  "second_pass": {
+    "done": true,
+    "date": "2026-12-31",
+    "fixes": 14,
+    "note": ""
+  }
+}
