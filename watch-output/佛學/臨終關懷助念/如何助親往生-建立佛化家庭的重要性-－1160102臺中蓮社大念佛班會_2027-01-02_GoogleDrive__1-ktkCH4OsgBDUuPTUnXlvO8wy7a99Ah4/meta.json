@@ -333,9 +333,9 @@
     },
     {
       "time": "30:15",
-      "heard": "末代的爸爸",
-      "expected": "推測：末學的爸爸（講者自稱）；待確認",
-      "status": "suspected"
+      "heard": "末學的爸爸（原轉錄：末代的爸爸）",
+      "expected": "使用者聽音確認（2027-01-02）：末學（講者自稱）",
+      "status": "confirmed"
     }
   ],
   "keywords": [
