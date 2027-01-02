@@ -264,6 +264,12 @@
       "heard": "臺中縣政府（42:08、43:34）／臺中縣政府建設局長（43:38）",
       "expected": "依使用者確認的 42:12 類推，未逐一聽音",
       "status": "confirmed"
+    },
+    {
+      "time": "43:47",
+      "heard": "訪問修法",
+      "expected": "推測：奉公守法；未聽音",
+      "status": "suspected"
     }
   ],
   "keywords": [
