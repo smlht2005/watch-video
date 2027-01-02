@@ -234,6 +234,12 @@
       "heard": "就九點間",
       "expected": "推測：就九點鐘；未確認",
       "status": "suspected"
+    },
+    {
+      "time": "09:50",
+      "heard": "殯儀館的停棺室（原轉錄：兵役館的停官室）",
+      "expected": "使用者確認（2027-01-02）",
+      "status": "confirmed"
     }
   ],
   "keywords": [
