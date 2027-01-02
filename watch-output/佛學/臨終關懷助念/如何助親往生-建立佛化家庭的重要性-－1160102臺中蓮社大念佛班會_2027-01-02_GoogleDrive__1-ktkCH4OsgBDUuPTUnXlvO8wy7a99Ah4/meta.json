@@ -285,9 +285,9 @@
     },
     {
       "time": "42:55",
-      "heard": "大學義相",
-      "expected": "原詞待確認",
-      "status": "suspected"
+      "heard": "大學以上（原轉錄：大學義相）",
+      "expected": "使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "44:02",
