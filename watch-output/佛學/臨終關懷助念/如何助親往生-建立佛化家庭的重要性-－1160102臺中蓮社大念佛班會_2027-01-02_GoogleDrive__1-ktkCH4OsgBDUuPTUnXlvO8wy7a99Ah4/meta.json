@@ -306,6 +306,12 @@
       "heard": "很謙虔、很勇功",
       "expected": "推測：很虔誠、很用功；未聽音",
       "status": "suspected"
+    },
+    {
+      "time": "44:07",
+      "heard": "蓮社（原轉錄：連鎖）",
+      "expected": "使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     }
   ],
   "keywords": [
