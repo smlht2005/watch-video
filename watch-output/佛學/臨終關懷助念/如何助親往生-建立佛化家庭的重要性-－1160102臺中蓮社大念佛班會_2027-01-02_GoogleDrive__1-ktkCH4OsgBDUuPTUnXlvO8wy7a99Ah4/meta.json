@@ -106,8 +106,8 @@
     {
       "time": "22:43",
       "heard": "一百聲",
-      "expected": "推測：也可能是一百零八聲",
-      "status": "suspected"
+      "expected": "一百聲（維持原轉錄）；使用者確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "24:43",
