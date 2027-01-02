@@ -111,9 +111,9 @@
     },
     {
       "time": "24:43",
-      "heard": "跟平安一樣",
-      "expected": "推測：跟安寧一樣",
-      "status": "suspected"
+      "heard": "跟醫院一樣（原轉錄：跟平安一樣）",
+      "expected": "跟醫院一樣；使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "20:00",
