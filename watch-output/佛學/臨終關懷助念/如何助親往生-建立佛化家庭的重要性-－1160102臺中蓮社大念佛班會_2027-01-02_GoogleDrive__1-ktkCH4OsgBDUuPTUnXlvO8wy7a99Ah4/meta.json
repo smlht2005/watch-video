@@ -118,14 +118,14 @@
     {
       "time": "20:00",
       "heard": "陳永哲老師",
-      "expected": "人名，寫法待確認",
-      "status": "suspected"
+      "expected": "陳永哲老師；使用者確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "11:07",
-      "heard": "劉義秀／劉一秀老師",
-      "expected": "人名，寫法待確認（前後不一）",
-      "status": "suspected"
+      "heard": "劉義秀老師（原轉錄：劉義秀／劉一秀）",
+      "expected": "劉義秀老師；使用者確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "27:49",
