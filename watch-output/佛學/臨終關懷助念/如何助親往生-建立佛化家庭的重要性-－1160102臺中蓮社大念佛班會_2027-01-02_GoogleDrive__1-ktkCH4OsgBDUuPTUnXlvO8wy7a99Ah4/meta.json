@@ -231,9 +231,9 @@
     },
     {
       "time": "37:06",
-      "heard": "就九點間",
-      "expected": "推測：就九點鐘；未確認",
-      "status": "suspected"
+      "heard": "就九個小時（原轉錄：就九點間，九個小時）",
+      "expected": "使用者聽音確認（2027-01-02）：寫「九個小時」較好",
+      "status": "confirmed"
     },
     {
       "time": "09:50",
