@@ -267,9 +267,9 @@
     },
     {
       "time": "43:47",
-      "heard": "訪問修法",
-      "expected": "推測：奉公守法；未聽音",
-      "status": "suspected"
+      "heard": "奉公守法（原轉錄：訪問修法）",
+      "expected": "使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "42:49",
@@ -318,6 +318,12 @@
       "heard": "過去你也是參加阿雲蘇這個人的第七十一年",
       "expected": "後半原詞待確認",
       "status": "suspected"
+    },
+    {
+      "time": "43:44",
+      "heard": "肥缺（原轉錄：廢車）",
+      "expected": "使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     }
   ],
   "keywords": [
