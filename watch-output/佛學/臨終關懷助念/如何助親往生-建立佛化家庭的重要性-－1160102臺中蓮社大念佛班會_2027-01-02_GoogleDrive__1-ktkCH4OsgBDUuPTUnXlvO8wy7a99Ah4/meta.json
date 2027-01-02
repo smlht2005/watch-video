@@ -186,6 +186,18 @@
       "heard": "英語、日語、法語（原轉錄：演藝、日藝、法藝）",
       "expected": "使用者確認（2027-01-02）",
       "status": "confirmed"
+    },
+    {
+      "time": "44:15",
+      "heard": "王美女高鵬古…",
+      "expected": "整句不明，待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "14:00",
+      "heard": "禪公",
+      "expected": "推測：雪公；待確認",
+      "status": "suspected"
     }
   ],
   "keywords": [
