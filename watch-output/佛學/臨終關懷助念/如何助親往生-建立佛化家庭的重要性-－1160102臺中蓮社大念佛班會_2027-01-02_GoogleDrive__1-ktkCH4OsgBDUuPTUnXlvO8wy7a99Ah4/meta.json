@@ -198,6 +198,18 @@
       "heard": "禪公",
       "expected": "推測：雪公；待確認",
       "status": "suspected"
+    },
+    {
+      "time": "18:15",
+      "heard": "張老師／張老媽",
+      "expected": "姓氏待確認（音譯）",
+      "status": "suspected"
+    },
+    {
+      "time": "30:18",
+      "heard": "甘前威吉",
+      "expected": "原詞不明，待確認",
+      "status": "suspected"
     }
   ],
   "keywords": [
