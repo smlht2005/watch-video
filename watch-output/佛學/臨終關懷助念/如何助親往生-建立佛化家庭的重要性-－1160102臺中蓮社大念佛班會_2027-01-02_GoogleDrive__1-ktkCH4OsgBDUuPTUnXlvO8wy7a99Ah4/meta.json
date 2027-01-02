@@ -246,6 +246,12 @@
       "heard": "叔父",
       "expected": "原詞待確認",
       "status": "suspected"
+    },
+    {
+      "time": "15:21",
+      "heard": "大里（原轉錄：臺裡）",
+      "expected": "使用者聽音確認（2027-01-02）：臺中大里",
+      "status": "confirmed"
     }
   ],
   "keywords": [
