@@ -1,0 +1,282 @@
+{
+  "url": "https://drive.google.com/file/d/1-ktkCH4OsgBDUuPTUnXlvO8wy7a99Ah4/view",
+  "platform": "GoogleDrive",
+  "video_id": "1-ktkCH4OsgBDUuPTUnXlvO8wy7a99Ah4",
+  "title": "如何助親往生（建立佛化家庭的重要性）－1160102臺中蓮社大念佛班會",
+  "title_raw": "1160102董事長-如何助親往生.mp3",
+  "title_override": "如何助親往生（建立佛化家庭的重要性）－1160102臺中蓮社大念佛班會",
+  "original_title": "",
+  "category": "佛學/臨終關懷助念",
+  "whisper_hints": {
+    "language": "auto",
+    "prompt": "台中蓮社、大念佛班、董事長、助念、佛化家庭、雪廬老人、李炳南、往生、念佛班、雪公、李炳南、台中蓮社、淨土安心法門、梵行、十迴向、觀無量壽佛經、韋提希、阿闍世王、目連尊者、善導大師、觀經四帖疏、知禮大師、妙宗鈔、印光大師、至誠心、迴向發願心、欣厭、阿賴耶識、散善義、敦倫盡分、蕅益大師、斌宗法師、葛繁、依正二報、輕慢厭捨、輕賤厭捨、雜毒善、事同蛇蠍"
+  },
+  "whisper_choice": "",
+  "detected_language": "zh",
+  "language_source": "whisper",
+  "forced_lang": "",
+  "needs_zh_translation": false,
+  "glossaries": [
+    "pure-land"
+  ],
+  "glossary_applied": {},
+  "source_hashtags": [],
+  "uploader": "",
+  "duration": "50:53 (3053.2s)",
+  "detail": "balanced",
+  "cue_timestamps": "",
+  "resolution": null,
+  "transcript_source": "whisper (groq)",
+  "question": "請摘要影片內容並附時間戳",
+  "first_archived": "2027-01-02",
+  "last_updated": "2027-01-02",
+  "known_asr_errors": [
+    {
+      "time": "02:46",
+      "heard": "我寫下的文藝",
+      "expected": "推測：我寫下的文稿（講稿）",
+      "status": "suspected"
+    },
+    {
+      "time": "01:43",
+      "heard": "在我們面臨未堪／兩百八十三期／陳甘黃（陳甘萬）老師",
+      "expected": "推測：《明倫》月刊第 283 期、某位老師所寫〈如何幫助親人往生〉；期別、刊名與老師姓名未查證",
+      "status": "suspected"
+    },
+    {
+      "time": "05:58",
+      "heard": "阿卜師…八孔山、冰淇淋的助念室",
+      "expected": "推測：地點為某殯儀館的助念室；「八孔山」「阿卜師」原音不明",
+      "status": "suspected"
+    },
+    {
+      "time": "15:21",
+      "heard": "美鳳師姐、蘇清義",
+      "expected": "人名，寫法待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "16:36",
+      "heard": "二十多年前（原轉錄：二十萬年以後）",
+      "expected": "推測：二十多年前",
+      "status": "suspected"
+    },
+    {
+      "time": "34:20",
+      "heard": "為吉的助念／為己助念",
+      "expected": "推測：詞義與寫法待確認（疑為「為己助念」）",
+      "status": "suspected"
+    },
+    {
+      "time": "39:29",
+      "heard": "黃永老師／黃勇老師",
+      "expected": "人名，寫法待確認（疑同一位）",
+      "status": "suspected"
+    },
+    {
+      "time": "40:29",
+      "heard": "王國萬世伯",
+      "expected": "人名，寫法待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "42:12",
+      "heard": "臺立建設局長",
+      "expected": "推測：臺中市政府建設局長",
+      "status": "suspected"
+    },
+    {
+      "time": "47:07",
+      "heard": "梁文忠老師（他處作連文聰）",
+      "expected": "推測：連文聰老師",
+      "status": "suspected"
+    },
+    {
+      "time": "09:36",
+      "heard": "九十六七歲（原轉錄：高於十六七歲）",
+      "expected": "推測：九十六七歲；品管員三次重轉一致，未聽音",
+      "status": "suspected"
+    },
+    {
+      "time": "18:58",
+      "heard": "《帝宗經》",
+      "expected": "經名待確認（重轉結果不一致）",
+      "status": "suspected"
+    },
+    {
+      "time": "22:43",
+      "heard": "一百聲",
+      "expected": "推測：也可能是一百零八聲",
+      "status": "suspected"
+    },
+    {
+      "time": "24:43",
+      "heard": "跟平安一樣",
+      "expected": "推測：跟安寧一樣",
+      "status": "suspected"
+    },
+    {
+      "time": "20:00",
+      "heard": "陳永哲老師",
+      "expected": "人名，寫法待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "11:07",
+      "heard": "劉義秀／劉一秀老師",
+      "expected": "人名，寫法待確認（前後不一）",
+      "status": "suspected"
+    },
+    {
+      "time": "27:49",
+      "heard": "連文宗老師",
+      "expected": "推測：連文聰老師",
+      "status": "suspected"
+    },
+    {
+      "time": "30:20",
+      "heard": "劉運隆師兄",
+      "expected": "人名，寫法待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "12:36",
+      "heard": "盧瑩美師姐",
+      "expected": "人名，寫法待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "18:47",
+      "heard": "陳煥章老師",
+      "expected": "人名，寫法待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "28:49",
+      "heard": "洪明／連淑美／連志道老師",
+      "expected": "人名與詞義待確認",
+      "status": "suspected"
+    },
+    {
+      "time": "42:55",
+      "heard": "三個剖書、五個說書",
+      "expected": "推測：博士、碩士",
+      "status": "suspected"
+    },
+    {
+      "time": "全片",
+      "heard": "臺語、國語混講，Whisper 誤聽多",
+      "expected": "已依上下文校正常見詞（助念、蓮友、散課、解行並進、靠倒佛號、世智辯聰等，均為整理者依上下文推定，未聽音確認）；仍有多處語意不通，保留原轉錄，引用前請聽原音",
+      "status": "suspected"
+    }
+  ],
+  "keywords": [
+    "助親往生",
+    "佛化家庭",
+    "臨終助念",
+    "靠倒佛號",
+    "告知病情",
+    "為己助念",
+    "即時助念",
+    "慰導開示",
+    "鐵三角",
+    "臺中蓮社"
+  ],
+  "section_keywords": {},
+  "slides": [
+    {
+      "start": "00:00",
+      "title": "開場與題目",
+      "note": "主持人請董事長開示「如何助親往生」，也就是建立佛化家庭的重要性。講者說明約一個月前受社長之邀，國臺語皆可。"
+    },
+    {
+      "start": "02:51",
+      "title": "親人範圍與無常",
+      "note": "生老病死是每個人必經之路；親人包括長輩、平輩與晚輩，白髮人送黑髮人尤其悲傷。"
+    },
+    {
+      "start": "04:30",
+      "title": "幾段助念見聞",
+      "note": "講者回憶跨年夜與其他助念現場，看到家屬悲痛難以自持，因此一定要幫助親人往生成功。"
+    },
+    {
+      "start": "07:25",
+      "title": "佛化家庭與世代斷層",
+      "note": "講者指出兩種狀況：長輩學佛而晚輩不學，或晚輩學佛、吃素而父母不接受，臨終時容易起衝突。"
+    },
+    {
+      "start": "13:05",
+      "title": "越早建立越好",
+      "note": "佛化家庭要趁早建立，不能等親人老病才開始；接引長輩往往需要一兩年甚至更久。"
+    },
+    {
+      "start": "14:53",
+      "title": "耐心接引長輩",
+      "note": "以「世智辯聰」的長輩為例：要他學佛念佛很不容易，起初只能一點一點引導。"
+    },
+    {
+      "start": "19:45",
+      "title": "以身作則、循循善誘",
+      "note": "先改變自己的行為言語，家人看見好的改變，才容易接受佛法。"
+    },
+    {
+      "start": "21:16",
+      "title": "平時功課：由少到多",
+      "note": "趁親人健康時就帶他學佛念佛，定課從十句起步、散課從一百聲起步再漸增，配合淺近的故事與往生事例。"
+    },
+    {
+      "start": "24:13",
+      "title": "病重要告知實情",
+      "note": "病情嚴重時要讓病人知道實情，患者有知的權利；慢慢讓他接受、面對，不要一直隱瞞。"
+    },
+    {
+      "start": "27:14",
+      "title": "善友相助、靠倒佛號",
+      "note": "蓮友、班長可以幫忙助念，受助也不必覺得虧欠，日後再回饋；臨病時全心靠倒佛號，並引印光大師語。"
+    },
+    {
+      "start": "31:10",
+      "title": "事先與家屬溝通",
+      "note": "凡事豫則立，往生前就要與家屬溝通、安排，並舉實例說明要有心理準備。"
+    },
+    {
+      "start": "33:25",
+      "title": "臨終助念：為己與即時助念",
+      "note": "臨終最要緊的是請求助念。除了平時的助念安排，也要重視為己助念與即時助念。"
+    },
+    {
+      "start": "36:59",
+      "title": "排班與家屬輪班",
+      "note": "助念分時段排班；助念是長期抗戰，家屬要分班休息，不要一開始全家都上場。"
+    },
+    {
+      "start": "39:09",
+      "title": "慰導開示",
+      "note": "慰導就是安慰、開導：針對往生者生平講他聽了安心歡喜的事，勸他一心求生西方。"
+    },
+    {
+      "start": "43:20",
+      "title": "慰導實例",
+      "note": "講者以一位曾任建設局長的蓮友（王姓世伯，姓名待確認）為例，說明如何讚歎其清廉節儉與子女成就，再勸其念佛。"
+    },
+    {
+      "start": "46:33",
+      "title": "臨命終鐵三角",
+      "note": "助念成敗看三項：往生者本人平時學佛念佛、助念者的懇切心力、家屬的配合；家屬配合又回到佛化家庭。"
+    },
+    {
+      "start": "49:33",
+      "title": "結語與祝福",
+      "note": "時間所限簡要報告，祝大家新年平安、健康、用功進步。"
+    }
+  ],
+  "video_type": "lecture",
+  "clean_fillers": "auto",
+  "sop_mode": "auto",
+  "second_pass": {
+    "done": true,
+    "date": "2027-01-02",
+    "fixes": 93,
+    "note": "臺語混講，多處語意仍不確定"
+  }
+}
