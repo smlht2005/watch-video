@@ -33,9 +33,9 @@
   "known_asr_errors": [
     {
       "time": "02:46",
-      "heard": "我寫下的文藝",
-      "expected": "推測：我寫下的文稿（講稿）",
-      "status": "suspected"
+      "heard": "我小時候的母語臺語（原轉錄：我寫下的文藝）",
+      "expected": "使用者聽音確認（2027-01-02）；先前「推測指講稿」不成立",
+      "status": "confirmed"
     },
     {
       "time": "01:43",
