@@ -207,9 +207,9 @@
     },
     {
       "time": "30:18",
-      "heard": "甘前威吉",
-      "expected": "原詞不明，待確認",
-      "status": "suspected"
+      "heard": "癌症末期（原轉錄：甘前威吉）",
+      "expected": "使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     },
     {
       "time": "06:06",
@@ -330,6 +330,12 @@
       "heard": "你很清廉（原轉錄：你來這裡淺涼）",
       "expected": "使用者聽音「很清廉」（2027-01-02）；對應本句為整理者判斷",
       "status": "confirmed"
+    },
+    {
+      "time": "30:15",
+      "heard": "末代的爸爸",
+      "expected": "推測：末學的爸爸（講者自稱）；待確認",
+      "status": "suspected"
     }
   ],
   "keywords": [
