@@ -324,6 +324,12 @@
       "heard": "肥缺（原轉錄：廢車）",
       "expected": "使用者聽音確認（2027-01-02）",
       "status": "confirmed"
+    },
+    {
+      "time": "43:47",
+      "heard": "你很清廉（原轉錄：你來這裡淺涼）",
+      "expected": "使用者聽音「很清廉」（2027-01-02）；對應本句為整理者判斷",
+      "status": "confirmed"
     }
   ],
   "keywords": [
