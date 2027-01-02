@@ -252,6 +252,12 @@
       "heard": "大里（原轉錄：臺裡）",
       "expected": "使用者聽音確認（2027-01-02）：臺中大里",
       "status": "confirmed"
+    },
+    {
+      "time": "42:16",
+      "heard": "很清廉，奉公守法（原轉錄：也很善良／奉公修法）",
+      "expected": "使用者聽音確認（2027-01-02）",
+      "status": "confirmed"
     }
   ],
   "keywords": [
